@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 2:04 PM CT",
+ "asOf": "Fri Dec 11, 2026, 2:15 PM CT",
  "priceSource": "live 1-minute prices",
  "challenge": {
   "day": 1,
@@ -40,52 +40,38 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$505.06",
-  "cash": "$20.00",
-  "positionsValue": "$485.06",
-  "realized": "+$0.00",
-  "unrealized": "+$5.06",
-  "todayPnl": "+$5.06",
-  "todayPnlPct": "+1.01%",
+  "equity": "$503.86",
+  "cash": "$260.12",
+  "positionsValue": "$243.74",
+  "realized": "+$0.12",
+  "unrealized": "+$3.74",
+  "todayPnl": "+$3.86",
+  "todayPnlPct": "+0.77%",
   "todayTone": "success",
-  "totalPnl": "+$5.06",
-  "totalPnlPct": "+1.01%",
+  "totalPnl": "+$3.86",
+  "totalPnlPct": "+0.77%",
   "totalTone": "success",
   "dayStart": "$500.00",
-  "openCount": 2,
-  "closedTrades": 0,
-  "winRate": "n/a",
+  "openCount": 1,
+  "closedTrades": 1,
+  "winRate": "100%",
   "peak": "$508.07",
   "low": "$499.52"
  },
  "positions": [
   {
-   "ticker": "VOD",
-   "shares": "16.1917",
-   "entry": "14.82",
-   "last": "14.85",
-   "unrealized": "+$0.37 (+0.15%)",
-   "unrealizedTone": "success",
-   "stop": "14.84",
-   "target": "15.09",
-   "timeIn": "08:54 CT",
-   "held": "5h 10m",
-   "setup": "HOD",
-   "value": "$240.37"
-  },
-  {
    "ticker": "AAL",
    "shares": "18.9609",
    "entry": "12.66",
-   "last": "12.90",
-   "unrealized": "+$4.69 (+1.95%)",
+   "last": "12.85",
+   "unrealized": "+$3.74 (+1.56%)",
    "unrealizedTone": "success",
    "stop": "12.82",
    "target": "13.41",
    "timeIn": "08:59 CT",
-   "held": "5h 05m",
+   "held": "5h 15m",
    "setup": "ORB",
-   "value": "$244.69"
+   "value": "$243.74"
   }
  ],
  "equityCurve": [
@@ -360,10 +346,32 @@
   {
    "label": "13:58",
    "equity": 505.42
+  },
+  {
+   "label": "14:04",
+   "equity": 505.15
+  },
+  {
+   "label": "14:12",
+   "equity": 504.17
+  },
+  {
+   "label": "14:14",
+   "equity": 504.34
   }
  ],
  "startValue": 500.0,
  "trades": [
+  {
+   "time": "12-11 14:12 CT",
+   "ticker": "VOD",
+   "side": "SELL",
+   "qty": "16.1917",
+   "price": "14.83",
+   "pnl": "+$0.12",
+   "pnlTone": "success",
+   "reason": "trailing/breakeven stop at 14.84 (bar 14:06)"
+  },
   {
    "time": "12-11 08:59 CT",
    "ticker": "AAL",
@@ -385,6 +393,6 @@
    "reason": "HOD momentum: 14.81 at day high 14.84, +4.0% on day, above VWAP 14.80, RVOL 2.5x"
   }
  ],
- "tradeCount": 2,
- "asOfEpoch": 1797019494622
+ "tradeCount": 3,
+ "asOfEpoch": 1797020102844
 }
