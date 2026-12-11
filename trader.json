@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 12:36 PM CT",
+ "asOf": "Fri Dec 11, 2026, 12:39 PM CT",
  "priceSource": "live 1-minute prices",
  "challenge": {
   "day": 1,
@@ -40,22 +40,22 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$508.27",
+  "equity": "$508.05",
   "cash": "$20.00",
-  "positionsValue": "$488.27",
+  "positionsValue": "$488.05",
   "realized": "+$0.00",
-  "unrealized": "+$8.27",
-  "todayPnl": "+$8.27",
-  "todayPnlPct": "+1.65%",
+  "unrealized": "+$8.05",
+  "todayPnl": "+$8.05",
+  "todayPnlPct": "+1.61%",
   "todayTone": "success",
-  "totalPnl": "+$8.27",
-  "totalPnlPct": "+1.65%",
+  "totalPnl": "+$8.05",
+  "totalPnlPct": "+1.61%",
   "totalTone": "success",
   "dayStart": "$500.00",
   "openCount": 2,
   "closedTrades": 0,
   "winRate": "n/a",
-  "peak": "$507.97",
+  "peak": "$508.07",
   "low": "$499.52"
  },
  "positions": [
@@ -63,29 +63,29 @@
    "ticker": "VOD",
    "shares": "16.1917",
    "entry": "14.82",
-   "last": "14.85",
-   "unrealized": "+$0.45 (+0.19%)",
+   "last": "14.86",
+   "unrealized": "+$0.61 (+0.25%)",
    "unrealizedTone": "success",
    "stop": "14.84",
    "target": "15.09",
    "timeIn": "08:54 CT",
-   "held": "3h 41m",
+   "held": "3h 44m",
    "setup": "HOD",
-   "value": "$240.45"
+   "value": "$240.61"
   },
   {
    "ticker": "AAL",
    "shares": "18.9609",
    "entry": "12.66",
-   "last": "13.07",
-   "unrealized": "+$7.82 (+3.26%)",
+   "last": "13.05",
+   "unrealized": "+$7.44 (+3.10%)",
    "unrealizedTone": "success",
-   "stop": "12.79",
+   "stop": "12.82",
    "target": "13.41",
    "timeIn": "08:59 CT",
-   "held": "3h 37m",
+   "held": "3h 40m",
    "setup": "ORB",
-   "value": "$247.82"
+   "value": "$247.44"
   }
  ],
  "equityCurve": [
@@ -264,6 +264,14 @@
   {
    "label": "12:35",
    "equity": 507.86
+  },
+  {
+   "label": "12:37",
+   "equity": 508.05
+  },
+  {
+   "label": "12:39",
+   "equity": 508.07
   }
  ],
  "startValue": 500.0,
@@ -290,5 +298,5 @@
   }
  ],
  "tradeCount": 2,
- "asOfEpoch": 1797014177696
+ "asOfEpoch": 1797014384583
 }
