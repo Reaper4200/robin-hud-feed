@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 1:15 PM CT",
+ "asOf": "Fri Dec 11, 2026, 1:39 PM CT",
  "priceSource": "live 1-minute prices",
  "challenge": {
   "day": 1,
@@ -40,16 +40,16 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$506.96",
+  "equity": "$506.33",
   "cash": "$20.00",
-  "positionsValue": "$486.96",
+  "positionsValue": "$486.33",
   "realized": "+$0.00",
-  "unrealized": "+$6.96",
-  "todayPnl": "+$6.96",
-  "todayPnlPct": "+1.39%",
+  "unrealized": "+$6.33",
+  "todayPnl": "+$6.33",
+  "todayPnlPct": "+1.27%",
   "todayTone": "success",
-  "totalPnl": "+$6.96",
-  "totalPnlPct": "+1.39%",
+  "totalPnl": "+$6.33",
+  "totalPnlPct": "+1.27%",
   "totalTone": "success",
   "dayStart": "$500.00",
   "openCount": 2,
@@ -63,29 +63,29 @@
    "ticker": "VOD",
    "shares": "16.1917",
    "entry": "14.82",
-   "last": "14.87",
-   "unrealized": "+$0.85 (+0.35%)",
+   "last": "14.86",
+   "unrealized": "+$0.69 (+0.29%)",
    "unrealizedTone": "success",
    "stop": "14.84",
    "target": "15.09",
    "timeIn": "08:54 CT",
-   "held": "4h 20m",
+   "held": "4h 44m",
    "setup": "HOD",
-   "value": "$240.85"
+   "value": "$240.69"
   },
   {
    "ticker": "AAL",
    "shares": "18.9609",
    "entry": "12.66",
-   "last": "12.98",
-   "unrealized": "+$6.11 (+2.55%)",
+   "last": "12.95",
+   "unrealized": "+$5.64 (+2.35%)",
    "unrealizedTone": "success",
    "stop": "12.82",
    "target": "13.41",
    "timeIn": "08:59 CT",
-   "held": "4h 16m",
+   "held": "4h 40m",
    "setup": "ORB",
-   "value": "$246.11"
+   "value": "$245.64"
   }
  ],
  "equityCurve": [
@@ -308,6 +308,18 @@
   {
    "label": "13:08",
    "equity": 507.33
+  },
+  {
+   "label": "13:15",
+   "equity": 506.96
+  },
+  {
+   "label": "13:36",
+   "equity": 506.52
+  },
+  {
+   "label": "13:38",
+   "equity": 506.36
   }
  ],
  "startValue": 500.0,
@@ -334,5 +346,5 @@
   }
  ],
  "tradeCount": 2,
- "asOfEpoch": 1797016523845
+ "asOfEpoch": 1797017966108
 }
