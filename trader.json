@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 3:56 PM CT",
+ "asOf": "Fri Dec 11, 2026, 4:04 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -409,6 +409,14 @@
   {
    "label": "15:56",
    "equity": 505.79
+  },
+  {
+   "label": "15:58",
+   "equity": 505.79
+  },
+  {
+   "label": "16:00",
+   "equity": 505.79
   }
  ],
  "startValue": 500.0,
@@ -481,5 +489,5 @@
   }
  ],
  "tradeCount": 6,
- "asOfEpoch": 1797026210009
+ "asOfEpoch": 1797026640938
 }
