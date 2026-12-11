@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 3:19 PM CT",
+ "asOf": "Fri Dec 11, 2026, 3:28 PM CT",
  "priceSource": "live 1-minute prices",
  "challenge": {
   "day": 1,
@@ -40,54 +40,25 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$506.03",
-  "cash": "$20.06",
-  "positionsValue": "$485.97",
-  "realized": "+$0.12",
-  "unrealized": "+$5.91",
-  "todayPnl": "+$6.03",
-  "todayPnlPct": "+1.21%",
+  "equity": "$505.79",
+  "cash": "$505.79",
+  "positionsValue": "$0.00",
+  "realized": "+$5.79",
+  "unrealized": "+$0.00",
+  "todayPnl": "+$5.79",
+  "todayPnlPct": "+1.16%",
   "todayTone": "success",
-  "totalPnl": "+$6.03",
-  "totalPnlPct": "+1.21%",
+  "totalPnl": "+$5.79",
+  "totalPnlPct": "+1.16%",
   "totalTone": "success",
   "dayStart": "$500.00",
-  "openCount": 2,
-  "closedTrades": 1,
+  "openCount": 0,
+  "closedTrades": 3,
   "winRate": "100%",
   "peak": "$508.07",
   "low": "$499.52"
  },
- "positions": [
-  {
-   "ticker": "AAL",
-   "shares": "18.9609",
-   "entry": "12.66",
-   "last": "12.91",
-   "unrealized": "+$4.79 (+1.99%)",
-   "unrealizedTone": "success",
-   "stop": "12.82",
-   "target": "13.41",
-   "timeIn": "08:59 CT",
-   "held": "6h 20m",
-   "setup": "ORB",
-   "value": "$244.79"
-  },
-  {
-   "ticker": "NFLX",
-   "shares": "3.8976",
-   "entry": "61.59",
-   "last": "61.88",
-   "unrealized": "+$1.13 (+0.47%)",
-   "unrealizedTone": "success",
-   "stop": "60.98",
-   "target": "63.44",
-   "timeIn": "14:18 CT",
-   "held": "1h 01m",
-   "setup": "ORB",
-   "value": "$241.18"
-  }
- ],
+ "positions": [],
  "equityCurve": [
   {
    "label": "08:47",
@@ -412,10 +383,34 @@
   {
    "label": "14:50",
    "equity": 506.62
+  },
+  {
+   "label": "15:24",
+   "equity": 505.79
   }
  ],
  "startValue": 500.0,
  "trades": [
+  {
+   "time": "12-11 14:59 CT",
+   "ticker": "NFLX",
+   "side": "SELL",
+   "qty": "3.8976",
+   "price": "61.85",
+   "pnl": "+$1.01",
+   "pnlTone": "success",
+   "reason": "EOD flatten catch-up (after close, last prices)"
+  },
+  {
+   "time": "12-11 14:59 CT",
+   "ticker": "AAL",
+   "side": "SELL",
+   "qty": "18.9609",
+   "price": "12.90",
+   "pnl": "+$4.66",
+   "pnlTone": "success",
+   "reason": "EOD flatten catch-up (after close, last prices)"
+  },
   {
    "time": "12-11 14:18 CT",
    "ticker": "NFLX",
@@ -457,6 +452,6 @@
    "reason": "HOD momentum: 14.81 at day high 14.84, +4.0% on day, above VWAP 14.80, RVOL 2.5x"
   }
  ],
- "tradeCount": 4,
- "asOfEpoch": 1797023968143
+ "tradeCount": 6,
+ "asOfEpoch": 1797024506937
 }
