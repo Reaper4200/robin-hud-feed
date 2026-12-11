@@ -1,0 +1,294 @@
+{
+ "asOf": "Fri Dec 11, 2026, 12:36 PM CT",
+ "priceSource": "live 1-minute prices",
+ "challenge": {
+  "day": 1,
+  "totalDays": 7,
+  "label": "Trading day 1 of 7",
+  "ends": "Mon Dec 21, 2026",
+  "daysLeft": 6,
+  "days": [
+   {
+    "date": "Fri Dec 11",
+    "state": "today"
+   },
+   {
+    "date": "Mon Dec 14",
+    "state": "upcoming"
+   },
+   {
+    "date": "Tue Dec 15",
+    "state": "upcoming"
+   },
+   {
+    "date": "Wed Dec 16",
+    "state": "upcoming"
+   },
+   {
+    "date": "Thu Dec 17",
+    "state": "upcoming"
+   },
+   {
+    "date": "Fri Dec 18",
+    "state": "upcoming"
+   },
+   {
+    "date": "Mon Dec 21",
+    "state": "upcoming"
+   }
+  ]
+ },
+ "account": {
+  "start": "$500.00",
+  "equity": "$508.27",
+  "cash": "$20.00",
+  "positionsValue": "$488.27",
+  "realized": "+$0.00",
+  "unrealized": "+$8.27",
+  "todayPnl": "+$8.27",
+  "todayPnlPct": "+1.65%",
+  "todayTone": "success",
+  "totalPnl": "+$8.27",
+  "totalPnlPct": "+1.65%",
+  "totalTone": "success",
+  "dayStart": "$500.00",
+  "openCount": 2,
+  "closedTrades": 0,
+  "winRate": "n/a",
+  "peak": "$507.97",
+  "low": "$499.52"
+ },
+ "positions": [
+  {
+   "ticker": "VOD",
+   "shares": "16.1917",
+   "entry": "14.82",
+   "last": "14.85",
+   "unrealized": "+$0.45 (+0.19%)",
+   "unrealizedTone": "success",
+   "stop": "14.84",
+   "target": "15.09",
+   "timeIn": "08:54 CT",
+   "held": "3h 41m",
+   "setup": "HOD",
+   "value": "$240.45"
+  },
+  {
+   "ticker": "AAL",
+   "shares": "18.9609",
+   "entry": "12.66",
+   "last": "13.07",
+   "unrealized": "+$7.82 (+3.26%)",
+   "unrealizedTone": "success",
+   "stop": "12.79",
+   "target": "13.41",
+   "timeIn": "08:59 CT",
+   "held": "3h 37m",
+   "setup": "ORB",
+   "value": "$247.82"
+  }
+ ],
+ "equityCurve": [
+  {
+   "label": "08:47",
+   "equity": 500.0
+  },
+  {
+   "label": "08:54",
+   "equity": 499.88
+  },
+  {
+   "label": "08:56",
+   "equity": 499.64
+  },
+  {
+   "label": "08:57",
+   "equity": 499.64
+  },
+  {
+   "label": "08:59",
+   "equity": 499.6
+  },
+  {
+   "label": "09:01",
+   "equity": 499.55
+  },
+  {
+   "label": "09:03",
+   "equity": 499.52
+  },
+  {
+   "label": "09:05",
+   "equity": 499.82
+  },
+  {
+   "label": "09:07",
+   "equity": 499.66
+  },
+  {
+   "label": "09:09",
+   "equity": 499.64
+  },
+  {
+   "label": "09:10",
+   "equity": 500.02
+  },
+  {
+   "label": "09:11",
+   "equity": 499.56
+  },
+  {
+   "label": "09:13",
+   "equity": 500.09
+  },
+  {
+   "label": "09:15",
+   "equity": 500.18
+  },
+  {
+   "label": "09:22",
+   "equity": 501.05
+  },
+  {
+   "label": "09:30",
+   "equity": 503.84
+  },
+  {
+   "label": "09:32",
+   "equity": 505.49
+  },
+  {
+   "label": "09:34",
+   "equity": 506.25
+  },
+  {
+   "label": "09:39",
+   "equity": 504.6
+  },
+  {
+   "label": "09:41",
+   "equity": 505.33
+  },
+  {
+   "label": "10:03",
+   "equity": 506.45
+  },
+  {
+   "label": "10:10",
+   "equity": 506.0
+  },
+  {
+   "label": "10:16",
+   "equity": 505.56
+  },
+  {
+   "label": "10:40",
+   "equity": 506.53
+  },
+  {
+   "label": "10:44",
+   "equity": 506.54
+  },
+  {
+   "label": "11:09",
+   "equity": 507.67
+  },
+  {
+   "label": "11:13",
+   "equity": 507.97
+  },
+  {
+   "label": "11:42",
+   "equity": 505.69
+  },
+  {
+   "label": "11:50",
+   "equity": 506.29
+  },
+  {
+   "label": "12:06",
+   "equity": 506.18
+  },
+  {
+   "label": "12:08",
+   "equity": 506.18
+  },
+  {
+   "label": "12:10",
+   "equity": 506.55
+  },
+  {
+   "label": "12:12",
+   "equity": 506.63
+  },
+  {
+   "label": "12:14",
+   "equity": 506.44
+  },
+  {
+   "label": "12:16",
+   "equity": 506.44
+  },
+  {
+   "label": "12:19",
+   "equity": 507.13
+  },
+  {
+   "label": "12:21",
+   "equity": 506.75
+  },
+  {
+   "label": "12:23",
+   "equity": 506.83
+  },
+  {
+   "label": "12:25",
+   "equity": 506.83
+  },
+  {
+   "label": "12:27",
+   "equity": 506.92
+  },
+  {
+   "label": "12:29",
+   "equity": 507.05
+  },
+  {
+   "label": "12:31",
+   "equity": 506.97
+  },
+  {
+   "label": "12:33",
+   "equity": 507.0
+  },
+  {
+   "label": "12:35",
+   "equity": 507.86
+  }
+ ],
+ "startValue": 500.0,
+ "trades": [
+  {
+   "time": "12-11 08:59 CT",
+   "ticker": "AAL",
+   "side": "BUY",
+   "qty": "18.9609",
+   "price": "12.66",
+   "pnl": "\u2014",
+   "pnlTone": "neutral",
+   "reason": "ORB: 12.65 > OR-high 12.65 (+0.01%), above VWAP 12.48 & 5m EMA9 12.40, RVOL 2.3x"
+  },
+  {
+   "time": "12-11 08:54 CT",
+   "ticker": "VOD",
+   "side": "BUY",
+   "qty": "16.1917",
+   "price": "14.82",
+   "pnl": "\u2014",
+   "pnlTone": "neutral",
+   "reason": "HOD momentum: 14.81 at day high 14.84, +4.0% on day, above VWAP 14.80, RVOL 2.5x"
+  }
+ ],
+ "tradeCount": 2,
+ "asOfEpoch": 1797014177696
+}
