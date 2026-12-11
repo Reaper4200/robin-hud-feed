@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 2:20 PM CT",
+ "asOf": "Fri Dec 11, 2026, 2:25 PM CT",
  "priceSource": "live 1-minute prices",
  "challenge": {
   "day": 1,
@@ -40,16 +40,16 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$504.67",
+  "equity": "$504.25",
   "cash": "$20.06",
-  "positionsValue": "$484.61",
+  "positionsValue": "$484.18",
   "realized": "+$0.12",
-  "unrealized": "+$4.55",
-  "todayPnl": "+$4.67",
-  "todayPnlPct": "+0.93%",
+  "unrealized": "+$4.13",
+  "todayPnl": "+$4.25",
+  "todayPnlPct": "+0.85%",
   "todayTone": "success",
-  "totalPnl": "+$4.67",
-  "totalPnlPct": "+0.93%",
+  "totalPnl": "+$4.25",
+  "totalPnlPct": "+0.85%",
   "totalTone": "success",
   "dayStart": "$500.00",
   "openCount": 2,
@@ -64,28 +64,28 @@
    "shares": "18.9609",
    "entry": "12.66",
    "last": "12.86",
-   "unrealized": "+$3.93 (+1.64%)",
+   "unrealized": "+$3.84 (+1.60%)",
    "unrealizedTone": "success",
    "stop": "12.82",
    "target": "13.41",
    "timeIn": "08:59 CT",
-   "held": "5h 20m",
+   "held": "5h 25m",
    "setup": "ORB",
-   "value": "$243.93"
+   "value": "$243.84"
   },
   {
    "ticker": "NFLX",
    "shares": "3.8976",
    "entry": "61.59",
-   "last": "61.75",
-   "unrealized": "+$0.62 (+0.26%)",
+   "last": "61.67",
+   "unrealized": "+$0.29 (+0.12%)",
    "unrealizedTone": "success",
    "stop": "60.98",
    "target": "63.44",
    "timeIn": "14:18 CT",
-   "held": "1 min",
+   "held": "6 min",
    "setup": "ORB",
-   "value": "$240.68"
+   "value": "$240.35"
   }
  ],
  "equityCurve": [
@@ -380,6 +380,18 @@
   {
    "label": "14:18",
    "equity": 503.79
+  },
+  {
+   "label": "14:20",
+   "equity": 504.85
+  },
+  {
+   "label": "14:22",
+   "equity": 504.74
+  },
+  {
+   "label": "14:24",
+   "equity": 504.65
   }
  ],
  "startValue": 500.0,
@@ -426,5 +438,5 @@
   }
  ],
  "tradeCount": 4,
- "asOfEpoch": 1797020405966
+ "asOfEpoch": 1797020709420
 }
