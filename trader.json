@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 2:15 PM CT",
+ "asOf": "Fri Dec 11, 2026, 2:20 PM CT",
  "priceSource": "live 1-minute prices",
  "challenge": {
   "day": 1,
@@ -40,19 +40,19 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$503.86",
-  "cash": "$260.12",
-  "positionsValue": "$243.74",
+  "equity": "$504.67",
+  "cash": "$20.06",
+  "positionsValue": "$484.61",
   "realized": "+$0.12",
-  "unrealized": "+$3.74",
-  "todayPnl": "+$3.86",
-  "todayPnlPct": "+0.77%",
+  "unrealized": "+$4.55",
+  "todayPnl": "+$4.67",
+  "todayPnlPct": "+0.93%",
   "todayTone": "success",
-  "totalPnl": "+$3.86",
-  "totalPnlPct": "+0.77%",
+  "totalPnl": "+$4.67",
+  "totalPnlPct": "+0.93%",
   "totalTone": "success",
   "dayStart": "$500.00",
-  "openCount": 1,
+  "openCount": 2,
   "closedTrades": 1,
   "winRate": "100%",
   "peak": "$508.07",
@@ -63,15 +63,29 @@
    "ticker": "AAL",
    "shares": "18.9609",
    "entry": "12.66",
-   "last": "12.85",
-   "unrealized": "+$3.74 (+1.56%)",
+   "last": "12.86",
+   "unrealized": "+$3.93 (+1.64%)",
    "unrealizedTone": "success",
    "stop": "12.82",
    "target": "13.41",
    "timeIn": "08:59 CT",
-   "held": "5h 15m",
+   "held": "5h 20m",
    "setup": "ORB",
-   "value": "$243.74"
+   "value": "$243.93"
+  },
+  {
+   "ticker": "NFLX",
+   "shares": "3.8976",
+   "entry": "61.59",
+   "last": "61.75",
+   "unrealized": "+$0.62 (+0.26%)",
+   "unrealizedTone": "success",
+   "stop": "60.98",
+   "target": "63.44",
+   "timeIn": "14:18 CT",
+   "held": "1 min",
+   "setup": "ORB",
+   "value": "$240.68"
   }
  ],
  "equityCurve": [
@@ -358,10 +372,28 @@
   {
    "label": "14:14",
    "equity": 504.34
+  },
+  {
+   "label": "14:16",
+   "equity": 503.77
+  },
+  {
+   "label": "14:18",
+   "equity": 503.79
   }
  ],
  "startValue": 500.0,
  "trades": [
+  {
+   "time": "12-11 14:18 CT",
+   "ticker": "NFLX",
+   "side": "BUY",
+   "qty": "3.8976",
+   "price": "61.59",
+   "pnl": "\u2014",
+   "pnlTone": "neutral",
+   "reason": "ORB: 61.56 > OR-high 60.23 (+2.21%), above VWAP 60.98 & 5m EMA9 61.52, RVOL 2.0x"
+  },
   {
    "time": "12-11 14:12 CT",
    "ticker": "VOD",
@@ -393,6 +425,6 @@
    "reason": "HOD momentum: 14.81 at day high 14.84, +4.0% on day, above VWAP 14.80, RVOL 2.5x"
   }
  ],
- "tradeCount": 3,
- "asOfEpoch": 1797020102844
+ "tradeCount": 4,
+ "asOfEpoch": 1797020405966
 }
