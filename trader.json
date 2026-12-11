@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 3:12 PM CT",
+ "asOf": "Fri Dec 11, 2026, 3:19 PM CT",
  "priceSource": "live 1-minute prices",
  "challenge": {
   "day": 1,
@@ -69,7 +69,7 @@
    "stop": "12.82",
    "target": "13.41",
    "timeIn": "08:59 CT",
-   "held": "6h 13m",
+   "held": "6h 20m",
    "setup": "ORB",
    "value": "$244.79"
   },
@@ -83,7 +83,7 @@
    "stop": "60.98",
    "target": "63.44",
    "timeIn": "14:18 CT",
-   "held": "54 min",
+   "held": "1h 01m",
    "setup": "ORB",
    "value": "$241.18"
   }
@@ -458,5 +458,5 @@
   }
  ],
  "tradeCount": 4,
- "asOfEpoch": 1797023553636
+ "asOfEpoch": 1797023968143
 }
