@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 7:46 PM CT",
+ "asOf": "Fri Dec 11, 2026, 7:51 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -72,7 +72,7 @@
    "stop": "5.7042",
    "target": "trailing",
    "timeIn": "18:14 CT",
-   "held": "1h 31m",
+   "held": "1h 36m",
    "setup": "CRB",
    "value": "$244.54"
   }
@@ -585,6 +585,18 @@
   {
    "label": "19:44",
    "equity": 507.59
+  },
+  {
+   "label": "19:46",
+   "equity": 507.59
+  },
+  {
+   "label": "19:48",
+   "equity": 507.59
+  },
+  {
+   "label": "19:50",
+   "equity": 507.76
   }
  ],
  "startValue": 500.0,
@@ -670,7 +682,7 @@
  "tradeCount": 7,
  "scanners": {
   "asOf": "12-11 19:43 CT",
-  "ageMin": 2.7,
+  "ageMin": 7.8,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
   "cryptoAsOf": "12-11 19:43",
@@ -1304,5 +1316,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797039969453
+ "asOfEpoch": 1797040272076
 }
