@@ -1,5 +1,5 @@
 {
- "asOf": "Sat Dec 12, 2026, 5:22 PM CT",
+ "asOf": "Sat Dec 12, 2026, 5:29 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -1013,6 +1013,14 @@
   {
    "label": "12-12 17:21",
    "equity": 498.2
+  },
+  {
+   "label": "12-12 17:24",
+   "equity": 498.2
+  },
+  {
+   "label": "12-12 17:28",
+   "equity": 498.2
   }
  ],
  "startValue": 500.0,
@@ -1131,7 +1139,7 @@
  "tradeCount": 10,
  "scanners": {
   "asOf": "12-12 17:22 CT",
-  "ageMin": 0.2,
+  "ageMin": 7.8,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
   "cryptoAsOf": "12-12 17:22",
@@ -1765,5 +1773,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797117736767
+ "asOfEpoch": 1797118191405
 }
