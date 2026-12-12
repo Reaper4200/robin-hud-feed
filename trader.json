@@ -1,5 +1,5 @@
 {
- "asOf": "Sat Dec 12, 2026, 1:45 PM CT",
+ "asOf": "Sat Dec 12, 2026, 1:50 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -901,6 +901,14 @@
   {
    "label": "12-12 13:45",
    "equity": 506.71
+  },
+  {
+   "label": "12-12 13:47",
+   "equity": 506.71
+  },
+  {
+   "label": "12-12 13:49",
+   "equity": 506.71
   }
  ],
  "startValue": 500.0,
@@ -996,13 +1004,13 @@
  ],
  "tradeCount": 8,
  "scanners": {
-  "asOf": "12-12 13:37 CT",
-  "ageMin": 8.2,
+  "asOf": "12-12 13:48 CT",
+  "ageMin": 2.6,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
-  "cryptoAsOf": "12-12 13:37",
+  "cryptoAsOf": "12-12 13:48",
   "spyChg": "+0.28%",
-  "note": "Stock market closed: stock desks show the last session (12-11 14:59 CT). Crypto desks scan 24/7 (last 13:37 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-11 14:59 CT). Crypto desks scan 24/7 (last 13:48 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1246,7 +1254,7 @@
     "etfTone": "success",
     "strength": -0.06,
     "strengthLabel": "-0.06",
-    "rank": 4,
+    "rank": 5,
     "status": "closed",
     "statusLabel": "closed \u00b7 last session 12-11 14:59 CT",
     "statusTone": "neutral",
@@ -1378,41 +1386,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "+2.33%",
-    "etfChgNum": 2.33,
+    "etfChg": "+2.34%",
+    "etfChgNum": 2.34,
     "etfChgBasis": "24h",
     "etfTone": "success",
-    "strength": -0.11,
-    "strengthLabel": "-0.11",
-    "rank": 5,
+    "strength": 0.08,
+    "strengthLabel": "+0.08",
+    "rank": 4,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 13:37 CT",
+    "statusLabel": "scanning \u00b7 13:48 CT",
     "statusTone": "success",
-    "asOf": "12-12 13:37",
+    "asOf": "12-12 13:48",
     "topPick": "LTC",
-    "topPickChg": "+0.5%",
+    "topPickChg": "+0.6%",
     "topPickTone": "success",
-    "topPickScore": 2.49,
+    "topPickScore": 2.6,
     "top3": [
      {
       "symbol": "LTC",
-      "chg": "+0.5%",
-      "score": 2.49,
-      "reason": "1h -0.5%, 4h +1.0%, 24h +0.5%, vol 0.6x, above 24h VWAP/EMA20, 0.6% under 4h high",
+      "chg": "+0.6%",
+      "score": 2.6,
+      "reason": "1h -0.4%, 4h +1.1%, 24h +0.6%, vol 0.6x, above 24h VWAP/EMA20, 0.7% under 4h high",
+      "entryReady": false
+     },
+     {
+      "symbol": "XRP",
+      "chg": "+1.6%",
+      "score": 2.44,
+      "reason": "1h +0.1%, 4h -0.6%, 24h +1.6%, vol 0.7x, above 24h VWAP/EMA20, 0.9% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "ETH",
-      "chg": "+1.6%",
+      "chg": "+1.4%",
       "score": 2.42,
-      "reason": "1h +0.2%, 4h -0.6%, 24h +1.6%, vol 0.4x, above 24h VWAP/EMA20, 0.8% under 4h high",
-      "entryReady": false
-     },
-     {
-      "symbol": "DOGE",
-      "chg": "+1.0%",
-      "score": 1.58,
-      "reason": "1h -0.1%, 4h -0.6%, 24h +1.0%, vol 1.3x, above 24h VWAP, 1.0% under 4h high",
+      "reason": "1h +0.2%, 4h -0.7%, 24h +1.4%, vol 0.5x, above 24h VWAP/EMA20, 0.8% under 4h high",
       "entryReady": false
      }
     ],
@@ -1432,9 +1440,9 @@
     "strengthLabel": "+0.71",
     "rank": 2,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 13:37 CT",
+    "statusLabel": "scanning \u00b7 13:48 CT",
     "statusTone": "success",
-    "asOf": "12-12 13:37",
+    "asOf": "12-12 13:48",
     "topPick": "VVV",
     "topPickChg": "+1.5%",
     "topPickTone": "success",
@@ -1479,12 +1487,12 @@
     "strength": 0.44
    },
    {
-    "sector": "Consumer",
-    "strength": -0.06
+    "sector": "Crypto majors",
+    "strength": 0.08
    },
    {
-    "sector": "Crypto majors",
-    "strength": -0.11
+    "sector": "Consumer",
+    "strength": -0.06
    },
    {
     "sector": "Tech",
@@ -1631,5 +1639,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797104748494
+ "asOfEpoch": 1797105050608
 }
