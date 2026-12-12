@@ -1,5 +1,5 @@
 {
- "asOf": "Sat Dec 12, 2026, 2:14 AM CT",
+ "asOf": "Sat Dec 12, 2026, 2:34 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -913,6 +913,26 @@
   {
    "label": "12-12 02:13",
    "equity": 506.71
+  },
+  {
+   "label": "12-12 02:24",
+   "equity": 506.71
+  },
+  {
+   "label": "12-12 02:25",
+   "equity": 506.71
+  },
+  {
+   "label": "12-12 02:27",
+   "equity": 506.71
+  },
+  {
+   "label": "12-12 02:33",
+   "equity": 506.71
+  },
+  {
+   "label": "12-12 02:34",
+   "equity": 506.71
   }
  ],
  "startValue": 500.0,
@@ -1008,13 +1028,13 @@
  ],
  "tradeCount": 8,
  "scanners": {
-  "asOf": "12-12 02:13 CT",
-  "ageMin": 0.8,
+  "asOf": "12-12 02:25 CT",
+  "ageMin": 9.6,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
-  "cryptoAsOf": "12-12 02:13",
+  "cryptoAsOf": "12-12 02:25",
   "spyChg": "+0.28%",
-  "note": "Stock market closed: stock desks show the last session (12-11 14:59 CT). Crypto desks scan 24/7 (last 02:13 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-11 14:59 CT). Crypto desks scan 24/7 (last 02:25 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1390,41 +1410,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "+2.39%",
-    "etfChgNum": 2.39,
+    "etfChg": "+2.62%",
+    "etfChgNum": 2.62,
     "etfChgBasis": "24h",
     "etfTone": "success",
-    "strength": 1.0,
-    "strengthLabel": "+1.00",
+    "strength": 1.38,
+    "strengthLabel": "+1.38",
     "rank": 3,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 02:13 CT",
+    "statusLabel": "scanning \u00b7 02:25 CT",
     "statusTone": "success",
-    "asOf": "12-12 02:13",
-    "topPick": "SOL",
-    "topPickChg": "+1.9%",
+    "asOf": "12-12 02:25",
+    "topPick": "LTC",
+    "topPickChg": "+6.7%",
     "topPickTone": "success",
-    "topPickScore": 2.63,
+    "topPickScore": 3.82,
     "top3": [
      {
-      "symbol": "SOL",
-      "chg": "+1.9%",
-      "score": 2.63,
-      "reason": "1h +0.1%, 4h +0.1%, 24h +1.8%, vol 0.4x, above 24h VWAP/EMA20, 0.4% under 4h high",
-      "entryReady": false
-     },
-     {
-      "symbol": "ADA",
-      "chg": "+1.5%",
-      "score": 2.41,
-      "reason": "1h +0.0%, 4h -0.3%, 24h +1.5%, vol 0.4x, above 24h VWAP/EMA20, 0.8% under 4h high",
+      "symbol": "LTC",
+      "chg": "+6.7%",
+      "score": 3.82,
+      "reason": "1h +0.5%, 4h +1.8%, 24h +6.7%, vol 0.4x, above 24h VWAP/EMA20, 0.4% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "DOGE",
-      "chg": "+1.9%",
-      "score": 1.86,
-      "reason": "1h -0.1%, 4h -0.1%, 24h +1.9%, vol 1.2x, above 24h VWAP, 0.6% under 4h high",
+      "chg": "+2.0%",
+      "score": 3.54,
+      "reason": "1h +0.0%, 4h +0.4%, 24h +2.0%, vol 2.0x, above 24h VWAP/EMA20, 0.3% under 4h high",
+      "entryReady": false
+     },
+     {
+      "symbol": "LINK",
+      "chg": "+3.9%",
+      "score": 2.86,
+      "reason": "1h +0.1%, 4h +0.4%, 24h +3.9%, vol 0.2x, above 24h VWAP/EMA20, 0.2% under 4h high",
       "entryReady": false
      }
     ],
@@ -1436,45 +1456,38 @@
     "short": "Alt pumpers",
     "asset": "crypto",
     "etf": "Top-5 pumper avg",
-    "etfChg": "+8.71%",
-    "etfChgNum": 8.71,
+    "etfChg": "+12.03%",
+    "etfChgNum": 12.03,
     "etfChgBasis": "24h",
     "etfTone": "success",
-    "strength": 2.53,
-    "strengthLabel": "+2.53",
+    "strength": 3.58,
+    "strengthLabel": "+3.58",
     "rank": 2,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 02:13 CT",
+    "statusLabel": "scanning \u00b7 02:25 CT",
     "statusTone": "success",
-    "asOf": "12-12 02:13",
+    "asOf": "12-12 02:25",
     "topPick": "PROS",
-    "topPickChg": "+19.2%",
+    "topPickChg": "+19.9%",
     "topPickTone": "success",
-    "topPickScore": 5.71,
+    "topPickScore": 6.17,
     "top3": [
      {
       "symbol": "PROS",
-      "chg": "+19.2%",
-      "score": 5.71,
-      "reason": "1h +4.5%, 4h +2.4%, 24h +19.2%, vol 0.9x, $4M 24h vol (engine pump scanner)",
+      "chg": "+19.9%",
+      "score": 6.17,
+      "reason": "1h +4.5%, 4h +2.7%, 24h +19.9%, vol 1.3x, $4M 24h vol (engine pump scanner)",
       "entryReady": false
      },
      {
       "symbol": "ZEC",
       "chg": "+4.2%",
-      "score": 1.28,
-      "reason": "1h -0.5%, 4h +1.6%, 24h +4.2%, vol 0.7x, $117M 24h vol (engine pump scanner)",
-      "entryReady": false
-     },
-     {
-      "symbol": "HYPE",
-      "chg": "+2.7%",
-      "score": 1.01,
-      "reason": "1h -0.1%, 4h +1.4%, 24h +2.7%, vol 0.4x, $31M 24h vol (engine pump scanner)",
+      "score": 0.96,
+      "reason": "1h -0.5%, 4h +1.6%, 24h +4.2%, vol 0.4x, $116M 24h vol (engine pump scanner)",
       "entryReady": false
      }
     ],
-    "scanned": 3
+    "scanned": 2
    }
   ],
   "strengthChart": [
@@ -1484,11 +1497,11 @@
    },
    {
     "sector": "Alt pumpers",
-    "strength": 2.53
+    "strength": 3.58
    },
    {
     "sector": "Crypto majors",
-    "strength": 1.0
+    "strength": 1.38
    },
    {
     "sector": "Small-cap",
@@ -1643,5 +1656,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797063247943
+ "asOfEpoch": 1797064494866
 }
