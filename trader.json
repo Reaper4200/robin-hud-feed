@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 11, 2026, 7:56 PM CT",
+ "asOf": "Fri Dec 11, 2026, 8:01 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -40,18 +40,18 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$507.51",
+  "equity": "$508.06",
   "cash": "$263.01",
-  "positionsValue": "$244.50",
+  "positionsValue": "$245.05",
   "realized": "+$5.79",
   "stockRealized": "+$5.79",
   "cryptoRealized": "+$0.00",
-  "unrealized": "+$1.72",
-  "todayPnl": "+$7.51",
-  "todayPnlPct": "+1.50%",
+  "unrealized": "+$2.27",
+  "todayPnl": "+$8.06",
+  "todayPnlPct": "+1.61%",
   "todayTone": "success",
-  "totalPnl": "+$7.51",
-  "totalPnlPct": "+1.50%",
+  "totalPnl": "+$8.06",
+  "totalPnlPct": "+1.61%",
   "totalTone": "success",
   "dayStart": "$500.00",
   "openCount": 1,
@@ -66,15 +66,15 @@
    "asset": "crypto",
    "shares": "42.625020",
    "entry": "5.6957",
-   "last": "5.7360",
-   "unrealized": "+$1.72 (+0.71%)",
+   "last": "5.7490",
+   "unrealized": "+$2.27 (+0.94%)",
    "unrealizedTone": "success",
    "stop": "5.7042",
    "target": "trailing",
    "timeIn": "18:14 CT",
-   "held": "1h 41m",
+   "held": "1h 46m",
    "setup": "CRB",
-   "value": "$244.50"
+   "value": "$245.05"
   }
  ],
  "equityCurve": [
@@ -609,6 +609,18 @@
   {
    "label": "19:54",
    "equity": 507.76
+  },
+  {
+   "label": "19:56",
+   "equity": 507.64
+  },
+  {
+   "label": "19:58",
+   "equity": 507.64
+  },
+  {
+   "label": "20:00",
+   "equity": 507.93
   }
  ],
  "startValue": 500.0,
@@ -694,7 +706,7 @@
  "tradeCount": 7,
  "scanners": {
   "asOf": "12-11 19:53 CT",
-  "ageMin": 2.5,
+  "ageMin": 7.6,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
   "cryptoAsOf": "12-11 19:53",
@@ -1328,5 +1340,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797040574391
+ "asOfEpoch": 1797040876969
 }
