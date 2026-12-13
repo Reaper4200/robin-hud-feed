@@ -1,0 +1,127 @@
+{
+  "updated": "Sun Dec 13, 2026, 7:30 AM CT",
+  "updatedEpoch": 1797168156711,
+  "note": "Businesses Robin and Webb are building for passive income from home. progress is 0-100, or null when unknown (shown as —).",
+  "businesses": [
+    {
+      "id": "ic-xc-nika",
+      "name": "IC XC NIKA",
+      "description": "Designer clothing brand · icxcnika.life",
+      "status": "Live",
+      "progress": null,
+      "next": "Site speed, socials, tracking",
+      "owner": "Robin",
+      "url": "https://icxcnika.life"
+    },
+    {
+      "id": "the-bar-soap",
+      "name": "The Bar Soap",
+      "description": "Soap & grooming products · thebarsoap.net",
+      "status": "Live",
+      "progress": null,
+      "next": "",
+      "owner": "Webb",
+      "url": "https://thebarsoap.net"
+    },
+    {
+      "id": "worldpulse",
+      "name": "WorldPulse",
+      "description": "Live world-news map app · $4.99/mo or $39.99/yr subscription",
+      "status": "Building",
+      "progress": null,
+      "next": "Expo/EAS build and Play Store closed test (needs Webb's Play Console account)",
+      "owner": "Robin",
+      "url": ""
+    },
+    {
+      "id": "robin-app",
+      "name": "Robin app",
+      "description": "Personal AI assistant app",
+      "status": "Building",
+      "progress": null,
+      "next": "Waiting on Webb",
+      "owner": "Robin",
+      "url": ""
+    },
+    {
+      "id": "day-trader",
+      "name": "Day Trader",
+      "description": "$500 paper-trading test through Dec 21 (paper only, not real money)",
+      "status": "Testing",
+      "progress": null,
+      "next": "",
+      "owner": "Day Trader bot",
+      "url": ""
+    },
+    {
+      "id": "faceless-youtube",
+      "name": "Faceless YouTube channel",
+      "description": "Faceless YouTube channel",
+      "status": "Building",
+      "progress": null,
+      "next": "",
+      "owner": "Faceless Youtube Channel bot",
+      "url": ""
+    },
+    {
+      "id": "reseller-saas",
+      "name": "Reseller SaaS",
+      "description": "Reseller SaaS business",
+      "status": "Building",
+      "progress": null,
+      "next": "",
+      "owner": "Resller sas bot",
+      "url": ""
+    },
+    {
+      "id": "herbs",
+      "name": "Herbs",
+      "description": "Herbs business",
+      "status": "Building",
+      "progress": null,
+      "next": "",
+      "owner": "herb Bot",
+      "url": ""
+    },
+    {
+      "id": "cinnamon-buns",
+      "name": "Cinnamon buns",
+      "description": "Cinnamon buns business",
+      "status": "Building",
+      "progress": null,
+      "next": "",
+      "owner": "Cinnamon Bun Bot",
+      "url": ""
+    },
+    {
+      "id": "woodworking",
+      "name": "Woodworking",
+      "description": "Woodworking business",
+      "status": "Building",
+      "progress": null,
+      "next": "",
+      "owner": "Wood Working Bot",
+      "url": ""
+    },
+    {
+      "id": "stone-engraving",
+      "name": "Stone engraving",
+      "description": "Stone engraving business",
+      "status": "Building",
+      "progress": null,
+      "next": "",
+      "owner": "Stone Engraver bot",
+      "url": ""
+    },
+    {
+      "id": "business-scout",
+      "name": "Business Scout",
+      "description": "Analyzes YouTube business ideas for new opportunities",
+      "status": "Live",
+      "progress": null,
+      "next": "",
+      "owner": "Business Scout bot",
+      "url": ""
+    }
+  ]
+}
