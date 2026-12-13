@@ -1,5 +1,5 @@
 {
- "asOf": "Sun Dec 13, 2026, 8:39 AM CT",
+ "asOf": "Sun Dec 13, 2026, 8:47 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -807,7 +807,7 @@
    "equity": 495.09
   },
   {
-   "label": "12-13 08:38",
+   "label": "12-13 08:42",
    "equity": 495.09
   }
  ],
@@ -1026,7 +1026,7 @@
  "tradeCount": 19,
  "scanners": {
   "asOf": "12-13 08:38 CT",
-  "ageMin": 1.3,
+  "ageMin": 8.9,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
   "cryptoAsOf": "12-13 08:38",
@@ -1507,30 +1507,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "110 trending, 5 safe, 1 signal",
+    "statusLabel": "104 trending, 5 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-13 08:37",
+    "asOf": "12-13 08:42",
     "topPick": "BEAT",
-    "topPickChg": "+8.5%",
+    "topPickChg": "+10.2%",
     "topPickTone": "success",
-    "topPickScore": 24.2,
+    "topPickScore": 24.5,
     "top3": [
      {
       "symbol": "BEAT",
-      "chg": "+8.5%",
-      "score": 24.2,
+      "chg": "+10.2%",
+      "score": 24.5,
       "reason": "safe",
-      "entryReady": true
+      "entryReady": false
      },
      {
       "symbol": "JOB",
-      "chg": "-1.4%",
-      "score": 18.1,
+      "chg": "+1.2%",
+      "score": 21.5,
+      "reason": "safe",
+      "entryReady": false
+     },
+     {
+      "symbol": "CALYPSO",
+      "chg": "-14.2%",
+      "score": 13.8,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 110
+    "scanned": 104
    }
   ],
   "strengthChart": [
@@ -1699,5 +1706,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797172785708
+ "asOfEpoch": 1797173239210
 }
