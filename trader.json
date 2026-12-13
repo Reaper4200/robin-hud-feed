@@ -1,5 +1,5 @@
 {
- "asOf": "Sun Dec 13, 2026, 5:41 AM CT",
+ "asOf": "Sun Dec 13, 2026, 5:46 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -40,18 +40,18 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$498.79",
+  "equity": "$496.28",
   "cash": "$422.57",
-  "positionsValue": "$76.22",
+  "positionsValue": "$73.71",
   "realized": "-$2.42",
   "stockRealized": "+$5.79",
   "cryptoRealized": "-$8.21",
-  "unrealized": "+$1.21",
-  "todayPnl": "-$0.79",
-  "todayPnlPct": "-0.16%",
+  "unrealized": "-$1.30",
+  "todayPnl": "-$3.30",
+  "todayPnlPct": "-0.66%",
   "todayTone": "warning",
-  "totalPnl": "-$1.21",
-  "totalPnlPct": "-0.24%",
+  "totalPnl": "-$3.72",
+  "totalPnlPct": "-0.74%",
   "totalTone": "warning",
   "dayStart": "$499.58",
   "openCount": 1,
@@ -66,15 +66,15 @@
    "asset": "crypto",
    "shares": "60585.75",
    "entry": "0.00123",
-   "last": "0.00126",
-   "unrealized": "+$1.21 (+2.12%)",
-   "unrealizedTone": "success",
+   "last": "0.00122",
+   "unrealized": "-$1.30 (-1.24%)",
+   "unrealizedTone": "warning",
    "stop": "0.00105",
    "target": "trailing",
    "timeIn": "03:27 CT",
-   "held": "2h 13m",
+   "held": "2h 19m",
    "setup": "PUMPFUN",
-   "value": "$76.22"
+   "value": "$73.71"
   }
  ],
  "equityCurve": [
@@ -979,8 +979,12 @@
    "equity": 498.29
   },
   {
-   "label": "12-13 05:41",
-   "equity": 498.79
+   "label": "12-13 05:43",
+   "equity": 497.62
+  },
+  {
+   "label": "12-13 05:45",
+   "equity": 499.12
   }
  ],
  "startValue": 500.0,
@@ -1187,7 +1191,7 @@
  "tradeCount": 18,
  "scanners": {
   "asOf": "12-13 05:41 CT",
-  "ageMin": 0.6,
+  "ageMin": 5.6,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
   "cryptoAsOf": "12-13 05:41",
@@ -1668,23 +1672,30 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "109 trending, 5 safe, 0 signal",
+    "statusLabel": "115 trending, 5 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-13 05:41",
+    "asOf": "12-13 05:45",
     "topPick": "Punch",
-    "topPickChg": "-3.6%",
+    "topPickChg": "-5.8%",
     "topPickTone": "danger",
-    "topPickScore": 13.6,
+    "topPickScore": 12.8,
     "top3": [
      {
       "symbol": "Punch",
-      "chg": "-3.6%",
-      "score": 13.6,
+      "chg": "-5.8%",
+      "score": 12.8,
+      "reason": "safe",
+      "entryReady": false
+     },
+     {
+      "symbol": "BEAT",
+      "chg": "-8.5%",
+      "score": 7.3,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 109
+    "scanned": 115
    }
   ],
   "strengthChart": [
@@ -1853,5 +1864,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797162107073
+ "asOfEpoch": 1797162409512
 }
