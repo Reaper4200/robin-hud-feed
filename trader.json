@@ -1,5 +1,5 @@
 {
- "asOf": "Sun Dec 13, 2026, 5:21 AM CT",
+ "asOf": "Sun Dec 13, 2026, 5:31 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -40,19 +40,19 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$500.40",
+  "equity": "$498.81",
   "cash": "$422.57",
-  "positionsValue": "$77.83",
+  "positionsValue": "$76.24",
   "realized": "-$2.42",
   "stockRealized": "+$5.79",
   "cryptoRealized": "-$8.21",
-  "unrealized": "+$2.82",
-  "todayPnl": "+$0.82",
-  "todayPnlPct": "+0.16%",
-  "todayTone": "success",
-  "totalPnl": "+$0.40",
-  "totalPnlPct": "+0.08%",
-  "totalTone": "success",
+  "unrealized": "+$1.23",
+  "todayPnl": "-$0.77",
+  "todayPnlPct": "-0.15%",
+  "todayTone": "warning",
+  "totalPnl": "-$1.19",
+  "totalPnlPct": "-0.24%",
+  "totalTone": "warning",
   "dayStart": "$499.58",
   "openCount": 1,
   "closedTrades": 9,
@@ -66,15 +66,15 @@
    "asset": "crypto",
    "shares": "60585.75",
    "entry": "0.00123",
-   "last": "0.00128",
-   "unrealized": "+$2.82 (+4.28%)",
+   "last": "0.00126",
+   "unrealized": "+$1.23 (+2.15%)",
    "unrealizedTone": "success",
    "stop": "0.00105",
    "target": "trailing",
    "timeIn": "03:27 CT",
-   "held": "1h 53m",
+   "held": "2h 03m",
    "setup": "PUMPFUN",
-   "value": "$77.83"
+   "value": "$76.24"
   }
  ],
  "equityCurve": [
@@ -965,6 +965,14 @@
   {
    "label": "12-13 05:20",
    "equity": 499.41
+  },
+  {
+   "label": "12-13 05:28",
+   "equity": 498.79
+  },
+  {
+   "label": "12-13 05:30",
+   "equity": 498.79
   }
  ],
  "startValue": 500.0,
@@ -1170,13 +1178,13 @@
  ],
  "tradeCount": 18,
  "scanners": {
-  "asOf": "12-13 05:20 CT",
-  "ageMin": 1.0,
+  "asOf": "12-13 05:30 CT",
+  "ageMin": 0.9,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
-  "cryptoAsOf": "12-13 05:20",
+  "cryptoAsOf": "12-13 05:30",
   "spyChg": "+0.28%",
-  "note": "Stock market closed: stock desks show the last session (12-11 14:59 CT). Crypto desks scan 24/7 (last 05:20 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-11 14:59 CT). Crypto desks scan 24/7 (last 05:30 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1420,7 +1428,7 @@
     "etfTone": "success",
     "strength": -0.06,
     "strengthLabel": "-0.06",
-    "rank": 4,
+    "rank": 5,
     "status": "closed",
     "statusLabel": "closed \u00b7 last session 12-11 14:59 CT",
     "statusTone": "neutral",
@@ -1552,41 +1560,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "-0.07%",
-    "etfChgNum": -0.07,
+    "etfChg": "+0.18%",
+    "etfChgNum": 0.18,
     "etfChgBasis": "24h",
     "etfTone": "neutral",
-    "strength": -0.08,
-    "strengthLabel": "-0.08",
-    "rank": 5,
+    "strength": -0.01,
+    "strengthLabel": "-0.01",
+    "rank": 4,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 05:20 CT",
+    "statusLabel": "scanning \u00b7 05:30 CT",
     "statusTone": "success",
-    "asOf": "12-13 05:20",
+    "asOf": "12-13 05:30",
     "topPick": "AVAX",
-    "topPickChg": "+0.5%",
+    "topPickChg": "+0.8%",
     "topPickTone": "success",
-    "topPickScore": 3.25,
+    "topPickScore": 3.64,
     "top3": [
      {
       "symbol": "AVAX",
-      "chg": "+0.5%",
-      "score": 3.25,
-      "reason": "1h -0.1%, 4h +0.4%, 24h +0.5%, vol 1.9x, above 24h VWAP/EMA20, 0.3% under 4h high",
+      "chg": "+0.8%",
+      "score": 3.64,
+      "reason": "1h +0.5%, 4h +0.6%, 24h +0.8%, vol 1.8x, above 24h VWAP/EMA20, 0.1% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "DOT",
-      "chg": "+4.1%",
-      "score": 2.86,
-      "reason": "1h -0.1%, 4h +0.7%, 24h +4.1%, vol 0.6x, above 24h VWAP/EMA20, 0.9% under 4h high",
+      "chg": "+3.9%",
+      "score": 2.88,
+      "reason": "1h +0.2%, 4h +0.2%, 24h +3.9%, vol 0.6x, above 24h VWAP/EMA20, 1.0% under 4h high",
       "entryReady": false
      },
      {
-      "symbol": "LINK",
-      "chg": "+0.6%",
-      "score": 2.32,
-      "reason": "1h -0.2%, 4h +0.1%, 24h +0.6%, vol 0.3x, above 24h VWAP/EMA20, 0.4% under 4h high",
+      "symbol": "ETH",
+      "chg": "+1.1%",
+      "score": 2.27,
+      "reason": "1h +0.1%, 4h -0.8%, 24h +1.1%, vol 0.6x, above 24h VWAP/EMA20, 1.1% under 4h high",
       "entryReady": false
      }
     ],
@@ -1606,9 +1614,9 @@
     "strengthLabel": "+0.92",
     "rank": 2,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 05:20 CT",
+    "statusLabel": "scanning \u00b7 05:30 CT",
     "statusTone": "success",
-    "asOf": "12-13 05:20",
+    "asOf": "12-13 05:30",
     "topPick": "QNT",
     "topPickChg": "+5.5%",
     "topPickTone": "success",
@@ -1652,30 +1660,30 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "121 trending, 5 safe, 0 signal",
+    "statusLabel": "126 trending, 5 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-13 05:20",
+    "asOf": "12-13 05:28",
     "topPick": "Punch",
-    "topPickChg": "-4.4%",
+    "topPickChg": "-2.8%",
     "topPickTone": "danger",
-    "topPickScore": 21.8,
+    "topPickScore": 23.4,
     "top3": [
      {
       "symbol": "Punch",
-      "chg": "-4.4%",
-      "score": 21.8,
+      "chg": "-2.8%",
+      "score": 23.4,
       "reason": "safe",
       "entryReady": false
      },
      {
       "symbol": "BEAT",
-      "chg": "-1.7%",
-      "score": 19.1,
+      "chg": "-2.8%",
+      "score": 12.8,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 121
+    "scanned": 126
    }
   ],
   "strengthChart": [
@@ -1692,12 +1700,12 @@
     "strength": 0.44
    },
    {
-    "sector": "Consumer",
-    "strength": -0.06
+    "sector": "Crypto majors",
+    "strength": -0.01
    },
    {
-    "sector": "Crypto majors",
-    "strength": -0.08
+    "sector": "Consumer",
+    "strength": -0.06
    },
    {
     "sector": "Tech",
@@ -1844,5 +1852,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797160901120
+ "asOfEpoch": 1797161501660
 }
