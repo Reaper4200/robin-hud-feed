@@ -1,5 +1,5 @@
 {
- "asOf": "Mon Dec 14, 2026, 7:07 AM CT",
+ "asOf": "Mon Dec 14, 2026, 7:12 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 2,
@@ -923,7 +923,7 @@
    "equity": 460.22
   },
   {
-   "label": "12-14 07:05",
+   "label": "12-14 07:09",
    "equity": 460.22
   }
  ],
@@ -1230,7 +1230,7 @@
  "tradeCount": 27,
  "scanners": {
   "asOf": "12-14 07:03 CT",
-  "ageMin": 4.0,
+  "ageMin": 9.4,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
   "cryptoAsOf": "12-14 07:03",
@@ -1711,37 +1711,30 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "118 trending, 7 safe, 0 signal",
+    "statusLabel": "111 trending, 7 safe, 1 signal",
     "statusTone": "success",
-    "asOf": "12-14 07:02",
-    "topPick": "WEIGHTS",
-    "topPickChg": "+8.6%",
+    "asOf": "12-14 07:07",
+    "topPick": "TWO",
+    "topPickChg": "+12.6%",
     "topPickTone": "success",
-    "topPickScore": 16.8,
+    "topPickScore": 28.1,
     "top3": [
      {
-      "symbol": "WEIGHTS",
-      "chg": "+8.6%",
-      "score": 16.8,
-      "reason": "safe",
-      "entryReady": false
-     },
-     {
       "symbol": "TWO",
-      "chg": "+0.1%",
-      "score": 12.2,
+      "chg": "+12.6%",
+      "score": 28.1,
       "reason": "safe",
-      "entryReady": false
+      "entryReady": true
      },
      {
-      "symbol": "BEAT",
-      "chg": "-24.0%",
-      "score": 0.8,
+      "symbol": "WEIGHTS",
+      "chg": "+6.1%",
+      "score": 18.6,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 118
+    "scanned": 111
    }
   ],
   "strengthChart": [
@@ -1910,5 +1903,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797253644013
+ "asOfEpoch": 1797253973019
 }
