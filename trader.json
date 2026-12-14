@@ -1,5 +1,5 @@
 {
- "asOf": "Mon Dec 14, 2026, 3:33 PM CT",
+ "asOf": "Mon Dec 14, 2026, 3:42 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 2,
@@ -40,25 +40,25 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$447.91",
+  "equity": "$446.13",
   "cash": "$383.57",
-  "positionsValue": "$64.34",
+  "positionsValue": "$62.55",
   "realized": "-$48.34",
   "stockRealized": "-$2.62",
   "cryptoRealized": "-$45.72",
-  "unrealized": "-$3.75",
-  "todayPnl": "-$27.61",
-  "todayPnlPct": "-5.81%",
+  "unrealized": "-$5.53",
+  "todayPnl": "-$29.39",
+  "todayPnlPct": "-6.18%",
   "todayTone": "warning",
-  "totalPnl": "-$52.09",
-  "totalPnlPct": "-10.42%",
+  "totalPnl": "-$53.87",
+  "totalPnlPct": "-10.77%",
   "totalTone": "warning",
   "dayStart": "$475.52",
   "openCount": 1,
   "closedTrades": 23,
   "winRate": "43%",
   "peak": "$513.14",
-  "low": "$449.35"
+  "low": "$446.64"
  },
  "positions": [
   {
@@ -66,15 +66,15 @@
    "asset": "crypto",
    "shares": "78904.53",
    "entry": "0.000859",
-   "last": "0.000815",
-   "unrealized": "-$3.75 (-5.04%)",
+   "last": "0.000793",
+   "unrealized": "-$5.53 (-7.67%)",
    "unrealizedTone": "warning",
    "stop": "0.00073",
    "target": "trailing",
    "timeIn": "15:26 CT",
-   "held": "6 min",
+   "held": "16 min",
    "setup": "PUMPFUN",
-   "value": "$64.34"
+   "value": "$62.55"
   }
  ],
  "equityCurve": [
@@ -963,8 +963,12 @@
    "equity": 451.66
   },
   {
-   "label": "12-14 15:28",
-   "equity": 449.35
+   "label": "12-14 15:33",
+   "equity": 446.65
+  },
+  {
+   "label": "12-14 15:35",
+   "equity": 446.64
   }
  ],
  "startValue": 500.0,
@@ -1413,7 +1417,7 @@
  "tradeCount": 45,
  "scanners": {
   "asOf": "12-14 15:27 CT",
-  "ageMin": 5.8,
+  "ageMin": 15.0,
   "stocksLive": false,
   "stocksAsOf": "12-14 14:59",
   "cryptoAsOf": "12-14 15:27",
@@ -1894,30 +1898,23 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "99 trending, 6 safe, 1 signal",
+    "statusLabel": "90 trending, 6 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-14 15:26",
+    "asOf": "12-14 15:33",
     "topPick": "BROK",
-    "topPickChg": "+7.7%",
+    "topPickChg": "+5.1%",
     "topPickTone": "success",
-    "topPickScore": 28.6,
+    "topPickScore": 18.9,
     "top3": [
      {
       "symbol": "BROK",
-      "chg": "+7.7%",
-      "score": 28.6,
-      "reason": "safe",
-      "entryReady": true
-     },
-     {
-      "symbol": "TWO",
-      "chg": "+2.6%",
-      "score": 19.2,
+      "chg": "+5.1%",
+      "score": 18.9,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 99
+    "scanned": 90
    }
   ],
   "strengthChart": [
@@ -2086,5 +2083,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797283992815
+ "asOfEpoch": 1797284543966
 }
