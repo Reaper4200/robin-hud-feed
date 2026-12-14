@@ -40,18 +40,18 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$477.71",
+  "equity": "$478.32",
   "cash": "$247.02",
-  "positionsValue": "$230.69",
+  "positionsValue": "$231.30",
   "realized": "-$23.20",
   "stockRealized": "+$5.79",
   "cryptoRealized": "-$28.99",
-  "unrealized": "+$1.83",
-  "todayPnl": "-$21.87",
-  "todayPnlPct": "-4.38%",
+  "unrealized": "+$2.43",
+  "todayPnl": "-$21.26",
+  "todayPnlPct": "-4.26%",
   "todayTone": "warning",
-  "totalPnl": "-$22.29",
-  "totalPnlPct": "-4.46%",
+  "totalPnl": "-$21.68",
+  "totalPnlPct": "-4.34%",
   "totalTone": "warning",
   "dayStart": "$499.58",
   "openCount": 1,
@@ -66,15 +66,15 @@
    "asset": "crypto",
    "shares": "1834.968185",
    "entry": "0.1247",
-   "last": "0.1257",
-   "unrealized": "+$1.83 (+0.80%)",
+   "last": "0.1260",
+   "unrealized": "+$2.43 (+1.06%)",
    "unrealizedTone": "success",
    "stop": "0.1235",
    "target": "trailing",
    "timeIn": "19:22 CT",
    "held": "1h 07m",
    "setup": "PUMP",
-   "value": "$230.69"
+   "value": "$231.30"
   }
  ],
  "equityCurve": [
@@ -1955,5 +1955,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797215424004
+ "asOfEpoch": 1797215801447
 }
