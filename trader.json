@@ -1,5 +1,5 @@
 {
- "asOf": "Sun Dec 13, 2026, 11:12 PM CT",
+ "asOf": "Sun Dec 13, 2026, 11:29 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 1,
@@ -839,7 +839,11 @@
    "equity": 475.52
   },
   {
-   "label": "12-13 23:11",
+   "label": "12-13 23:23",
+   "equity": 475.52
+  },
+  {
+   "label": "12-13 23:28",
    "equity": 475.52
   }
  ],
@@ -1123,13 +1127,13 @@
  ],
  "tradeCount": 25,
  "scanners": {
-  "asOf": "12-13 23:02 CT",
-  "ageMin": 9.8,
+  "asOf": "12-13 23:23 CT",
+  "ageMin": 5.6,
   "stocksLive": false,
   "stocksAsOf": "12-11 14:59",
-  "cryptoAsOf": "12-13 23:02",
+  "cryptoAsOf": "12-13 23:23",
   "spyChg": "+0.28%",
-  "note": "Stock market closed: stock desks show the last session (12-11 14:59 CT). Crypto desks scan 24/7 (last 23:02 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-11 14:59 CT). Crypto desks scan 24/7 (last 23:23 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1505,41 +1509,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "-1.71%",
-    "etfChgNum": -1.71,
+    "etfChg": "-2.18%",
+    "etfChgNum": -2.18,
     "etfChgBasis": "24h",
     "etfTone": "danger",
-    "strength": -0.3,
-    "strengthLabel": "-0.30",
+    "strength": -0.27,
+    "strengthLabel": "-0.27",
     "rank": 6,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 23:02 CT",
+    "statusLabel": "scanning \u00b7 23:23 CT",
     "statusTone": "success",
-    "asOf": "12-13 23:02",
+    "asOf": "12-13 23:23",
     "topPick": "HBAR",
-    "topPickChg": "+1.9%",
+    "topPickChg": "+1.4%",
     "topPickTone": "success",
-    "topPickScore": 5.53,
+    "topPickScore": 5.04,
     "top3": [
      {
       "symbol": "HBAR",
-      "chg": "+1.9%",
-      "score": 5.53,
-      "reason": "1h +0.5%, 4h +1.4%, 24h +1.9%, vol 5.1x, above 24h VWAP/EMA20, 0.3% under 4h high",
+      "chg": "+1.4%",
+      "score": 5.04,
+      "reason": "1h +1.0%, 4h +1.5%, 24h +1.4%, vol 3.5x, above 24h VWAP/EMA20, 0.0% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "DOT",
-      "chg": "+4.8%",
-      "score": 4.63,
-      "reason": "1h +0.8%, 4h +2.9%, 24h +4.9%, vol 1.6x, above 24h VWAP/EMA20, 0.3% under 4h high",
+      "chg": "+4.0%",
+      "score": 4.9,
+      "reason": "1h +0.8%, 4h +2.4%, 24h +4.0%, vol 2.8x, above 24h VWAP/EMA20, 0.7% under 4h high",
       "entryReady": false
      },
      {
-      "symbol": "LINK",
-      "chg": "+0.8%",
-      "score": 3.33,
-      "reason": "1h +0.4%, 4h +0.4%, 24h +0.7%, vol 1.7x, above 24h VWAP/EMA20, 0.7% under 4h high",
+      "symbol": "XLM",
+      "chg": "-0.4%",
+      "score": 3.05,
+      "reason": "1h +0.7%, 4h +0.9%, 24h -0.4%, vol 4.0x, below 24h VWAP, 4h breakout +0.0%",
       "entryReady": false
      }
     ],
@@ -1559,9 +1563,9 @@
     "strengthLabel": "+0.00",
     "rank": 3,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 23:02 CT",
+    "statusLabel": "scanning \u00b7 23:23 CT",
     "statusTone": "success",
-    "asOf": "12-13 23:02",
+    "asOf": "12-13 23:23",
     "topPick": "none yet",
     "topPickChg": "\u2014",
     "topPickTone": "neutral",
@@ -1583,30 +1587,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "45 trending, 5 safe, 0 signal",
+    "statusLabel": "52 trending, 3 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-13 23:11",
-    "topPick": "BROK",
-    "topPickChg": "+17.2%",
+    "asOf": "12-13 23:27",
+    "topPick": "xQc",
+    "topPickChg": "+52.0%",
     "topPickTone": "success",
-    "topPickScore": 26.0,
+    "topPickScore": 58.1,
     "top3": [
      {
-      "symbol": "BROK",
-      "chg": "+17.2%",
-      "score": 26.0,
-      "reason": "safe",
+      "symbol": "xQc",
+      "chg": "+52.0%",
+      "score": 58.1,
+      "reason": "liquidity $21k; mcap $0.17M",
       "entryReady": false
      },
      {
-      "symbol": "CALYPSO",
-      "chg": "-12.9%",
-      "score": 4.9,
-      "reason": "safe",
+      "symbol": "AMC",
+      "chg": "+58.4%",
+      "score": 54.5,
+      "reason": "not graduated (bonding curve); liquidity $12k",
+      "entryReady": false
+     },
+     {
+      "symbol": "Calypso",
+      "chg": "+184.0%",
+      "score": 47.9,
+      "reason": "liquidity $6k; mcap $0.03M",
       "entryReady": false
      }
     ],
-    "scanned": 45
+    "scanned": 52
    }
   ],
   "strengthChart": [
@@ -1632,7 +1643,7 @@
    },
    {
     "sector": "Crypto majors",
-    "strength": -0.3
+    "strength": -0.27
    },
    {
     "sector": "Industrials",
@@ -1775,5 +1786,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797225132660
+ "asOfEpoch": 1797226155229
 }
