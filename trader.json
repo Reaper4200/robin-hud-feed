@@ -1,5 +1,5 @@
 {
- "asOf": "Mon Dec 14, 2026, 6:18 PM CT",
+ "asOf": "Mon Dec 14, 2026, 6:23 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 2,
@@ -981,6 +981,10 @@
   {
    "label": "12-14 18:16",
    "equity": 438.42
+  },
+  {
+   "label": "12-14 18:22",
+   "equity": 438.42
   }
  ],
  "startValue": 500.0,
@@ -1429,7 +1433,7 @@
  "tradeCount": 46,
  "scanners": {
   "asOf": "12-14 18:16 CT",
-  "ageMin": 1.2,
+  "ageMin": 6.5,
   "stocksLive": false,
   "stocksAsOf": "12-14 14:59",
   "cryptoAsOf": "12-14 18:16",
@@ -1910,37 +1914,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "103 trending, 10 safe, 0 signal",
+    "statusLabel": "105 trending, 7 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-14 18:16",
-    "topPick": "op",
-    "topPickChg": "+57.4%",
+    "asOf": "12-14 18:23",
+    "topPick": "MORPH",
+    "topPickChg": "+84.8%",
     "topPickTone": "success",
-    "topPickScore": 55.5,
+    "topPickScore": 67.0,
     "top3": [
      {
-      "symbol": "op",
-      "chg": "+57.4%",
-      "score": 55.5,
-      "reason": "not graduated (bonding curve); liquidity $5k",
+      "symbol": "MORPH",
+      "chg": "+84.8%",
+      "score": 67.0,
+      "reason": "liquidity $6k; mcap $0.04M",
       "entryReady": false
      },
      {
-      "symbol": "PEARL",
-      "chg": "+16.6%",
-      "score": 48.2,
-      "reason": "liquidity $18k; mcap $0.24M",
+      "symbol": "chud",
+      "chg": "+103.1%",
+      "score": 57.7,
+      "reason": "liquidity $28k; mcap $0.07M",
       "entryReady": false
      },
      {
-      "symbol": "LuckyCoin",
-      "chg": "+40.0%",
-      "score": 47.7,
-      "reason": "liquidity $10k; mcap $0.01M",
+      "symbol": "BDOG",
+      "chg": "+58.6%",
+      "score": 57.2,
+      "reason": "liquidity $16k; mcap $0.14M",
       "entryReady": false
      }
     ],
-    "scanned": 103
+    "scanned": 105
    }
   ],
   "strengthChart": [
@@ -2109,5 +2113,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797293885994
+ "asOfEpoch": 1797294200574
 }
