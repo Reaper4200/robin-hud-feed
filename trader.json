@@ -1,5 +1,5 @@
 {
- "asOf": "Mon Dec 14, 2026, 11:19 PM CT",
+ "asOf": "Mon Dec 14, 2026, 11:30 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 2,
@@ -891,7 +891,7 @@
    "equity": 438.42
   },
   {
-   "label": "12-14 23:19",
+   "label": "12-14 23:27",
    "equity": 438.42
   }
  ],
@@ -1341,7 +1341,7 @@
  "tradeCount": 46,
  "scanners": {
   "asOf": "12-14 23:19 CT",
-  "ageMin": 0.7,
+  "ageMin": 11.8,
   "stocksLive": false,
   "stocksAsOf": "12-14 14:59",
   "cryptoAsOf": "12-14 23:19",
@@ -1822,37 +1822,23 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "68 trending, 6 safe, 0 signal",
+    "statusLabel": "97 trending, 8 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-14 23:18",
-    "topPick": "TWENIGHT",
-    "topPickChg": "+54.7%",
+    "asOf": "12-14 23:27",
+    "topPick": "HODL",
+    "topPickChg": "+99.3%",
     "topPickTone": "success",
-    "topPickScore": 63.3,
+    "topPickScore": 46.5,
     "top3": [
      {
-      "symbol": "TWENIGHT",
-      "chg": "+54.7%",
-      "score": 63.3,
-      "reason": "liquidity $12k; mcap $0.14M",
-      "entryReady": false
-     },
-     {
-      "symbol": "slopcannon",
-      "chg": "+23.5%",
-      "score": 47.1,
-      "reason": "liquidity $11k; mcap $0.06M",
-      "entryReady": false
-     },
-     {
-      "symbol": "HAMX",
-      "chg": "+49.3%",
-      "score": 43.9,
-      "reason": "liquidity $16k; mcap $0.13M",
+      "symbol": "HODL",
+      "chg": "+99.3%",
+      "score": 46.5,
+      "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 68
+    "scanned": 97
    }
   ],
   "strengthChart": [
@@ -2021,5 +2007,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797311985330
+ "asOfEpoch": 1797312651671
 }
