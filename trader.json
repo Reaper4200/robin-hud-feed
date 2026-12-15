@@ -1,5 +1,5 @@
 {
- "asOf": "Tue Dec 15, 2026, 10:45 AM CT",
+ "asOf": "Tue Dec 15, 2026, 10:56 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 3,
@@ -983,7 +983,7 @@
    "equity": 420.08
   },
   {
-   "label": "12-15 10:38",
+   "label": "12-15 10:48",
    "equity": 420.08
   }
  ],
@@ -1432,13 +1432,13 @@
  ],
  "tradeCount": 50,
  "scanners": {
-  "asOf": "12-15 10:37 CT",
-  "ageMin": 7.8,
+  "asOf": "12-15 10:45 CT",
+  "ageMin": 10.9,
   "stocksLive": true,
-  "stocksAsOf": "12-15 10:37",
-  "cryptoAsOf": "12-15 10:37",
-  "spyChg": "-0.35%",
-  "note": "Stock desks are live. Crypto desks scan 24/7 (last 10:37 CT).",
+  "stocksAsOf": "12-15 10:45",
+  "cryptoAsOf": "12-15 10:45",
+  "spyChg": "-0.46%",
+  "note": "Stock desks are live. Crypto desks scan 24/7 (last 10:45 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1446,41 +1446,41 @@
     "short": "Tech",
     "asset": "stock",
     "etf": "XLK",
-    "etfChg": "+0.28%",
-    "etfChgNum": 0.28,
+    "etfChg": "+0.25%",
+    "etfChgNum": 0.25,
     "etfChgBasis": "today",
     "etfTone": "success",
-    "strength": 0.89,
-    "strengthLabel": "+0.89",
+    "strength": 0.98,
+    "strengthLabel": "+0.98",
     "rank": 1,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "NET",
-    "topPickChg": "+9.4%",
+    "topPickChg": "+9.7%",
     "topPickTone": "success",
-    "topPickScore": 9.02,
+    "topPickScore": 9.01,
     "top3": [
      {
       "symbol": "NET",
-      "chg": "+9.4%",
-      "score": 9.02,
-      "reason": "+9.4% d, RVOL 1.9x, above VWAP/EMA, 0.3% off HOD, RS +9.8 vs SPY",
+      "chg": "+9.7%",
+      "score": 9.01,
+      "reason": "+9.7% d, RVOL 1.6x, above VWAP/EMA, at HOD, RS +10.1 vs SPY",
       "entryReady": false
      },
      {
       "symbol": "ORCL",
-      "chg": "+9.3%",
-      "score": 8.12,
-      "reason": "+9.3% d, RVOL 2.6x, above VWAP, 1.5% off HOD, RS +9.7 vs SPY",
+      "chg": "+9.4%",
+      "score": 8.22,
+      "reason": "+9.4% d, RVOL 2.6x, above VWAP, 1.4% off HOD, RS +9.8 vs SPY",
       "entryReady": false
      },
      {
-      "symbol": "DDOG",
-      "chg": "+4.0%",
-      "score": 6.51,
-      "reason": "+4.1% d, RVOL 1.1x, above VWAP/EMA, 0.9% off HOD, ORB +1.9%, RS +4.4 vs SPY",
+      "symbol": "CRWD",
+      "chg": "+3.4%",
+      "score": 6.67,
+      "reason": "+3.4% d, RVOL 1.4x, above VWAP/EMA, 0.3% off HOD, ORB +1.4%, RS +3.8 vs SPY",
       "entryReady": false
      }
     ],
@@ -1492,41 +1492,41 @@
     "short": "Semis",
     "asset": "stock",
     "etf": "SMH",
-    "etfChg": "+0.15%",
-    "etfChgNum": 0.15,
+    "etfChg": "+0.19%",
+    "etfChgNum": 0.19,
     "etfChgBasis": "today",
     "etfTone": "neutral",
-    "strength": -0.13,
-    "strengthLabel": "-0.13",
-    "rank": 4,
+    "strength": 0.17,
+    "strengthLabel": "+0.17",
+    "rank": 3,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "ARM",
-    "topPickChg": "+5.8%",
+    "topPickChg": "+6.0%",
     "topPickTone": "success",
-    "topPickScore": 5.17,
+    "topPickScore": 5.37,
     "top3": [
      {
       "symbol": "ARM",
-      "chg": "+5.8%",
-      "score": 5.17,
-      "reason": "+5.8% d, RVOL 1.1x, above VWAP, 1.3% off HOD, RS +6.1 vs SPY",
+      "chg": "+6.0%",
+      "score": 5.37,
+      "reason": "+6.0% d, RVOL 1.1x, above VWAP, 1.2% off HOD, RS +6.4 vs SPY",
       "entryReady": false
      },
      {
       "symbol": "MU",
-      "chg": "+4.0%",
-      "score": 3.89,
-      "reason": "+4.1% d, RVOL 0.5x, above VWAP, 1.1% off HOD, RS +4.4 vs SPY",
+      "chg": "+4.2%",
+      "score": 4.04,
+      "reason": "+4.2% d, RVOL 0.5x, above VWAP, 1.0% off HOD, RS +4.6 vs SPY",
       "entryReady": false
      },
      {
-      "symbol": "ADI",
-      "chg": "+0.5%",
-      "score": 3.32,
-      "reason": "+0.5% d, RVOL 0.8x, above VWAP/EMA, 1.2% off HOD, RS +0.9 vs SPY",
+      "symbol": "MCHP",
+      "chg": "+1.4%",
+      "score": 3.6,
+      "reason": "+1.4% d, RVOL 1.7x, above VWAP, 1.1% off HOD, RS +1.8 vs SPY",
       "entryReady": false
      }
     ],
@@ -1538,41 +1538,41 @@
     "short": "Financials",
     "asset": "stock",
     "etf": "XLF",
-    "etfChg": "-1.23%",
-    "etfChgNum": -1.23,
+    "etfChg": "-1.41%",
+    "etfChgNum": -1.41,
     "etfChgBasis": "today",
     "etfTone": "danger",
-    "strength": -1.83,
-    "strengthLabel": "-1.83",
+    "strength": -1.92,
+    "strengthLabel": "-1.92",
     "rank": 9,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "AFRM",
-    "topPickChg": "+0.6%",
+    "topPickChg": "+0.4%",
     "topPickTone": "success",
-    "topPickScore": 2.06,
+    "topPickScore": 1.83,
     "top3": [
      {
       "symbol": "AFRM",
-      "chg": "+0.6%",
-      "score": 2.06,
-      "reason": "+0.6% d, RVOL 0.8x, above VWAP, 1.0% off HOD, RS +1.0 vs SPY",
-      "entryReady": false
-     },
-     {
-      "symbol": "BAC",
-      "chg": "-0.6%",
-      "score": 0.84,
-      "reason": "-0.6% d, RVOL 1.2x, below VWAP, 0.8% off HOD, RS -0.2 vs SPY",
+      "chg": "+0.4%",
+      "score": 1.83,
+      "reason": "+0.4% d, RVOL 0.8x, above VWAP, 1.2% off HOD, RS +0.9 vs SPY",
       "entryReady": false
      },
      {
       "symbol": "WFC",
-      "chg": "-1.3%",
-      "score": 0.36,
-      "reason": "-1.3% d, RVOL 1.2x, below VWAP, 1.1% off HOD, RS -0.9 vs SPY",
+      "chg": "-1.4%",
+      "score": 0.23,
+      "reason": "-1.4% d, RVOL 1.2x, below VWAP, 1.3% off HOD, RS -0.9 vs SPY",
+      "entryReady": false
+     },
+     {
+      "symbol": "BAC",
+      "chg": "-0.7%",
+      "score": -0.3,
+      "reason": "-0.7% d, RVOL 1.2x, below VWAP, 1.0% off HOD, RS -0.3 vs SPY",
       "entryReady": false
      }
     ],
@@ -1584,41 +1584,41 @@
     "short": "Energy",
     "asset": "stock",
     "etf": "XLE",
-    "etfChg": "-1.51%",
-    "etfChgNum": -1.51,
+    "etfChg": "-1.61%",
+    "etfChgNum": -1.61,
     "etfChgBasis": "today",
     "etfTone": "danger",
-    "strength": -1.79,
-    "strengthLabel": "-1.79",
+    "strength": -1.75,
+    "strengthLabel": "-1.75",
     "rank": 8,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "CEG",
-    "topPickChg": "+3.5%",
+    "topPickChg": "+3.8%",
     "topPickTone": "success",
-    "topPickScore": 5.9,
+    "topPickScore": 6.15,
     "top3": [
      {
       "symbol": "CEG",
-      "chg": "+3.5%",
-      "score": 5.9,
-      "reason": "+3.5% d, RVOL 1.3x, above VWAP/EMA, 0.8% off HOD, ORB +0.5%, RS +3.9 vs SPY",
+      "chg": "+3.8%",
+      "score": 6.15,
+      "reason": "+3.8% d, RVOL 1.4x, above VWAP/EMA, 0.6% off HOD, ORB +0.7%, RS +4.2 vs SPY",
       "entryReady": false
      },
      {
       "symbol": "VST",
-      "chg": "+2.7%",
-      "score": 3.97,
-      "reason": "+2.7% d, RVOL 0.6x, above VWAP/EMA, 0.7% off HOD, RS +3.0 vs SPY",
+      "chg": "+2.8%",
+      "score": 4.99,
+      "reason": "+2.8% d, RVOL 0.5x, above VWAP/EMA, 0.6% off HOD, ORB +0.1%, RS +3.3 vs SPY",
       "entryReady": false
      },
      {
       "symbol": "CCJ",
-      "chg": "+0.9%",
-      "score": 3.24,
-      "reason": "+0.9% d, RVOL 0.7x, above VWAP/EMA, 0.4% off HOD, RS +1.2 vs SPY",
+      "chg": "+1.0%",
+      "score": 3.34,
+      "reason": "+1.0% d, RVOL 0.7x, above VWAP/EMA, 0.3% off HOD, RS +1.5 vs SPY",
       "entryReady": false
      }
     ],
@@ -1630,41 +1630,41 @@
     "short": "Healthcare",
     "asset": "stock",
     "etf": "XLV",
-    "etfChg": "-1.01%",
-    "etfChgNum": -1.01,
+    "etfChg": "-1.12%",
+    "etfChgNum": -1.12,
     "etfChgBasis": "today",
     "etfTone": "danger",
-    "strength": -1.18,
-    "strengthLabel": "-1.18",
-    "rank": 6,
+    "strength": -1.38,
+    "strengthLabel": "-1.38",
+    "rank": 7,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "NVO",
-    "topPickChg": "+0.4%",
+    "topPickChg": "+0.3%",
     "topPickTone": "success",
-    "topPickScore": 4.31,
+    "topPickScore": 4.29,
     "top3": [
      {
       "symbol": "NVO",
-      "chg": "+0.4%",
-      "score": 4.31,
-      "reason": "+0.4% d, RVOL 0.8x, above VWAP/EMA, at HOD, ORB +0.3%, RS +0.7 vs SPY",
-      "entryReady": false
-     },
-     {
-      "symbol": "IBB",
-      "chg": "-0.2%",
-      "score": 3.0,
-      "reason": "-0.2% d, RVOL 1.1x, above VWAP/EMA, 0.9% off HOD, RS +0.2 vs SPY",
+      "chg": "+0.3%",
+      "score": 4.29,
+      "reason": "+0.3% d, RVOL 0.8x, above VWAP/EMA, 0.2% off HOD, ORB +0.3%, RS +0.8 vs SPY",
       "entryReady": false
      },
      {
       "symbol": "DXCM",
-      "chg": "-0.7%",
-      "score": 2.33,
-      "reason": "-0.7% d, RVOL 0.7x, above VWAP/EMA, 1.1% off HOD, RS -0.3 vs SPY",
+      "chg": "-0.6%",
+      "score": 2.45,
+      "reason": "-0.6% d, RVOL 0.7x, above VWAP/EMA, 1.0% off HOD, RS -0.1 vs SPY",
+      "entryReady": false
+     },
+     {
+      "symbol": "MRK",
+      "chg": "-2.3%",
+      "score": 1.84,
+      "reason": "-2.3% d, RVOL 1.2x, above VWAP/EMA, 1.4% off HOD, RS -1.8 vs SPY",
       "entryReady": false
      }
     ],
@@ -1676,41 +1676,41 @@
     "short": "Consumer",
     "asset": "stock",
     "etf": "XLY",
-    "etfChg": "-0.43%",
-    "etfChgNum": -0.43,
+    "etfChg": "-0.67%",
+    "etfChgNum": -0.67,
     "etfChgBasis": "today",
     "etfTone": "danger",
-    "strength": -1.02,
-    "strengthLabel": "-1.02",
+    "strength": -1.29,
+    "strengthLabel": "-1.29",
     "rank": 5,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "PDD",
-    "topPickChg": "+2.0%",
+    "topPickChg": "+2.2%",
     "topPickTone": "success",
-    "topPickScore": 5.22,
+    "topPickScore": 5.32,
     "top3": [
      {
       "symbol": "PDD",
-      "chg": "+2.0%",
-      "score": 5.22,
-      "reason": "+2.0% d, RVOL 0.7x, above VWAP/EMA, at HOD, ORB +0.7%, RS +2.4 vs SPY",
+      "chg": "+2.2%",
+      "score": 5.32,
+      "reason": "+2.2% d, RVOL 0.7x, above VWAP/EMA, at HOD, ORB +0.9%, RS +2.6 vs SPY",
       "entryReady": false
      },
      {
-      "symbol": "RIVN",
-      "chg": "+1.9%",
-      "score": 4.99,
-      "reason": "+1.9% d, RVOL 0.6x, above VWAP/EMA, 0.3% off HOD, ORB +0.3%, RS +2.2 vs SPY",
+      "symbol": "LCID",
+      "chg": "-0.4%",
+      "score": 1.01,
+      "reason": "-0.4% d, RVOL 0.3x, above VWAP, 2.0% off HOD, RS +0.1 vs SPY",
       "entryReady": false
      },
      {
-      "symbol": "GM",
-      "chg": "-1.4%",
-      "score": 1.84,
-      "reason": "-1.4% d, RVOL 1.7x, above VWAP, 1.4% off HOD, RS -1.0 vs SPY",
+      "symbol": "TSLL",
+      "chg": "+3.1%",
+      "score": 0.97,
+      "reason": "+3.1% d, RVOL 1.1x, below VWAP, 5.5% off HOD, RS +3.6 vs SPY",
       "entryReady": false
      }
     ],
@@ -1722,41 +1722,41 @@
     "short": "Industrials",
     "asset": "stock",
     "etf": "XLI",
-    "etfChg": "-0.73%",
-    "etfChgNum": -0.73,
+    "etfChg": "-0.80%",
+    "etfChgNum": -0.8,
     "etfChgBasis": "today",
     "etfTone": "danger",
-    "strength": -1.4,
-    "strengthLabel": "-1.40",
-    "rank": 7,
+    "strength": -1.31,
+    "strengthLabel": "-1.31",
+    "rank": 6,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "RKLB",
-    "topPickChg": "+4.2%",
+    "topPickChg": "+4.7%",
     "topPickTone": "success",
-    "topPickScore": 4.93,
+    "topPickScore": 5.38,
     "top3": [
      {
       "symbol": "RKLB",
-      "chg": "+4.2%",
-      "score": 4.93,
-      "reason": "+4.2% d, RVOL 1.4x, above VWAP, 2.3% off HOD, ORB +0.2%, RS +4.6 vs SPY",
+      "chg": "+4.7%",
+      "score": 5.38,
+      "reason": "+4.7% d, RVOL 1.4x, above VWAP, 1.9% off HOD, ORB +0.6%, RS +5.1 vs SPY",
+      "entryReady": false
+     },
+     {
+      "symbol": "CLF",
+      "chg": "-0.4%",
+      "score": 2.09,
+      "reason": "-0.4% d, RVOL 0.9x, above VWAP/EMA, 2.6% off HOD, RS +0.0 vs SPY",
       "entryReady": false
      },
      {
       "symbol": "GDX",
-      "chg": "+1.0%",
-      "score": 0.75,
-      "reason": "+1.0% d, RVOL 1.5x, below VWAP, 1.4% off HOD, RS +1.3 vs SPY",
-      "entryReady": false
-     },
-     {
-      "symbol": "NUGT",
-      "chg": "+2.0%",
-      "score": 0.22,
-      "reason": "+2.0% d, RVOL 0.8x, below VWAP, 2.7% off HOD, RS +2.3 vs SPY",
+      "chg": "+0.8%",
+      "score": 0.62,
+      "reason": "+0.8% d, RVOL 1.4x, below VWAP, 1.5% off HOD, RS +1.3 vs SPY",
       "entryReady": false
      }
     ],
@@ -1768,45 +1768,45 @@
     "short": "Small-cap",
     "asset": "stock",
     "etf": "IWM",
-    "etfChg": "-0.72%",
-    "etfChgNum": -0.72,
+    "etfChg": "-0.83%",
+    "etfChgNum": -0.83,
     "etfChgBasis": "today",
     "etfTone": "danger",
-    "strength": 0.62,
-    "strengthLabel": "+0.62",
-    "rank": 3,
+    "strength": 0.58,
+    "strengthLabel": "+0.58",
+    "rank": 2,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "MANE",
     "topPickChg": "+13.8%",
     "topPickTone": "success",
-    "topPickScore": 12.75,
+    "topPickScore": 12.7,
     "top3": [
      {
       "symbol": "MANE",
       "chg": "+13.8%",
-      "score": 12.75,
-      "reason": "+13.8% d, RVOL 5.8x, above VWAP/EMA, 1.9% off HOD, RS +14.2 vs SPY",
+      "score": 12.7,
+      "reason": "+13.8% d, RVOL 5.7x, above VWAP/EMA, 1.9% off HOD, RS +14.3 vs SPY",
       "entryReady": false
      },
      {
       "symbol": "ABVX",
-      "chg": "+11.8%",
+      "chg": "+11.7%",
       "score": 12.63,
-      "reason": "+11.8% d, RVOL 3.2x, above VWAP/EMA, 0.3% off HOD, ORB +2.1%, RS +12.2 vs SPY, ENTRY-READY (ORB)",
+      "reason": "+11.7% d, RVOL 3.3x, above VWAP/EMA, 0.4% off HOD, ORB +2.0%, RS +12.1 vs SPY, ENTRY-READY (ORB)",
       "entryReady": true
      },
      {
-      "symbol": "RLAY",
-      "chg": "+16.1%",
-      "score": 11.29,
-      "reason": "+16.1% d, RVOL 4.5x, above VWAP, 1.7% off HOD, RS +16.5 vs SPY",
+      "symbol": "HSAI",
+      "chg": "+8.8%",
+      "score": 9.13,
+      "reason": "+8.8% d, RVOL 3.3x, above VWAP, 1.3% off HOD, ORB +1.4%, RS +9.3 vs SPY",
       "entryReady": false
      }
     ],
-    "scanned": 80
+    "scanned": 84
    },
    {
     "key": "crypto_majors",
@@ -1814,41 +1814,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "-4.53%",
-    "etfChgNum": -4.53,
+    "etfChg": "-3.92%",
+    "etfChgNum": -3.92,
     "etfChgBasis": "24h",
     "etfTone": "danger",
-    "strength": -2.84,
-    "strengthLabel": "-2.84",
+    "strength": -2.6,
+    "strengthLabel": "-2.60",
     "rank": 10,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "ADA",
-    "topPickChg": "-1.5%",
+    "topPickChg": "-1.2%",
     "topPickTone": "danger",
-    "topPickScore": 1.19,
+    "topPickScore": 0.89,
     "top3": [
      {
       "symbol": "ADA",
-      "chg": "-1.5%",
-      "score": 1.19,
-      "reason": "1h +0.8%, 4h -1.6%, 24h -1.5%, vol 0.8x, above 24h VWAP, 1.9% under 4h high",
+      "chg": "-1.2%",
+      "score": 0.89,
+      "reason": "1h +0.1%, 4h -1.8%, 24h -1.2%, vol 0.9x, above 24h VWAP, 1.9% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "LINK",
-      "chg": "-3.2%",
-      "score": 0.76,
-      "reason": "1h +0.0%, 4h -1.4%, 24h -3.2%, vol 0.4x, above 24h VWAP, 1.5% under 4h high",
+      "chg": "-2.8%",
+      "score": 0.59,
+      "reason": "1h -0.2%, 4h -1.4%, 24h -2.8%, vol 0.2x, above 24h VWAP, 1.3% under 4h high",
       "entryReady": false
      },
      {
-      "symbol": "ETH",
-      "chg": "-4.9%",
-      "score": -0.82,
-      "reason": "1h +0.2%, 4h -1.7%, 24h -4.9%, vol 1.4x, below 24h VWAP, 1.8% under 4h high",
+      "symbol": "XRP",
+      "chg": "-3.0%",
+      "score": 0.19,
+      "reason": "1h +0.1%, 4h -1.8%, 24h -3.0%, vol 1.5x, below 24h VWAP, 1.8% under 4h high",
       "entryReady": false
      }
     ],
@@ -1860,41 +1860,41 @@
     "short": "Alt pumpers",
     "asset": "crypto",
     "etf": "Top-5 pumper avg",
-    "etfChg": "+3.29%",
-    "etfChgNum": 3.29,
+    "etfChg": "+2.99%",
+    "etfChgNum": 2.99,
     "etfChgBasis": "24h",
     "etfTone": "success",
-    "strength": 0.66,
-    "strengthLabel": "+0.66",
-    "rank": 2,
+    "strength": -0.76,
+    "strengthLabel": "-0.76",
+    "rank": 4,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 10:37 CT",
+    "statusLabel": "scanning \u00b7 10:45 CT",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
-    "topPick": "ALGO",
-    "topPickChg": "+3.8%",
-    "topPickTone": "success",
-    "topPickScore": 3.98,
+    "asOf": "12-15 10:45",
+    "topPick": "AERO",
+    "topPickChg": "-4.3%",
+    "topPickTone": "danger",
+    "topPickScore": 0.88,
     "top3": [
      {
-      "symbol": "ALGO",
-      "chg": "+3.8%",
-      "score": 3.98,
-      "reason": "1h -0.6%, 4h +1.1%, 24h +3.8%, vol 3.6x, $4M 24h vol (engine pump scanner)",
+      "symbol": "AERO",
+      "chg": "-4.3%",
+      "score": 0.88,
+      "reason": "1h -0.3%, 4h -2.1%, 24h -4.3%, vol 1.6x, $4M 24h vol (engine pump scanner)",
       "entryReady": false
      },
      {
-      "symbol": "STRK",
-      "chg": "+15.1%",
-      "score": 3.23,
-      "reason": "1h -0.3%, 4h +0.0%, 24h +15.1%, vol 1.9x, $10M 24h vol (engine pump scanner)",
+      "symbol": "ALGO",
+      "chg": "+4.7%",
+      "score": 0.1,
+      "reason": "1h -3.1%, 4h -2.0%, 24h +4.7%, vol 1.7x, $4M 24h vol (engine pump scanner)",
       "entryReady": false
      },
      {
       "symbol": "MON",
-      "chg": "+2.8%",
-      "score": 1.52,
-      "reason": "1h +0.3%, 4h -0.0%, 24h +2.8%, vol 1.1x, $4M 24h vol (engine pump scanner)",
+      "chg": "+0.7%",
+      "score": 0.07,
+      "reason": "1h -1.9%, 4h -3.8%, 24h +0.7%, vol 1.9x, $4M 24h vol (engine pump scanner)",
       "entryReady": false
      }
     ],
@@ -1914,72 +1914,72 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "92 trending, 8 safe, 0 signal",
+    "statusLabel": "98 trending, 6 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-15 10:37",
+    "asOf": "12-15 10:45",
     "topPick": "BROK",
-    "topPickChg": "+19.7%",
+    "topPickChg": "+31.0%",
     "topPickTone": "success",
-    "topPickScore": 21.5,
+    "topPickScore": 24.3,
     "top3": [
      {
       "symbol": "BROK",
-      "chg": "+19.7%",
-      "score": 21.5,
+      "chg": "+31.0%",
+      "score": 24.3,
       "reason": "safe",
       "entryReady": false
      },
      {
       "symbol": "TWO",
-      "chg": "-9.5%",
-      "score": 9.9,
+      "chg": "-10.7%",
+      "score": 18.4,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 92
+    "scanned": 98
    }
   ],
   "strengthChart": [
    {
     "sector": "Tech",
-    "strength": 0.89
-   },
-   {
-    "sector": "Alt pumpers",
-    "strength": 0.66
+    "strength": 0.98
    },
    {
     "sector": "Small-cap",
-    "strength": 0.62
+    "strength": 0.58
    },
    {
     "sector": "Semis",
-    "strength": -0.13
+    "strength": 0.17
+   },
+   {
+    "sector": "Alt pumpers",
+    "strength": -0.76
    },
    {
     "sector": "Consumer",
-    "strength": -1.02
-   },
-   {
-    "sector": "Healthcare",
-    "strength": -1.18
+    "strength": -1.29
    },
    {
     "sector": "Industrials",
-    "strength": -1.4
+    "strength": -1.31
+   },
+   {
+    "sector": "Healthcare",
+    "strength": -1.38
    },
    {
     "sector": "Energy",
-    "strength": -1.79
+    "strength": -1.75
    },
    {
     "sector": "Financials",
-    "strength": -1.83
+    "strength": -1.92
    },
    {
     "sector": "Crypto majors",
-    "strength": -2.84
+    "strength": -2.6
    }
   ],
   "merged": [
@@ -1990,121 +1990,121 @@
     "sector": "Small-cap",
     "chg": "+13.8%",
     "chgTone": "success",
-    "score": 13.35,
+    "score": 13.3,
     "entryReady": "",
-    "reason": "+13.8% d, RVOL 5.8x, above VWAP/EMA, 1.9% off HOD, RS +14.2 vs SPY",
-    "asOf": "12-15 10:37"
+    "reason": "+13.8% d, RVOL 5.7x, above VWAP/EMA, 1.9% off HOD, RS +14.3 vs SPY",
+    "asOf": "12-15 10:45"
    },
    {
     "rank": 2,
     "symbol": "ABVX",
     "asset": "stock",
     "sector": "Small-cap",
-    "chg": "+11.8%",
+    "chg": "+11.7%",
     "chgTone": "success",
     "score": 13.23,
     "entryReady": "yes",
-    "reason": "+11.8% d, RVOL 3.2x, above VWAP/EMA, 0.3% off HOD, ORB +2.1%, RS +12.2 vs SPY, ENTRY-READY (ORB)",
-    "asOf": "12-15 10:37"
+    "reason": "+11.7% d, RVOL 3.3x, above VWAP/EMA, 0.4% off HOD, ORB +2.0%, RS +12.1 vs SPY, ENTRY-READY (ORB)",
+    "asOf": "12-15 10:45"
    },
    {
     "rank": 3,
-    "symbol": "RLAY",
+    "symbol": "NET",
     "asset": "stock",
-    "sector": "Small-cap",
-    "chg": "+16.1%",
+    "sector": "Tech",
+    "chg": "+9.7%",
     "chgTone": "success",
-    "score": 11.89,
+    "score": 10.01,
     "entryReady": "",
-    "reason": "+16.1% d, RVOL 4.5x, above VWAP, 1.7% off HOD, RS +16.5 vs SPY",
-    "asOf": "12-15 10:37"
+    "reason": "+9.7% d, RVOL 1.6x, above VWAP/EMA, at HOD, RS +10.1 vs SPY",
+    "asOf": "12-15 10:45"
    },
    {
     "rank": 4,
     "symbol": "HSAI",
     "asset": "stock",
     "sector": "Small-cap",
-    "chg": "+9.6%",
+    "chg": "+8.8%",
     "chgTone": "success",
-    "score": 11.44,
+    "score": 9.73,
     "entryReady": "",
-    "reason": "+9.6% d, RVOL 3.3x, above VWAP/EMA, 0.6% off HOD, ORB +2.1%, RS +10.0 vs SPY",
-    "asOf": "12-15 10:37"
+    "reason": "+8.8% d, RVOL 3.3x, above VWAP, 1.3% off HOD, ORB +1.4%, RS +9.3 vs SPY",
+    "asOf": "12-15 10:45"
    },
    {
     "rank": 5,
-    "symbol": "NET",
+    "symbol": "RLAY",
+    "asset": "stock",
+    "sector": "Small-cap",
+    "chg": "+15.6%",
+    "chgTone": "success",
+    "score": 9.66,
+    "entryReady": "",
+    "reason": "+15.6% d, RVOL 4.5x, below VWAP, 2.2% off HOD, RS +16.0 vs SPY",
+    "asOf": "12-15 10:45"
+   },
+   {
+    "rank": 6,
+    "symbol": "DT",
+    "asset": "stock",
+    "sector": "Small-cap",
+    "chg": "+5.3%",
+    "chgTone": "success",
+    "score": 9.54,
+    "entryReady": "yes",
+    "reason": "+5.3% d, RVOL 2.1x, above VWAP/EMA, at HOD, ORB +1.9%, RS +5.7 vs SPY, ENTRY-READY (ORB)",
+    "asOf": "12-15 10:45"
+   },
+   {
+    "rank": 7,
+    "symbol": "VCYT",
+    "asset": "stock",
+    "sector": "Small-cap",
+    "chg": "+5.0%",
+    "chgTone": "success",
+    "score": 9.36,
+    "entryReady": "yes",
+    "reason": "+5.0% d, RVOL 2.2x, above VWAP/EMA, 0.3% off HOD, ORB +2.3%, RS +5.5 vs SPY, ENTRY-READY (ORB)",
+    "asOf": "12-15 10:45"
+   },
+   {
+    "rank": 8,
+    "symbol": "ORCL",
     "asset": "stock",
     "sector": "Tech",
     "chg": "+9.4%",
     "chgTone": "success",
-    "score": 10.02,
+    "score": 9.22,
     "entryReady": "",
-    "reason": "+9.4% d, RVOL 1.9x, above VWAP/EMA, 0.3% off HOD, RS +9.8 vs SPY",
-    "asOf": "12-15 10:37"
+    "reason": "+9.4% d, RVOL 2.6x, above VWAP, 1.4% off HOD, RS +9.8 vs SPY",
+    "asOf": "12-15 10:45"
    },
    {
-    "rank": 6,
-    "symbol": "QNT",
-    "asset": "stock",
-    "sector": "Small-cap",
-    "chg": "+12.8%",
-    "chgTone": "success",
-    "score": 9.5,
-    "entryReady": "",
-    "reason": "+12.8% d, RVOL 1.6x, above VWAP/EMA, 2.4% off HOD, RS +13.2 vs SPY",
-    "asOf": "12-15 10:37"
-   },
-   {
-    "rank": 7,
-    "symbol": "DT",
+    "rank": 9,
+    "symbol": "PRAX",
     "asset": "stock",
     "sector": "Small-cap",
     "chg": "+4.9%",
     "chgTone": "success",
-    "score": 9.2,
+    "score": 9.22,
     "entryReady": "yes",
-    "reason": "+4.9% d, RVOL 2.1x, above VWAP/EMA, 0.4% off HOD, ORB +1.5%, RS +5.3 vs SPY, ENTRY-READY (ORB)",
-    "asOf": "12-15 10:37"
-   },
-   {
-    "rank": 8,
-    "symbol": "VCYT",
-    "asset": "stock",
-    "sector": "Small-cap",
-    "chg": "+4.7%",
-    "chgTone": "success",
-    "score": 9.13,
-    "entryReady": "yes",
-    "reason": "+4.7% d, RVOL 2.2x, above VWAP/EMA, 0.4% off HOD, ORB +2.0%, RS +5.0 vs SPY, ENTRY-READY (ORB)",
-    "asOf": "12-15 10:37"
-   },
-   {
-    "rank": 9,
-    "symbol": "ORCL",
-    "asset": "stock",
-    "sector": "Tech",
-    "chg": "+9.3%",
-    "chgTone": "success",
-    "score": 9.12,
-    "entryReady": "",
-    "reason": "+9.3% d, RVOL 2.6x, above VWAP, 1.5% off HOD, RS +9.7 vs SPY",
-    "asOf": "12-15 10:37"
+    "reason": "+4.9% d, RVOL 2.0x, above VWAP/EMA, 0.3% off HOD, ORB +0.9%, RS +5.3 vs SPY, ENTRY-READY (ORB)",
+    "asOf": "12-15 10:45"
    },
    {
     "rank": 10,
-    "symbol": "PRAX",
+    "symbol": "BB",
     "asset": "stock",
     "sector": "Small-cap",
-    "chg": "+4.6%",
+    "chg": "+6.8%",
     "chgTone": "success",
-    "score": 9.06,
-    "entryReady": "yes",
-    "reason": "+4.6% d, RVOL 2.1x, above VWAP/EMA, 0.5% off HOD, ORB +0.7%, RS +5.0 vs SPY, ENTRY-READY (ORB)",
-    "asOf": "12-15 10:37"
+    "score": 8.47,
+    "entryReady": "",
+    "reason": "+6.8% d, RVOL 1.5x, above VWAP/EMA, 1.0% off HOD, ORB +1.8%, RS +7.2 vs SPY",
+    "asOf": "12-15 10:45"
    }
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797353137930
+ "asOfEpoch": 1797353794425
 }
