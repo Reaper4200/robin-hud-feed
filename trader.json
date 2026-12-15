@@ -1,5 +1,5 @@
 {
- "asOf": "Tue Dec 15, 2026, 6:52 AM CT",
+ "asOf": "Tue Dec 15, 2026, 7:04 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 3,
@@ -40,18 +40,18 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$425.94",
+  "equity": "$424.32",
   "cash": "$220.61",
-  "positionsValue": "$205.32",
+  "positionsValue": "$203.70",
   "realized": "-$74.17",
   "stockRealized": "-$2.62",
   "cryptoRealized": "-$71.55",
-  "unrealized": "+$0.92",
-  "todayPnl": "-$12.48",
-  "todayPnlPct": "-2.85%",
+  "unrealized": "-$0.70",
+  "todayPnl": "-$14.10",
+  "todayPnlPct": "-3.22%",
   "todayTone": "warning",
-  "totalPnl": "-$74.06",
-  "totalPnlPct": "-14.81%",
+  "totalPnl": "-$75.68",
+  "totalPnlPct": "-15.14%",
   "totalTone": "warning",
   "dayStart": "$438.42",
   "openCount": 1,
@@ -66,15 +66,15 @@
    "asset": "crypto",
    "shares": "2048.709963",
    "entry": "0.0998",
-   "last": "0.1002",
-   "unrealized": "+$0.92 (+0.45%)",
-   "unrealizedTone": "success",
+   "last": "0.0994",
+   "unrealized": "-$0.70 (-0.34%)",
+   "unrealizedTone": "warning",
    "stop": "0.0979",
    "target": "trailing",
    "timeIn": "06:37 CT",
-   "held": "15 min",
+   "held": "27 min",
    "setup": "PUMP",
-   "value": "$205.32"
+   "value": "$203.70"
   }
  ],
  "equityCurve": [
@@ -963,8 +963,8 @@
    "equity": 424.42
   },
   {
-   "label": "12-15 06:50",
-   "equity": 424.42
+   "label": "12-15 07:03",
+   "equity": 425.14
   }
  ],
  "startValue": 500.0,
@@ -1412,13 +1412,13 @@
  ],
  "tradeCount": 49,
  "scanners": {
-  "asOf": "12-15 06:50 CT",
-  "ageMin": 2.4,
+  "asOf": "12-15 07:03 CT",
+  "ageMin": 1.9,
   "stocksLive": false,
   "stocksAsOf": "12-14 14:59",
-  "cryptoAsOf": "12-15 06:50",
+  "cryptoAsOf": "12-15 07:03",
   "spyChg": "-1.13%",
-  "note": "Stock market closed: stock desks show the last session (12-14 14:59 CT). Crypto desks scan 24/7 (last 06:50 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-14 14:59 CT). Crypto desks scan 24/7 (last 07:03 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1794,41 +1794,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "-2.17%",
-    "etfChgNum": -2.17,
+    "etfChg": "-2.12%",
+    "etfChgNum": -2.12,
     "etfChgBasis": "24h",
     "etfTone": "danger",
-    "strength": 1.28,
-    "strengthLabel": "+1.28",
+    "strength": 1.07,
+    "strengthLabel": "+1.07",
     "rank": 2,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 06:50 CT",
+    "statusLabel": "scanning \u00b7 07:03 CT",
     "statusTone": "success",
-    "asOf": "12-15 06:50",
+    "asOf": "12-15 07:03",
     "topPick": "DOT",
     "topPickChg": "+0.8%",
     "topPickTone": "success",
-    "topPickScore": 6.38,
+    "topPickScore": 6.11,
     "top3": [
      {
       "symbol": "DOT",
       "chg": "+0.8%",
-      "score": 6.38,
-      "reason": "1h +3.4%, 4h +3.6%, 24h +0.8%, vol 3.2x, above 24h VWAP/EMA20, 0.7% under 4h high",
+      "score": 6.11,
+      "reason": "1h +3.2%, 4h +3.5%, 24h +0.8%, vol 2.9x, above 24h VWAP/EMA20, 0.8% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "ADA",
-      "chg": "-0.8%",
-      "score": 4.99,
-      "reason": "1h +2.2%, 4h +3.5%, 24h -0.8%, vol 1.8x, above 24h VWAP/EMA20, 0.8% under 4h high",
+      "chg": "-1.0%",
+      "score": 4.59,
+      "reason": "1h +1.9%, 4h +3.0%, 24h -1.0%, vol 1.9x, above 24h VWAP/EMA20, 1.2% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "LINK",
-      "chg": "-2.1%",
-      "score": 4.78,
-      "reason": "1h +1.6%, 4h +2.7%, 24h -2.1%, vol 2.3x, above 24h VWAP/EMA20, 0.5% under 4h high",
+      "chg": "-2.9%",
+      "score": 4.28,
+      "reason": "1h +1.1%, 4h +2.1%, 24h -2.9%, vol 2.4x, above 24h VWAP/EMA20, 1.0% under 4h high",
       "entryReady": false
      }
     ],
@@ -1848,9 +1848,9 @@
     "strengthLabel": "+5.02",
     "rank": 1,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 06:50 CT",
+    "statusLabel": "scanning \u00b7 07:03 CT",
     "statusTone": "success",
-    "asOf": "12-15 06:50",
+    "asOf": "12-15 07:03",
     "topPick": "STRK",
     "topPickChg": "+25.1%",
     "topPickTone": "success",
@@ -1894,30 +1894,30 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "80 trending, 5 safe, 1 signal",
+    "statusLabel": "97 trending, 6 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-15 06:49",
-    "topPick": "TWO",
+    "asOf": "12-15 07:03",
+    "topPick": "neet",
     "topPickChg": "+8.6%",
     "topPickTone": "success",
-    "topPickScore": 28.0,
+    "topPickScore": 17.4,
     "top3": [
      {
-      "symbol": "TWO",
+      "symbol": "neet",
       "chg": "+8.6%",
-      "score": 28.0,
+      "score": 17.4,
       "reason": "safe",
-      "entryReady": true
+      "entryReady": false
      },
      {
-      "symbol": "neet",
-      "chg": "+9.5%",
-      "score": 27.7,
+      "symbol": "TWO",
+      "chg": "+7.6%",
+      "score": 15.7,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 80
+    "scanned": 97
    }
   ],
   "strengthChart": [
@@ -1927,7 +1927,7 @@
    },
    {
     "sector": "Crypto majors",
-    "strength": 1.28
+    "strength": 1.07
    },
    {
     "sector": "Small-cap",
@@ -1973,7 +1973,7 @@
     "score": 17.05,
     "entryReady": "",
     "reason": "1h +13.2%, 4h +13.4%, 24h +25.1%, vol 5.7x, $8M 24h vol (engine pump scanner)",
-    "asOf": "12-15 06:50"
+    "asOf": "12-15 07:03"
    },
    {
     "rank": 2,
@@ -2009,7 +2009,7 @@
     "score": 12.1,
     "entryReady": "",
     "reason": "1h +3.1%, 4h +6.3%, 24h +4.7%, vol 8.0x, $4M 24h vol (engine pump scanner)",
-    "asOf": "12-15 06:50"
+    "asOf": "12-15 07:03"
    },
    {
     "rank": 5,
@@ -2086,5 +2086,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797339178283
+ "asOfEpoch": 1797339896276
 }
