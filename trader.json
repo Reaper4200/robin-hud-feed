@@ -1,5 +1,5 @@
 {
- "asOf": "Mon Dec 14, 2026, 6:33 PM CT",
+ "asOf": "Mon Dec 14, 2026, 6:40 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 2,
@@ -983,7 +983,7 @@
    "equity": 438.42
   },
   {
-   "label": "12-14 18:28",
+   "label": "12-14 18:35",
    "equity": 438.42
   }
  ],
@@ -1433,7 +1433,7 @@
  "tradeCount": 46,
  "scanners": {
   "asOf": "12-14 18:28 CT",
-  "ageMin": 5.0,
+  "ageMin": 12.2,
   "stocksLive": false,
   "stocksAsOf": "12-14 14:59",
   "cryptoAsOf": "12-14 18:28",
@@ -1914,37 +1914,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "76 trending, 8 safe, 0 signal",
+    "statusLabel": "92 trending, 8 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-14 18:27",
+    "asOf": "12-14 18:33",
     "topPick": "PUBLIC",
-    "topPickChg": "+721.7%",
+    "topPickChg": "+669.9%",
     "topPickTone": "success",
-    "topPickScore": 66.7,
+    "topPickScore": 66.4,
     "top3": [
      {
       "symbol": "PUBLIC",
-      "chg": "+721.7%",
-      "score": 66.7,
-      "reason": "liquidity $7k; mcap $0.07M",
+      "chg": "+669.9%",
+      "score": 66.4,
+      "reason": "liquidity $10k; mcap $0.09M",
       "entryReady": false
      },
      {
       "symbol": "op",
-      "chg": "+205.4%",
-      "score": 64.2,
+      "chg": "+287.2%",
+      "score": 64.6,
       "reason": "liquidity $5k; mcap $0.04M",
       "entryReady": false
      },
      {
-      "symbol": "BDOG",
-      "chg": "+77.3%",
-      "score": 59.4,
-      "reason": "liquidity $17k; mcap $0.15M",
+      "symbol": "Crypto",
+      "chg": "+610.1%",
+      "score": 63.4,
+      "reason": "liquidity $6k; mcap $0.04M",
       "entryReady": false
      }
     ],
-    "scanned": 76
+    "scanned": 92
    }
   ],
   "strengthChart": [
@@ -2113,5 +2113,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797294818931
+ "asOfEpoch": 1797295251703
 }
