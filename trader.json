@@ -1,5 +1,5 @@
 {
- "asOf": "Mon Dec 14, 2026, 7:34 PM CT",
+ "asOf": "Mon Dec 14, 2026, 7:42 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 2,
@@ -993,6 +993,10 @@
   {
    "label": "12-14 19:28",
    "equity": 438.42
+  },
+  {
+   "label": "12-14 19:36",
+   "equity": 438.42
   }
  ],
  "startValue": 500.0,
@@ -1441,7 +1445,7 @@
  "tradeCount": 46,
  "scanners": {
   "asOf": "12-14 19:28 CT",
-  "ageMin": 5.9,
+  "ageMin": 14.1,
   "stocksLive": false,
   "stocksAsOf": "12-14 14:59",
   "cryptoAsOf": "12-14 19:28",
@@ -1922,30 +1926,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "100 trending, 9 safe, 1 signal",
+    "statusLabel": "98 trending, 8 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-14 19:27",
+    "asOf": "12-14 19:34",
     "topPick": "BROK",
-    "topPickChg": "+58.0%",
+    "topPickChg": "+62.8%",
     "topPickTone": "success",
-    "topPickScore": 59.7,
+    "topPickScore": 53.0,
     "top3": [
      {
       "symbol": "BROK",
-      "chg": "+58.0%",
-      "score": 59.7,
+      "chg": "+62.8%",
+      "score": 53.0,
       "reason": "safe",
-      "entryReady": true
+      "entryReady": false
+     },
+     {
+      "symbol": "CLAUDIA",
+      "chg": "-4.4%",
+      "score": 22.0,
+      "reason": "safe",
+      "entryReady": false
      },
      {
       "symbol": "TWO",
-      "chg": "+12.9%",
-      "score": 27.6,
+      "chg": "+5.6%",
+      "score": 15.8,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 100
+    "scanned": 98
    }
   ],
   "strengthChart": [
@@ -2114,5 +2125,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797298474927
+ "asOfEpoch": 1797298967891
 }
