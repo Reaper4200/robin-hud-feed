@@ -1,5 +1,5 @@
 {
- "asOf": "Wed Dec 16, 2026, 3:28 PM CT",
+ "asOf": "Wed Dec 16, 2026, 3:34 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 4,
@@ -987,7 +987,7 @@
    "equity": 383.85
   },
   {
-   "label": "12-16 15:27",
+   "label": "12-16 15:32",
    "equity": 383.85
   }
  ],
@@ -1436,13 +1436,13 @@
  ],
  "tradeCount": 64,
  "scanners": {
-  "asOf": "12-16 15:22 CT",
-  "ageMin": 6.1,
+  "asOf": "12-16 15:33 CT",
+  "ageMin": 0.5,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
-  "cryptoAsOf": "12-16 15:22",
+  "cryptoAsOf": "12-16 15:33",
   "spyChg": "+1.30%",
-  "note": "Stock market closed: stock desks show the last session (12-16 14:59 CT). Crypto desks scan 24/7 (last 15:22 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-16 14:59 CT). Crypto desks scan 24/7 (last 15:33 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1640,7 +1640,7 @@
     "etfTone": "success",
     "strength": -0.64,
     "strengthLabel": "-0.64",
-    "rank": 8,
+    "rank": 9,
     "status": "closed",
     "statusLabel": "closed \u00b7 last session 12-16 14:59 CT",
     "statusTone": "neutral",
@@ -1818,41 +1818,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "-3.28%",
-    "etfChgNum": -3.28,
+    "etfChg": "-2.90%",
+    "etfChgNum": -2.9,
     "etfChgBasis": "24h",
     "etfTone": "danger",
-    "strength": -0.91,
-    "strengthLabel": "-0.91",
-    "rank": 9,
+    "strength": -0.54,
+    "strengthLabel": "-0.54",
+    "rank": 8,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 15:22 CT",
+    "statusLabel": "scanning \u00b7 15:33 CT",
     "statusTone": "success",
-    "asOf": "12-16 15:22",
+    "asOf": "12-16 15:33",
     "topPick": "AVAX",
-    "topPickChg": "+0.2%",
-    "topPickTone": "neutral",
-    "topPickScore": 2.98,
+    "topPickChg": "+0.7%",
+    "topPickTone": "success",
+    "topPickScore": 3.96,
     "top3": [
      {
       "symbol": "AVAX",
-      "chg": "+0.2%",
-      "score": 2.98,
-      "reason": "1h -0.2%, 4h +2.1%, 24h +0.2%, vol 0.7x, above 24h VWAP/EMA20, 0.4% under 4h high",
+      "chg": "+0.7%",
+      "score": 3.96,
+      "reason": "1h +0.3%, 4h +3.0%, 24h +0.7%, vol 0.9x, above 24h VWAP/EMA20, 4h breakout +0.1%",
       "entryReady": false
      },
      {
       "symbol": "BTC",
-      "chg": "-3.3%",
-      "score": 1.4,
-      "reason": "1h +0.2%, 4h +1.9%, 24h -3.3%, vol 1.4x, below 24h VWAP, 0.6% under 4h high",
+      "chg": "-2.9%",
+      "score": 3.63,
+      "reason": "1h +0.3%, 4h +2.5%, 24h -2.9%, vol 1.2x, above 24h VWAP/EMA20, 0.2% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "ETH",
-      "chg": "-4.0%",
-      "score": 0.55,
-      "reason": "1h -0.2%, 4h +2.5%, 24h -4.0%, vol 1.8x, below 24h VWAP, 0.7% under 4h high",
+      "chg": "-3.9%",
+      "score": 1.64,
+      "reason": "1h -0.2%, 4h +2.8%, 24h -3.9%, vol 1.7x, below 24h VWAP, 0.4% under 4h high",
       "entryReady": false
      }
     ],
@@ -1872,9 +1872,9 @@
     "strengthLabel": "-0.29",
     "rank": 6,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 15:22 CT",
+    "statusLabel": "scanning \u00b7 15:33 CT",
     "statusTone": "success",
-    "asOf": "12-16 15:22",
+    "asOf": "12-16 15:33",
     "topPick": "VVV",
     "topPickChg": "+5.8%",
     "topPickTone": "success",
@@ -1920,7 +1920,7 @@
     "status": "scanning",
     "statusLabel": "55 trending, 3 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-16 15:27",
+    "asOf": "12-16 15:31",
     "topPick": "NEURON",
     "topPickChg": "+61.7%",
     "topPickTone": "success",
@@ -1981,12 +1981,12 @@
     "strength": -0.36
    },
    {
-    "sector": "Healthcare",
-    "strength": -0.64
+    "sector": "Crypto majors",
+    "strength": -0.54
    },
    {
-    "sector": "Crypto majors",
-    "strength": -0.91
+    "sector": "Healthcare",
+    "strength": -0.64
    },
    {
     "sector": "Consumer",
@@ -2117,5 +2117,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797456496092
+ "asOfEpoch": 1797456843267
 }
