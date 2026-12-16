@@ -21,7 +21,6 @@ jobs:
         env:
           SAM_GOV_API_KEY: ${{ secrets.SAM_GOV_API_KEY }}
           SAM_NAICS_CODES: ${{ vars.SAM_NAICS_CODES }}
-          ROBIN_INGEST_URL: ${{ secrets.ROBIN_INGEST_URL }}
           ROBIN_INGEST_SECRET: ${{ secrets.ROBIN_INGEST_SECRET }}
         run: |
           python - <<'PY'
@@ -29,12 +28,11 @@ jobs:
 
           api_key = os.environ.get("SAM_GOV_API_KEY", "")
           codes = [x.strip() for x in os.environ.get("SAM_NAICS_CODES", "").split(",") if x.strip()]
-          ingest_url = os.environ.get("ROBIN_INGEST_URL", "")
+          ingest_url = "https://robin.base44.app/functions/ingestOpportunities"
           ingest_secret = os.environ.get("ROBIN_INGEST_SECRET", "")
           missing = [name for name, value in [
               ("SAM_GOV_API_KEY", api_key),
               ("SAM_NAICS_CODES repository variable", ",".join(codes)),
-              ("ROBIN_INGEST_URL", ingest_url),
               ("ROBIN_INGEST_SECRET", ingest_secret),
           ] if not value]
           if missing:
