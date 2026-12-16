@@ -1,5 +1,5 @@
 {
- "asOf": "Wed Dec 16, 2026, 5:31 PM CT",
+ "asOf": "Wed Dec 16, 2026, 5:44 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 4,
@@ -1003,7 +1003,7 @@
    "equity": 383.85
   },
   {
-   "label": "12-16 17:31",
+   "label": "12-16 17:42",
    "equity": 383.85
   }
  ],
@@ -1452,13 +1452,13 @@
  ],
  "tradeCount": 64,
  "scanners": {
-  "asOf": "12-16 17:31 CT",
-  "ageMin": 0.3,
+  "asOf": "12-16 17:42 CT",
+  "ageMin": 1.4,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
-  "cryptoAsOf": "12-16 17:31",
+  "cryptoAsOf": "12-16 17:42",
   "spyChg": "+1.30%",
-  "note": "Stock market closed: stock desks show the last session (12-16 14:59 CT). Crypto desks scan 24/7 (last 17:31 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-16 14:59 CT). Crypto desks scan 24/7 (last 17:42 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1834,41 +1834,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "-0.97%",
-    "etfChgNum": -0.97,
+    "etfChg": "-0.70%",
+    "etfChgNum": -0.7,
     "etfChgBasis": "24h",
     "etfTone": "danger",
-    "strength": 0.15,
-    "strengthLabel": "+0.15",
+    "strength": 0.02,
+    "strengthLabel": "+0.02",
     "rank": 6,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 17:31 CT",
+    "statusLabel": "scanning \u00b7 17:42 CT",
     "statusTone": "success",
-    "asOf": "12-16 17:31",
-    "topPick": "AVAX",
-    "topPickChg": "+3.0%",
-    "topPickTone": "success",
-    "topPickScore": 3.68,
+    "asOf": "12-16 17:42",
+    "topPick": "DOGE",
+    "topPickChg": "-0.2%",
+    "topPickTone": "danger",
+    "topPickScore": 3.19,
     "top3": [
      {
-      "symbol": "AVAX",
-      "chg": "+3.0%",
-      "score": 3.68,
-      "reason": "1h +0.6%, 4h +2.0%, 24h +3.0%, vol 0.7x, above 24h VWAP/EMA20, 0.2% under 4h high",
-      "entryReady": false
-     },
-     {
       "symbol": "DOGE",
-      "chg": "-0.8%",
-      "score": 3.2,
-      "reason": "1h +0.7%, 4h +1.2%, 24h -0.8%, vol 0.6x, above 24h VWAP/EMA20, 0.1% under 4h high",
+      "chg": "-0.2%",
+      "score": 3.19,
+      "reason": "1h +0.3%, 4h +1.3%, 24h -0.2%, vol 0.9x, above 24h VWAP/EMA20, 0.1% under 4h high",
       "entryReady": false
      },
      {
-      "symbol": "ETH",
-      "chg": "-1.9%",
-      "score": 2.97,
-      "reason": "1h +0.4%, 4h +1.1%, 24h -1.9%, vol 0.5x, above 24h VWAP/EMA20, 0.2% under 4h high",
+      "symbol": "AVAX",
+      "chg": "+2.9%",
+      "score": 3.09,
+      "reason": "1h -0.1%, 4h +1.7%, 24h +2.9%, vol 0.5x, above 24h VWAP/EMA20, 0.5% under 4h high",
+      "entryReady": false
+     },
+     {
+      "symbol": "ADA",
+      "chg": "-0.1%",
+      "score": 2.87,
+      "reason": "1h +0.1%, 4h +0.8%, 24h -0.1%, vol 0.7x, above 24h VWAP/EMA20, 0.2% under 4h high",
       "entryReady": false
      }
     ],
@@ -1888,9 +1888,9 @@
     "strengthLabel": "+1.04",
     "rank": 4,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 17:31 CT",
+    "statusLabel": "scanning \u00b7 17:42 CT",
     "statusTone": "success",
-    "asOf": "12-16 17:31",
+    "asOf": "12-16 17:42",
     "topPick": "ZEC",
     "topPickChg": "+3.4%",
     "topPickTone": "success",
@@ -1934,37 +1934,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "76 trending, 2 safe, 0 signal",
+    "statusLabel": "89 trending, 1 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-16 17:30",
+    "asOf": "12-16 17:41",
     "topPick": "BITBUX",
-    "topPickChg": "+135.4%",
+    "topPickChg": "+239.9%",
     "topPickTone": "success",
-    "topPickScore": 71.2,
+    "topPickScore": 72.8,
     "top3": [
      {
       "symbol": "BITBUX",
-      "chg": "+135.4%",
-      "score": 71.2,
-      "reason": "liquidity $14k; mcap $0.01M",
+      "chg": "+239.9%",
+      "score": 72.8,
+      "reason": "liquidity $15k; mcap $0.01M",
       "entryReady": false
      },
      {
-      "symbol": "stonks",
-      "chg": "+2053.1%",
-      "score": 64.0,
-      "reason": "liquidity $26k; 718 holders",
+      "symbol": "VASYA",
+      "chg": "+898.5%",
+      "score": 63.7,
+      "reason": "liquidity $7k; mcap $0.05M",
       "entryReady": false
      },
      {
-      "symbol": "whale",
-      "chg": "+2536.1%",
-      "score": 54.6,
-      "reason": "liquidity $31k; mcap $0.16M",
+      "symbol": "fuck",
+      "chg": "+713.8%",
+      "score": 63.0,
+      "reason": "liquidity $9k; mcap $0.03M",
       "entryReady": false
      }
     ],
-    "scanned": 76
+    "scanned": 89
    }
   ],
   "strengthChart": [
@@ -1990,7 +1990,7 @@
    },
    {
     "sector": "Crypto majors",
-    "strength": 0.15
+    "strength": 0.02
    },
    {
     "sector": "Energy",
@@ -2133,5 +2133,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797463903206
+ "asOfEpoch": 1797464653782
 }
