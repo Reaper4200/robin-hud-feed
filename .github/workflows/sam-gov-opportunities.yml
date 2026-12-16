@@ -47,6 +47,8 @@ jobs:
           posted_from = (today - datetime.timedelta(days=30)).strftime("%m/%d/%Y")
           notices = []
           api_calls = 0
+          returned_by_naics = {}
+          unique_by_naics = {}
 
           for code in codes:
               params = {
@@ -69,18 +71,40 @@ jobs:
                   print(f"SAM.gov request failed for NAICS {code}: {type(exc).__name__}")
                   sys.exit(1)
               api_calls += 1
-              notices.extend(payload.get("opportunitiesData") or [])
+              code_notices = payload.get("opportunitiesData") or []
+              returned_by_naics[code] = len(code_notices)
+              unique_by_naics[code] = set()
+              for item in code_notices:
+                  notice_id = str(item.get("noticeId") or "").strip()
+                  if notice_id:
+                      unique_by_naics[code].add(notice_id)
+                      item["robinMatchedNaicsCodes"] = sorted(set(item.get("robinMatchedNaicsCodes") or []) | {code})
+              notices.extend(code_notices)
 
-          # De-duplicate overlaps between NAICS queries by SAM notice ID.
+          # De-duplicate overlaps between NAICS queries by SAM notice ID,
+          # while preserving every NAICS lane that matched each notice.
           unique = {}
           for item in notices:
               notice_id = str(item.get("noticeId") or "").strip()
               if notice_id:
-                  unique[notice_id] = item
+                  if notice_id in unique:
+                      previous = set(unique[notice_id].get("robinMatchedNaicsCodes") or [])
+                      current = set(item.get("robinMatchedNaicsCodes") or [])
+                      unique[notice_id]["robinMatchedNaicsCodes"] = sorted(previous | current)
+                  else:
+                      unique[notice_id] = item
+
+          print("NAICS lane results:")
+          for code in codes:
+              print(f"  {code}: {returned_by_naics.get(code, 0)} returned; {len(unique_by_naics.get(code, set()))} unique notices")
+          print(f"  Total: {api_calls} SAM.gov API calls; {len(unique)} unique notices after cross-lane deduplication")
 
           body = json.dumps({
               "opportunitiesData": list(unique.values()),
               "apiCalls": api_calls,
+              "naicsCodes": codes,
+              "returnedByNaics": returned_by_naics,
+              "uniqueByNaics": {code: len(ids) for code, ids in unique_by_naics.items()},
               "trigger": "github_actions"
           }).encode("utf-8")
           request = urllib.request.Request(
