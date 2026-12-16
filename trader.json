@@ -1,5 +1,5 @@
 {
- "asOf": "Wed Dec 16, 2026, 4:47 PM CT",
+ "asOf": "Wed Dec 16, 2026, 4:57 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 4,
@@ -999,7 +999,7 @@
    "equity": 383.85
   },
   {
-   "label": "12-16 16:46",
+   "label": "12-16 16:54",
    "equity": 383.85
   }
  ],
@@ -1449,7 +1449,7 @@
  "tradeCount": 64,
  "scanners": {
   "asOf": "12-16 16:47 CT",
-  "ageMin": 0.1,
+  "ageMin": 9.7,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
   "cryptoAsOf": "12-16 16:47",
@@ -1930,37 +1930,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "77 trending, 5 safe, 0 signal",
+    "statusLabel": "65 trending, 5 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-16 16:45",
-    "topPick": "REVV",
-    "topPickChg": "+667.3%",
+    "asOf": "12-16 16:53",
+    "topPick": "Deadnet",
+    "topPickChg": "+329.7%",
     "topPickTone": "success",
-    "topPickScore": 67.4,
+    "topPickScore": 66.0,
     "top3": [
      {
-      "symbol": "REVV",
-      "chg": "+667.3%",
-      "score": 67.4,
-      "reason": "liquidity $8k; mcap $0.06M",
+      "symbol": "Deadnet",
+      "chg": "+329.7%",
+      "score": 66.0,
+      "reason": "liquidity $6k; mcap $0.01M",
       "entryReady": false
      },
      {
-      "symbol": "unmasked",
-      "chg": "+356.7%",
-      "score": 64.8,
-      "reason": "liquidity $10k; mcap $0.03M",
+      "symbol": "AGI",
+      "chg": "+117.0%",
+      "score": 64.4,
+      "reason": "not graduated (bonding curve); liquidity $6k",
       "entryReady": false
      },
      {
       "symbol": "whale",
-      "chg": "+199.2%",
-      "score": 54.3,
-      "reason": "not graduated (bonding curve); liquidity $9k",
+      "chg": "+309.0%",
+      "score": 58.9,
+      "reason": "not graduated (bonding curve); liquidity $10k",
       "entryReady": false
      }
     ],
-    "scanned": 77
+    "scanned": 65
    }
   ],
   "strengthChart": [
@@ -2129,5 +2129,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797461262722
+ "asOfEpoch": 1797461837744
 }
