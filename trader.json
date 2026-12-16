@@ -1,5 +1,5 @@
 {
- "asOf": "Wed Dec 16, 2026, 6:59 AM CT",
+ "asOf": "Wed Dec 16, 2026, 7:17 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 4,
@@ -57,7 +57,7 @@
   "openCount": 0,
   "closedTrades": 32,
   "winRate": "31%",
-  "peak": "$514.27",
+  "peak": "$513.14",
   "low": "$388.01"
  },
  "positions": [],
@@ -67,71 +67,63 @@
    "equity": 500.0
   },
   {
-   "label": "12-11 09:07",
-   "equity": 499.66
+   "label": "12-11 09:09",
+   "equity": 499.64
   },
   {
-   "label": "12-11 09:32",
-   "equity": 505.49
+   "label": "12-11 09:39",
+   "equity": 504.6
   },
   {
-   "label": "12-11 10:44",
-   "equity": 506.54
+   "label": "12-11 11:42",
+   "equity": 505.69
   },
   {
-   "label": "12-11 12:12",
-   "equity": 506.63
+   "label": "12-11 12:21",
+   "equity": 506.75
   },
   {
-   "label": "12-11 12:29",
-   "equity": 507.05
+   "label": "12-11 12:39",
+   "equity": 508.07
   },
   {
-   "label": "12-11 12:45",
-   "equity": 507.93
+   "label": "12-11 13:08",
+   "equity": 507.33
   },
   {
-   "label": "12-11 13:36",
-   "equity": 506.52
-  },
-  {
-   "label": "12-11 13:52",
-   "equity": 505.87
+   "label": "12-11 13:50",
+   "equity": 505.94
   },
   {
    "label": "12-11 14:18",
    "equity": 503.79
   },
   {
-   "label": "12-11 14:50",
-   "equity": 506.62
-  },
-  {
-   "label": "12-11 16:00",
+   "label": "12-11 15:24",
    "equity": 505.79
   },
   {
-   "label": "12-11 18:14",
-   "equity": 505.55
+   "label": "12-11 16:06",
+   "equity": 505.79
   },
   {
-   "label": "12-11 19:13",
-   "equity": 506.57
+   "label": "12-11 19:04",
+   "equity": 506.61
   },
   {
-   "label": "12-11 19:27",
-   "equity": 507.34
+   "label": "12-11 19:18",
+   "equity": 506.83
   },
   {
-   "label": "12-11 19:33",
-   "equity": 508.27
+   "label": "12-11 19:31",
+   "equity": 508.32
   },
   {
-   "label": "12-11 19:48",
+   "label": "12-11 19:44",
    "equity": 507.59
   },
   {
-   "label": "12-11 20:03",
+   "label": "12-11 20:00",
    "equity": 507.93
   },
   {
@@ -139,35 +131,31 @@
    "equity": 506.71
   },
   {
-   "label": "12-11 21:23",
+   "label": "12-11 21:27",
    "equity": 506.71
   },
   {
-   "label": "12-11 22:00",
+   "label": "12-11 22:10",
    "equity": 506.71
   },
   {
-   "label": "12-11 22:35",
+   "label": "12-11 22:52",
    "equity": 506.71
   },
   {
-   "label": "12-11 23:19",
+   "label": "12-11 23:36",
    "equity": 506.71
   },
   {
-   "label": "12-11 23:58",
+   "label": "12-12 00:29",
    "equity": 506.71
   },
   {
-   "label": "12-12 00:41",
+   "label": "12-12 01:10",
    "equity": 506.71
   },
   {
-   "label": "12-12 01:20",
-   "equity": 506.71
-  },
-  {
-   "label": "12-12 02:05",
+   "label": "12-12 02:03",
    "equity": 506.71
   },
   {
@@ -175,35 +163,31 @@
    "equity": 506.71
   },
   {
-   "label": "12-12 03:20",
+   "label": "12-12 03:21",
    "equity": 506.71
   },
   {
-   "label": "12-12 03:55",
+   "label": "12-12 04:05",
    "equity": 506.71
   },
   {
-   "label": "12-12 04:37",
+   "label": "12-12 04:53",
    "equity": 506.71
   },
   {
-   "label": "12-12 05:17",
+   "label": "12-12 05:28",
    "equity": 506.71
   },
   {
-   "label": "12-12 05:52",
+   "label": "12-12 06:04",
    "equity": 506.71
   },
   {
-   "label": "12-12 06:29",
+   "label": "12-12 06:57",
    "equity": 506.71
   },
   {
-   "label": "12-12 07:10",
-   "equity": 506.71
-  },
-  {
-   "label": "12-12 07:30",
+   "label": "12-12 07:28",
    "equity": 506.71
   },
   {
@@ -211,35 +195,31 @@
    "equity": 506.71
   },
   {
-   "label": "12-12 08:12",
+   "label": "12-12 08:14",
    "equity": 506.71
   },
   {
-   "label": "12-12 08:27",
+   "label": "12-12 08:31",
    "equity": 506.71
   },
   {
-   "label": "12-12 08:41",
+   "label": "12-12 08:47",
    "equity": 506.71
   },
   {
-   "label": "12-12 08:58",
+   "label": "12-12 09:06",
    "equity": 506.71
   },
   {
-   "label": "12-12 09:12",
+   "label": "12-12 09:21",
    "equity": 506.71
   },
   {
-   "label": "12-12 09:25",
+   "label": "12-12 09:37",
    "equity": 506.71
   },
   {
-   "label": "12-12 09:41",
-   "equity": 506.71
-  },
-  {
-   "label": "12-12 09:56",
+   "label": "12-12 09:54",
    "equity": 506.71
   },
   {
@@ -247,35 +227,31 @@
    "equity": 506.71
   },
   {
-   "label": "12-12 11:11",
+   "label": "12-12 11:12",
    "equity": 506.71
   },
   {
-   "label": "12-12 11:38",
+   "label": "12-12 11:47",
    "equity": 506.71
   },
   {
-   "label": "12-12 12:13",
+   "label": "12-12 12:30",
    "equity": 506.71
   },
   {
-   "label": "12-12 12:47",
+   "label": "12-12 12:58",
    "equity": 506.71
   },
   {
-   "label": "12-12 13:07",
+   "label": "12-12 13:17",
    "equity": 506.71
   },
   {
-   "label": "12-12 13:23",
+   "label": "12-12 13:36",
    "equity": 506.71
   },
   {
-   "label": "12-12 13:41",
-   "equity": 506.71
-  },
-  {
-   "label": "12-12 13:55",
+   "label": "12-12 13:53",
    "equity": 506.71
   },
   {
@@ -283,35 +259,31 @@
    "equity": 506.71
   },
   {
-   "label": "12-12 14:52",
+   "label": "12-12 14:55",
    "equity": 506.71
   },
   {
-   "label": "12-12 15:31",
+   "label": "12-12 15:40",
    "equity": 506.71
   },
   {
-   "label": "12-12 16:07",
+   "label": "12-12 16:20",
    "equity": 498.2
   },
   {
-   "label": "12-12 16:28",
+   "label": "12-12 16:50",
    "equity": 498.2
   },
   {
-   "label": "12-12 17:10",
+   "label": "12-12 17:25",
    "equity": 498.2
   },
   {
-   "label": "12-12 17:34",
+   "label": "12-12 18:08",
    "equity": 498.2
   },
   {
-   "label": "12-12 18:18",
-   "equity": 498.2
-  },
-  {
-   "label": "12-12 18:33",
+   "label": "12-12 18:31",
    "equity": 498.2
   },
   {
@@ -319,71 +291,63 @@
    "equity": 498.2
   },
   {
-   "label": "12-12 19:22",
+   "label": "12-12 19:23",
    "equity": 498.2
   },
   {
-   "label": "12-12 19:45",
+   "label": "12-12 19:49",
    "equity": 498.2
   },
   {
-   "label": "12-12 20:11",
+   "label": "12-12 20:19",
    "equity": 498.2
   },
   {
-   "label": "12-12 20:32",
-   "equity": 498.2
+   "label": "12-12 20:45",
+   "equity": 493.29
   },
   {
-   "label": "12-12 21:03",
-   "equity": 487.57
+   "label": "12-12 21:29",
+   "equity": 495.98
   },
   {
-   "label": "12-12 21:37",
-   "equity": 500.58
+   "label": "12-12 21:56",
+   "equity": 502.52
   },
   {
-   "label": "12-12 22:06",
-   "equity": 502.71
-  },
-  {
-   "label": "12-12 22:35",
-   "equity": 500.45
+   "label": "12-12 22:33",
+   "equity": 499.46
   },
   {
    "label": "12-12 23:13",
    "equity": 495.72
   },
   {
-   "label": "12-12 23:44",
-   "equity": 498.81
+   "label": "12-12 23:59",
+   "equity": 499.92
   },
   {
-   "label": "12-13 00:18",
-   "equity": 504.29
+   "label": "12-13 00:23",
+   "equity": 504.92
   },
   {
-   "label": "12-13 00:46",
-   "equity": 501.53
+   "label": "12-13 01:02",
+   "equity": 503.13
   },
   {
-   "label": "12-13 01:30",
-   "equity": 504.66
+   "label": "12-13 01:37",
+   "equity": 504.88
   },
   {
-   "label": "12-13 02:01",
-   "equity": 499.43
+   "label": "12-13 02:14",
+   "equity": 501.49
   },
   {
-   "label": "12-13 02:28",
-   "equity": 501.08
-  },
-  {
-   "label": "12-13 03:03",
+   "label": "12-13 02:56",
    "equity": 497.58
   },
   {
-   "label": "12-13 03:47",
+   "label": "12-13 03:42",
    "equity": 498.0
   },
   {
@@ -391,179 +355,159 @@
    "equity": 498.05
   },
   {
-   "label": "12-13 04:49",
-   "equity": 495.41
+   "label": "12-13 05:01",
+   "equity": 495.55
   },
   {
-   "label": "12-13 05:22",
-   "equity": 499.41
+   "label": "12-13 05:28",
+   "equity": 498.79
   },
   {
-   "label": "12-13 05:41",
-   "equity": 498.29
+   "label": "12-13 05:43",
+   "equity": 497.62
   },
   {
-   "label": "12-13 05:52",
-   "equity": 496.25
+   "label": "12-13 05:59",
+   "equity": 495.29
   },
   {
-   "label": "12-13 06:17",
-   "equity": 511.93
+   "label": "12-13 06:32",
+   "equity": 506.21
   },
   {
-   "label": "12-13 06:36",
-   "equity": 506.49
+   "label": "12-13 06:53",
+   "equity": 513.14
   },
   {
-   "label": "12-13 06:57",
-   "equity": 514.27
-  },
-  {
-   "label": "12-13 07:13",
-   "equity": 503.51
+   "label": "12-13 07:11",
+   "equity": 503.6
   },
   {
    "label": "12-13 07:25",
    "equity": 506.17
   },
   {
-   "label": "12-13 07:40",
-   "equity": 504.53
+   "label": "12-13 07:47",
+   "equity": 504.46
   },
   {
-   "label": "12-13 08:21",
+   "label": "12-13 08:23",
    "equity": 495.09
   },
   {
-   "label": "12-13 08:42",
-   "equity": 495.09
+   "label": "12-13 08:58",
+   "equity": 494.61
   },
   {
-   "label": "12-13 09:17",
-   "equity": 490.9
+   "label": "12-13 09:29",
+   "equity": 492.48
   },
   {
-   "label": "12-13 09:43",
-   "equity": 491.93
+   "label": "12-13 09:59",
+   "equity": 491.31
   },
   {
-   "label": "12-13 10:08",
-   "equity": 490.01
+   "label": "12-13 10:27",
+   "equity": 489.8
   },
   {
-   "label": "12-13 10:33",
-   "equity": 490.81
-  },
-  {
-   "label": "12-13 11:01",
-   "equity": 489.77
+   "label": "12-13 10:59",
+   "equity": 489.97
   },
   {
    "label": "12-13 11:27",
    "equity": 485.51
   },
   {
-   "label": "12-13 11:54",
-   "equity": 484.56
+   "label": "12-13 11:55",
+   "equity": 483.6
   },
   {
-   "label": "12-13 12:24",
+   "label": "12-13 12:27",
    "equity": 479.61
   },
   {
-   "label": "12-13 12:39",
-   "equity": 479.21
+   "label": "12-13 12:49",
+   "equity": 479.0
   },
   {
-   "label": "12-13 13:16",
-   "equity": 479.21
+   "label": "12-13 13:30",
+   "equity": 478.37
   },
   {
-   "label": "12-13 13:46",
-   "equity": 478.73
+   "label": "12-13 14:07",
+   "equity": 478.44
   },
   {
-   "label": "12-13 14:31",
-   "equity": 478.89
+   "label": "12-13 15:01",
+   "equity": 478.81
   },
   {
-   "label": "12-13 15:05",
-   "equity": 478.49
-  },
-  {
-   "label": "12-13 15:32",
-   "equity": 477.69
+   "label": "12-13 15:28",
+   "equity": 478.12
   },
   {
    "label": "12-13 16:09",
    "equity": 476.8
   },
   {
-   "label": "12-13 16:32",
+   "label": "12-13 16:34",
    "equity": 476.8
   },
   {
-   "label": "12-13 17:12",
+   "label": "12-13 17:19",
    "equity": 476.8
   },
   {
-   "label": "12-13 17:33",
+   "label": "12-13 18:00",
    "equity": 476.8
   },
   {
-   "label": "12-13 18:18",
+   "label": "12-13 18:39",
    "equity": 476.8
   },
   {
-   "label": "12-13 18:48",
+   "label": "12-13 19:08",
    "equity": 476.8
   },
   {
-   "label": "12-13 19:22",
-   "equity": 475.66
+   "label": "12-13 19:45",
+   "equity": 476.14
   },
   {
-   "label": "12-13 19:50",
-   "equity": 476.15
-  },
-  {
-   "label": "12-13 20:12",
-   "equity": 475.92
+   "label": "12-13 20:11",
+   "equity": 475.46
   },
   {
    "label": "12-13 20:36",
    "equity": 478.06
   },
   {
-   "label": "12-13 21:06",
-   "equity": 477.53
+   "label": "12-13 21:09",
+   "equity": 477.84
   },
   {
-   "label": "12-13 21:38",
+   "label": "12-13 21:48",
    "equity": 475.52
   },
   {
-   "label": "12-13 22:27",
+   "label": "12-13 22:46",
    "equity": 475.52
   },
   {
-   "label": "12-13 23:11",
+   "label": "12-13 23:28",
    "equity": 475.52
   },
   {
-   "label": "12-13 23:44",
+   "label": "12-14 00:10",
    "equity": 475.52
   },
   {
-   "label": "12-14 00:16",
+   "label": "12-14 00:51",
    "equity": 475.52
   },
   {
-   "label": "12-14 01:00",
-   "equity": 475.52
-  },
-  {
-   "label": "12-14 01:35",
+   "label": "12-14 01:26",
    "equity": 475.52
   },
   {
@@ -571,35 +515,31 @@
    "equity": 475.52
   },
   {
-   "label": "12-14 02:47",
+   "label": "12-14 02:52",
    "equity": 475.52
   },
   {
-   "label": "12-14 03:25",
+   "label": "12-14 03:34",
    "equity": 472.9
   },
   {
-   "label": "12-14 04:12",
+   "label": "12-14 04:18",
    "equity": 460.22
   },
   {
-   "label": "12-14 04:49",
+   "label": "12-14 04:59",
    "equity": 460.22
   },
   {
-   "label": "12-14 05:15",
+   "label": "12-14 05:49",
    "equity": 460.22
   },
   {
-   "label": "12-14 06:03",
+   "label": "12-14 06:31",
    "equity": 460.22
   },
   {
-   "label": "12-14 06:36",
-   "equity": 460.22
-  },
-  {
-   "label": "12-14 07:05",
+   "label": "12-14 07:04",
    "equity": 460.22
   },
   {
@@ -607,108 +547,96 @@
    "equity": 460.22
   },
   {
-   "label": "12-14 07:51",
+   "label": "12-14 07:52",
    "equity": 463.24
   },
   {
-   "label": "12-14 08:11",
-   "equity": 461.41
+   "label": "12-14 08:26",
+   "equity": 463.68
   },
   {
-   "label": "12-14 08:46",
-   "equity": 459.77
+   "label": "12-14 08:59",
+   "equity": 459.23
   },
   {
-   "label": "12-14 09:13",
-   "equity": 459.1
+   "label": "12-14 09:14",
+   "equity": 459.98
   },
   {
-   "label": "12-14 09:31",
-   "equity": 463.08
+   "label": "12-14 09:35",
+   "equity": 465.59
   },
   {
-   "label": "12-14 09:41",
-   "equity": 464.45
-  },
-  {
-   "label": "12-14 09:45",
-   "equity": 464.2
+   "label": "12-14 09:44",
+   "equity": 465.57
   },
   {
    "label": "12-14 09:49",
-   "equity": 463.87
+   "equity": 463.9
   },
   {
    "label": "12-14 09:58",
    "equity": 463.0
   },
   {
-   "label": "12-14 10:04",
-   "equity": 462.56
+   "label": "12-14 10:05",
+   "equity": 463.22
   },
   {
-   "label": "12-14 10:16",
-   "equity": 462.58
+   "label": "12-14 10:17",
+   "equity": 462.78
   },
   {
-   "label": "12-14 10:25",
-   "equity": 462.32
-  },
-  {
-   "label": "12-14 10:40",
-   "equity": 463.94
-  },
-  {
-   "label": "12-14 10:50",
-   "equity": 461.25
-  },
-  {
-   "label": "12-14 11:07",
+   "label": "12-14 10:31",
    "equity": 462.84
   },
   {
-   "label": "12-14 11:29",
-   "equity": 461.52
+   "label": "12-14 10:48",
+   "equity": 461.11
+  },
+  {
+   "label": "12-14 11:01",
+   "equity": 462.56
+  },
+  {
+   "label": "12-14 11:13",
+   "equity": 462.57
   },
   {
    "label": "12-14 11:41",
-   "equity": 462.32
+   "equity": 462.18
   },
   {
    "label": "12-14 11:54",
    "equity": 462.72
   },
   {
-   "label": "12-14 12:04",
-   "equity": 461.7
+   "label": "12-14 12:05",
+   "equity": 461.32
   },
   {
-   "label": "12-14 12:16",
-   "equity": 462.36
+   "label": "12-14 12:22",
+   "equity": 461.04
   },
   {
-   "label": "12-14 12:36",
-   "equity": 460.59
+   "label": "12-14 12:38",
+   "equity": 460.26
   },
   {
-   "label": "12-14 12:48",
-   "equity": 459.11
+   "label": "12-14 13:01",
+   "equity": 459.37
   },
   {
-   "label": "12-14 13:13",
-   "equity": 462.84
+   "label": "12-14 13:17",
+   "equity": 461.67
   },
   {
-   "label": "12-14 13:22",
-   "equity": 461.93
-  },
-  {
-   "label": "12-14 13:34",
-   "equity": 462.1
+   "label": "12-14 13:33",
+   "equity": 462.85
   },
   {
    "label": "12-14 13:54",
-   "equity": 462.94
+   "equity": 462.79
   },
   {
    "label": "12-14 14:09",
@@ -716,34 +644,30 @@
   },
   {
    "label": "12-14 14:24",
-   "equity": 454.91
+   "equity": 455.48
   },
   {
-   "label": "12-14 14:48",
+   "label": "12-14 14:50",
    "equity": 451.66
   },
   {
-   "label": "12-14 15:09",
+   "label": "12-14 15:26",
    "equity": 451.66
   },
   {
-   "label": "12-14 15:35",
-   "equity": 446.64
+   "label": "12-14 15:51",
+   "equity": 446.73
   },
   {
-   "label": "12-14 16:05",
-   "equity": 456.25
+   "label": "12-14 16:17",
+   "equity": 455.43
   },
   {
-   "label": "12-14 16:34",
-   "equity": 448.46
+   "label": "12-14 16:52",
+   "equity": 444.8
   },
   {
-   "label": "12-14 16:57",
-   "equity": 443.54
-  },
-  {
-   "label": "12-14 17:30",
+   "label": "12-14 17:25",
    "equity": 438.42
   },
   {
@@ -751,35 +675,31 @@
    "equity": 438.42
   },
   {
-   "label": "12-14 18:27",
+   "label": "12-14 18:28",
    "equity": 438.42
   },
   {
-   "label": "12-14 18:52",
+   "label": "12-14 18:57",
    "equity": 438.42
   },
   {
-   "label": "12-14 19:28",
+   "label": "12-14 19:42",
    "equity": 438.42
   },
   {
-   "label": "12-14 20:00",
+   "label": "12-14 20:18",
    "equity": 438.42
   },
   {
-   "label": "12-14 20:34",
+   "label": "12-14 21:01",
    "equity": 438.42
   },
   {
-   "label": "12-14 21:18",
+   "label": "12-14 21:34",
    "equity": 438.42
   },
   {
-   "label": "12-14 21:48",
-   "equity": 438.42
-  },
-  {
-   "label": "12-14 22:30",
+   "label": "12-14 22:22",
    "equity": 438.42
   },
   {
@@ -787,35 +707,31 @@
    "equity": 438.42
   },
   {
-   "label": "12-14 23:42",
+   "label": "12-14 23:47",
    "equity": 438.42
   },
   {
-   "label": "12-15 00:07",
+   "label": "12-15 00:22",
    "equity": 438.42
   },
   {
-   "label": "12-15 00:49",
+   "label": "12-15 01:09",
    "equity": 438.42
   },
   {
-   "label": "12-15 01:26",
+   "label": "12-15 01:50",
    "equity": 438.42
   },
   {
-   "label": "12-15 02:02",
+   "label": "12-15 02:36",
    "equity": 438.42
   },
   {
-   "label": "12-15 02:44",
+   "label": "12-15 03:14",
    "equity": 438.42
   },
   {
-   "label": "12-15 03:24",
-   "equity": 438.42
-  },
-  {
-   "label": "12-15 04:05",
+   "label": "12-15 03:58",
    "equity": 438.42
   },
   {
@@ -823,35 +739,31 @@
    "equity": 435.74
   },
   {
-   "label": "12-15 05:12",
+   "label": "12-15 05:13",
    "equity": 425.83
   },
   {
-   "label": "12-15 05:43",
+   "label": "12-15 05:56",
    "equity": 425.83
   },
   {
-   "label": "12-15 06:33",
-   "equity": 425.83
+   "label": "12-15 06:40",
+   "equity": 424.81
   },
   {
-   "label": "12-15 06:57",
-   "equity": 425.79
+   "label": "12-15 07:20",
+   "equity": 423.81
   },
   {
-   "label": "12-15 07:26",
-   "equity": 422.43
-  },
-  {
-   "label": "12-15 08:05",
+   "label": "12-15 07:52",
    "equity": 420.08
   },
   {
-   "label": "12-15 08:42",
+   "label": "12-15 08:39",
    "equity": 420.08
   },
   {
-   "label": "12-15 09:13",
+   "label": "12-15 09:12",
    "equity": 420.08
   },
   {
@@ -859,35 +771,31 @@
    "equity": 420.08
   },
   {
-   "label": "12-15 10:09",
+   "label": "12-15 10:10",
    "equity": 420.08
   },
   {
-   "label": "12-15 10:23",
+   "label": "12-15 10:25",
    "equity": 420.08
   },
   {
-   "label": "12-15 10:46",
+   "label": "12-15 10:56",
    "equity": 420.08
   },
   {
-   "label": "12-15 11:06",
+   "label": "12-15 11:21",
    "equity": 420.08
   },
   {
-   "label": "12-15 11:27",
+   "label": "12-15 11:48",
    "equity": 420.08
   },
   {
-   "label": "12-15 11:52",
+   "label": "12-15 12:05",
    "equity": 420.08
   },
   {
-   "label": "12-15 12:17",
-   "equity": 419.07
-  },
-  {
-   "label": "12-15 12:34",
+   "label": "12-15 12:33",
    "equity": 418.48
   },
   {
@@ -896,34 +804,30 @@
   },
   {
    "label": "12-15 13:15",
-   "equity": 418.77
+   "equity": 419.02
   },
   {
-   "label": "12-15 13:36",
-   "equity": 420.61
+   "label": "12-15 13:50",
+   "equity": 420.1
   },
   {
-   "label": "12-15 14:01",
-   "equity": 417.27
+   "label": "12-15 14:06",
+   "equity": 416.93
   },
   {
-   "label": "12-15 14:15",
-   "equity": 416.83
+   "label": "12-15 14:24",
+   "equity": 416.42
   },
   {
-   "label": "12-15 14:42",
-   "equity": 416.48
-  },
-  {
-   "label": "12-15 14:49",
+   "label": "12-15 14:46",
    "equity": 416.5
   },
   {
-   "label": "12-15 15:28",
+   "label": "12-15 15:15",
    "equity": 416.4
   },
   {
-   "label": "12-15 16:03",
+   "label": "12-15 15:55",
    "equity": 416.4
   },
   {
@@ -931,71 +835,63 @@
    "equity": 416.4
   },
   {
-   "label": "12-15 17:25",
+   "label": "12-15 17:37",
    "equity": 416.4
   },
   {
-   "label": "12-15 18:06",
+   "label": "12-15 18:14",
    "equity": 416.4
   },
   {
-   "label": "12-15 18:41",
+   "label": "12-15 18:59",
    "equity": 416.4
   },
   {
-   "label": "12-15 19:14",
-   "equity": 417.1
+   "label": "12-15 19:26",
+   "equity": 418.59
   },
   {
-   "label": "12-15 19:43",
-   "equity": 422.48
+   "label": "12-15 19:53",
+   "equity": 424.24
   },
   {
-   "label": "12-15 20:14",
-   "equity": 416.98
-  },
-  {
-   "label": "12-15 20:43",
-   "equity": 412.37
+   "label": "12-15 20:41",
+   "equity": 410.65
   },
   {
    "label": "12-15 21:20",
-   "equity": 410.5
+   "equity": 411.75
   },
   {
    "label": "12-15 21:50",
    "equity": 408.92
   },
   {
-   "label": "12-15 22:22",
-   "equity": 412.04
+   "label": "12-15 22:24",
+   "equity": 412.34
   },
   {
-   "label": "12-15 22:50",
-   "equity": 411.78
+   "label": "12-15 22:53",
+   "equity": 411.3
   },
   {
-   "label": "12-15 23:15",
-   "equity": 411.13
+   "label": "12-15 23:30",
+   "equity": 412.86
   },
   {
-   "label": "12-15 23:49",
-   "equity": 412.43
+   "label": "12-16 00:05",
+   "equity": 406.97
   },
   {
-   "label": "12-16 00:20",
-   "equity": 403.56
+   "label": "12-16 01:02",
+   "equity": 402.63
   },
   {
-   "label": "12-16 01:16",
-   "equity": 401.78
+   "label": "12-16 01:51",
+   "equity": 404.16
   },
   {
-   "label": "12-16 01:56",
-   "equity": 404.4
-  },
-  {
-   "label": "12-16 02:27",
+   "label": "12-16 02:26",
    "equity": 404.87
   },
   {
@@ -1003,27 +899,27 @@
    "equity": 402.88
   },
   {
-   "label": "12-16 04:01",
+   "label": "12-16 04:10",
    "equity": 402.88
   },
   {
-   "label": "12-16 04:50",
+   "label": "12-16 04:53",
    "equity": 402.88
   },
   {
-   "label": "12-16 05:29",
-   "equity": 400.82
+   "label": "12-16 05:34",
+   "equity": 400.45
   },
   {
-   "label": "12-16 05:55",
-   "equity": 393.98
-  },
-  {
-   "label": "12-16 06:32",
+   "label": "12-16 06:20",
    "equity": 388.01
   },
   {
    "label": "12-16 06:59",
+   "equity": 388.01
+  },
+  {
+   "label": "12-16 07:17",
    "equity": 388.01
   }
  ],
@@ -1472,13 +1368,13 @@
  ],
  "tradeCount": 62,
  "scanners": {
-  "asOf": "12-16 06:51 CT",
-  "ageMin": 8.5,
+  "asOf": "12-16 07:04 CT",
+  "ageMin": 13.5,
   "stocksLive": false,
   "stocksAsOf": "12-15 14:59",
-  "cryptoAsOf": "12-16 06:51",
+  "cryptoAsOf": "12-16 07:04",
   "spyChg": "-1.27%",
-  "note": "Stock market closed: stock desks show the last session (12-15 14:59 CT). Crypto desks scan 24/7 (last 06:51 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-15 14:59 CT). Crypto desks scan 24/7 (last 07:04 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1854,41 +1750,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "-3.77%",
-    "etfChgNum": -3.77,
+    "etfChg": "-3.82%",
+    "etfChgNum": -3.82,
     "etfChgBasis": "24h",
     "etfTone": "danger",
-    "strength": -2.19,
-    "strengthLabel": "-2.19",
+    "strength": -2.08,
+    "strengthLabel": "-2.08",
     "rank": 10,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 06:51 CT",
+    "statusLabel": "scanning \u00b7 07:04 CT",
     "statusTone": "success",
-    "asOf": "12-16 06:51",
+    "asOf": "12-16 07:04",
     "topPick": "AVAX",
-    "topPickChg": "-0.2%",
-    "topPickTone": "danger",
-    "topPickScore": 1.25,
+    "topPickChg": "+0.1%",
+    "topPickTone": "neutral",
+    "topPickScore": 2.27,
     "top3": [
      {
       "symbol": "AVAX",
-      "chg": "-0.2%",
-      "score": 1.25,
-      "reason": "1h -0.2%, 4h -0.4%, 24h -0.2%, vol 0.9x, above 24h VWAP, 1.2% under 4h high",
+      "chg": "+0.1%",
+      "score": 2.27,
+      "reason": "1h -0.1%, 4h -0.1%, 24h +0.1%, vol 0.6x, above 24h VWAP/EMA20, 1.1% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "ETH",
-      "chg": "-1.9%",
-      "score": 0.65,
-      "reason": "1h +0.1%, 4h -0.6%, 24h -1.9%, vol 1.2x, below 24h VWAP, 0.6% under 4h high",
+      "chg": "-1.7%",
+      "score": 0.73,
+      "reason": "1h +0.2%, 4h -0.0%, 24h -1.7%, vol 0.8x, below 24h VWAP, 0.2% under 4h high",
       "entryReady": false
      },
      {
-      "symbol": "BTC",
-      "chg": "-3.8%",
-      "score": 0.56,
-      "reason": "1h +0.5%, 4h -0.7%, 24h -3.8%, vol 0.8x, below 24h VWAP, 0.7% under 4h high",
+      "symbol": "ADA",
+      "chg": "-1.7%",
+      "score": 0.61,
+      "reason": "1h +0.3%, 4h -0.3%, 24h -1.7%, vol 0.8x, below 24h VWAP, 0.6% under 4h high",
       "entryReady": false
      }
     ],
@@ -1900,41 +1796,41 @@
     "short": "Alt pumpers",
     "asset": "crypto",
     "etf": "Top-5 pumper avg",
-    "etfChg": "+2.57%",
-    "etfChgNum": 2.57,
+    "etfChg": "+2.50%",
+    "etfChgNum": 2.5,
     "etfChgBasis": "24h",
     "etfTone": "success",
-    "strength": -0.19,
-    "strengthLabel": "-0.19",
+    "strength": -0.17,
+    "strengthLabel": "-0.17",
     "rank": 3,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 06:51 CT",
+    "statusLabel": "scanning \u00b7 07:04 CT",
     "statusTone": "success",
-    "asOf": "12-16 06:51",
-    "topPick": "HYPE",
-    "topPickChg": "+3.5%",
-    "topPickTone": "success",
-    "topPickScore": 0.65,
+    "asOf": "12-16 07:04",
+    "topPick": "ZEC",
+    "topPickChg": "-3.1%",
+    "topPickTone": "danger",
+    "topPickScore": 0.7,
     "top3": [
      {
-      "symbol": "HYPE",
-      "chg": "+3.5%",
-      "score": 0.65,
-      "reason": "1h -0.1%, 4h -0.3%, 24h +3.5%, vol 0.4x, $47M 24h vol (engine pump scanner)",
+      "symbol": "ZEC",
+      "chg": "-3.1%",
+      "score": 0.7,
+      "reason": "1h +0.6%, 4h +0.3%, 24h -3.1%, vol 0.3x, $81M 24h vol (engine pump scanner)",
       "entryReady": false
      },
      {
-      "symbol": "ZEC",
-      "chg": "-3.3%",
-      "score": 0.62,
-      "reason": "1h +0.4%, 4h +0.2%, 24h -3.3%, vol 0.4x, $82M 24h vol (engine pump scanner)",
+      "symbol": "HYPE",
+      "chg": "+2.0%",
+      "score": 0.33,
+      "reason": "1h -0.6%, 4h -0.5%, 24h +2.0%, vol 0.6x, $46M 24h vol (engine pump scanner)",
       "entryReady": false
      },
      {
       "symbol": "TAO",
-      "chg": "+1.3%",
-      "score": 0.47,
-      "reason": "1h -0.4%, 4h +0.2%, 24h +1.3%, vol 0.5x, $6M 24h vol (engine pump scanner)",
+      "chg": "+0.8%",
+      "score": 0.07,
+      "reason": "1h -0.5%, 4h -0.7%, 24h +0.8%, vol 0.4x, $6M 24h vol (engine pump scanner)",
       "entryReady": false
      }
     ],
@@ -1954,30 +1850,23 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "91 trending, 4 safe, 0 signal",
+    "statusLabel": "106 trending, 6 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-16 06:59",
+    "asOf": "12-16 07:17",
     "topPick": "BROK",
-    "topPickChg": "+6230.3%",
+    "topPickChg": "+1506.9%",
     "topPickTone": "success",
-    "topPickScore": 67.0,
+    "topPickScore": 69.2,
     "top3": [
      {
       "symbol": "BROK",
-      "chg": "+6230.3%",
-      "score": 67.0,
-      "reason": "safe",
-      "entryReady": false
-     },
-     {
-      "symbol": "JOB",
-      "chg": "-15.5%",
-      "score": 2.2,
+      "chg": "+1506.9%",
+      "score": 69.2,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 91
+    "scanned": 106
    }
   ],
   "strengthChart": [
@@ -1991,7 +1880,7 @@
    },
    {
     "sector": "Alt pumpers",
-    "strength": -0.19
+    "strength": -0.17
    },
    {
     "sector": "Semis",
@@ -2019,7 +1908,7 @@
    },
    {
     "sector": "Crypto majors",
-    "strength": -2.19
+    "strength": -2.08
    }
   ],
   "merged": [
@@ -2146,5 +2035,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797425973741
+ "asOfEpoch": 1797427053584
 }
