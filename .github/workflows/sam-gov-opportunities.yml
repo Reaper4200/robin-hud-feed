@@ -1,0 +1,111 @@
+name: SAM.gov opportunity feed
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sam-gov-opportunity-feed
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Pull SAM.gov notices and send to Robin
+        env:
+          SAM_GOV_API_KEY: ${{ secrets.SAM_GOV_API_KEY }}
+          SAM_NAICS_CODES: ${{ vars.SAM_NAICS_CODES }}
+          ROBIN_INGEST_URL: ${{ secrets.ROBIN_INGEST_URL }}
+          ROBIN_INGEST_SECRET: ${{ secrets.ROBIN_INGEST_SECRET }}
+        run: |
+          python - <<'PY'
+          import datetime, json, os, sys, urllib.parse, urllib.request, urllib.error
+
+          api_key = os.environ.get("SAM_GOV_API_KEY", "")
+          codes = [x.strip() for x in os.environ.get("SAM_NAICS_CODES", "").split(",") if x.strip()]
+          ingest_url = os.environ.get("ROBIN_INGEST_URL", "")
+          ingest_secret = os.environ.get("ROBIN_INGEST_SECRET", "")
+          missing = [name for name, value in [
+              ("SAM_GOV_API_KEY", api_key),
+              ("SAM_NAICS_CODES repository variable", ",".join(codes)),
+              ("ROBIN_INGEST_URL", ingest_url),
+              ("ROBIN_INGEST_SECRET", ingest_secret),
+          ] if not value]
+          if missing:
+              print("Missing GitHub configuration: " + ", ".join(missing))
+              sys.exit(1)
+          if len(codes) > 5:
+              print("Configure no more than five target NAICS codes per scan.")
+              sys.exit(1)
+
+          today = datetime.datetime.now(datetime.timezone.utc).date()
+          posted_to = today.strftime("%m/%d/%Y")
+          posted_from = (today - datetime.timedelta(days=30)).strftime("%m/%d/%Y")
+          notices = []
+          api_calls = 0
+
+          for code in codes:
+              params = {
+                  "api_key": api_key,
+                  "postedFrom": posted_from,
+                  "postedTo": posted_to,
+                  "limit": "100",
+                  "offset": "0",
+                  "ncode": code,
+                  "state": "LA",
+              }
+              url = "https://api.sam.gov/opportunities/v2/search?" + urllib.parse.urlencode(params)
+              request = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "Robin-GovContractFinder/1.0"})
+              try:
+                  with urllib.request.urlopen(request, timeout=40) as response:
+                      payload = json.loads(response.read().decode("utf-8"))
+              except urllib.error.HTTPError as exc:
+                  print(f"SAM.gov returned HTTP {exc.code} for NAICS {code}. Response body withheld from logs.")
+                  sys.exit(1)
+              except Exception as exc:
+                  print(f"SAM.gov request failed for NAICS {code}: {type(exc).__name__}")
+                  sys.exit(1)
+              api_calls += 1
+              notices.extend(payload.get("opportunitiesData") or [])
+
+          # De-duplicate overlaps between NAICS queries by SAM notice ID.
+          unique = {}
+          for item in notices:
+              notice_id = str(item.get("noticeId") or "").strip()
+              if notice_id:
+                  unique[notice_id] = item
+
+          body = json.dumps({
+              "opportunitiesData": list(unique.values()),
+              "apiCalls": api_calls,
+              "trigger": "github_actions"
+          }).encode("utf-8")
+          request = urllib.request.Request(
+              ingest_url,
+              data=body,
+              headers={
+                  "Content-Type": "application/json",
+                  "Accept": "application/json",
+                  "X-Robin-Ingest-Secret": ingest_secret,
+              },
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=50) as response:
+                  result = json.loads(response.read().decode("utf-8"))
+                  print(json.dumps({k: result.get(k) for k in ("ok", "received", "created", "duplicates", "passed", "review", "rejected", "error") if k in result}))
+                  if response.status >= 300 or not result.get("ok"):
+                      sys.exit(1)
+          except urllib.error.HTTPError as exc:
+              print(f"Robin ingest endpoint returned HTTP {exc.code}. Response body withheld from logs.")
+              sys.exit(1)
+          except Exception as exc:
+              print(f"Robin ingest failed: {type(exc).__name__}")
+              sys.exit(1)
+          PY
