@@ -55,10 +55,9 @@ jobs:
                   "api_key": api_key,
                   "postedFrom": posted_from,
                   "postedTo": posted_to,
-                  "limit": "100",
+                  "limit": "1000",
                   "offset": "0",
                   "ncode": code,
-                  "state": "LA",
               }
               url = "https://api.sam.gov/opportunities/v2/search?" + urllib.parse.urlencode(params)
               request = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "Robin-GovContractFinder/1.0"})
