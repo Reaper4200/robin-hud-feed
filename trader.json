@@ -1,5 +1,5 @@
 {
- "asOf": "Thu Dec 17, 2026, 2:11 AM CT",
+ "asOf": "Thu Dec 17, 2026, 2:20 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 5,
@@ -40,43 +40,27 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$378.27",
-  "cash": "$283.52",
-  "positionsValue": "$94.75",
-  "realized": "-$123.28",
+  "equity": "$377.79",
+  "cash": "$377.79",
+  "positionsValue": "$0.00",
+  "realized": "-$122.21",
   "stockRealized": "-$4.80",
-  "cryptoRealized": "-$118.48",
-  "unrealized": "+$1.91",
-  "todayPnl": "-$11.30",
-  "todayPnlPct": "-2.90%",
+  "cryptoRealized": "-$117.41",
+  "unrealized": "+$0.00",
+  "todayPnl": "-$11.78",
+  "todayPnlPct": "-3.02%",
   "todayTone": "warning",
-  "totalPnl": "-$121.73",
-  "totalPnlPct": "-24.35%",
+  "totalPnl": "-$122.21",
+  "totalPnlPct": "-24.44%",
   "totalTone": "warning",
   "dayStart": "$389.57",
-  "openCount": 1,
-  "closedTrades": 37,
-  "winRate": "35%",
+  "openCount": 0,
+  "closedTrades": 38,
+  "winRate": "37%",
   "peak": "$514.51",
-  "low": "$378.49"
+  "low": "$377.79"
  },
- "positions": [
-  {
-   "ticker": "LINK-USD",
-   "asset": "crypto",
-   "shares": "12.869944",
-   "entry": "7.2132",
-   "last": "7.3620",
-   "unrealized": "+$1.91 (+2.06%)",
-   "unrealizedTone": "success",
-   "stop": "7.3471",
-   "target": "trailing",
-   "timeIn": "12-16 21:21 CT",
-   "held": "4h 50m",
-   "setup": "PUMP",
-   "value": "$94.75"
-  }
- ],
+ "positions": [],
  "equityCurve": [
   {
    "label": "12-11 08:47",
@@ -979,12 +963,23 @@
    "equity": 378.59
   },
   {
-   "label": "12-17 02:10",
-   "equity": 378.49
+   "label": "12-17 02:17",
+   "equity": 377.79
   }
  ],
  "startValue": 500.0,
  "trades": [
+  {
+   "time": "12-17 02:16 CT",
+   "ticker": "LINK-USD",
+   "side": "SELL",
+   "asset": "crypto",
+   "qty": "12.869944",
+   "price": "7.3546",
+   "pnl": "+$1.07",
+   "pnlTone": "success",
+   "reason": "momentum failure: 5m close 7.3780 < EMA20 7.3785 after +2.8R"
+  },
   {
    "time": "12-17 01:18 CT",
    "ticker": "PF:PINO",
@@ -1413,23 +1408,12 @@
    "pnl": "-$0.36",
    "pnlTone": "warning",
    "reason": "hard stop-out at 57.46 (bar 12-14 10:02)"
-  },
-  {
-   "time": "12-14 09:04 CT",
-   "ticker": "SOL-USD",
-   "side": "BUY",
-   "asset": "crypto",
-   "qty": "0.328434",
-   "price": "58.04",
-   "pnl": "\u2014",
-   "pnlTone": "neutral",
-   "reason": "Pump breakout: 57.98 > 4h high 57.74 (+0.42%), 1h +0.7% / 4h +1.2% / 24h +0.6%, volume 3.0x and rising, above 24h VWAP 57.56 & 5m EMA20 57.50"
   }
  ],
- "tradeCount": 71,
+ "tradeCount": 72,
  "scanners": {
   "asOf": "12-17 02:10 CT",
-  "ageMin": 1.2,
+  "ageMin": 9.9,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
   "cryptoAsOf": "12-17 02:10",
@@ -1910,37 +1894,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "110 trending, 5 safe, 0 signal",
+    "statusLabel": "99 trending, 4 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-17 02:09",
-    "topPick": "stonks",
-    "topPickChg": "+227.3%",
+    "asOf": "12-17 02:16",
+    "topPick": "ORDOK",
+    "topPickChg": "+48.2%",
     "topPickTone": "success",
-    "topPickScore": 66.8,
+    "topPickScore": 63.5,
     "top3": [
      {
-      "symbol": "stonks",
-      "chg": "+227.3%",
-      "score": 66.8,
-      "reason": "liquidity $13k; mcap $0.07M",
+      "symbol": "ORDOK",
+      "chg": "+48.2%",
+      "score": 63.5,
+      "reason": "liquidity $6k; mcap $0.03M",
       "entryReady": false
      },
      {
-      "symbol": "DONKEY",
-      "chg": "+72.7%",
-      "score": 55.3,
-      "reason": "liquidity $7k; mcap $0.00M",
+      "symbol": "TRUMPEDO",
+      "chg": "+105.4%",
+      "score": 59.4,
+      "reason": "liquidity $6k; mcap $0.03M",
       "entryReady": false
      },
      {
-      "symbol": "SADCAT",
-      "chg": "+16.7%",
-      "score": 35.8,
-      "reason": "liquidity $8k; mcap $0.07M",
+      "symbol": "PQC",
+      "chg": "+40.6%",
+      "score": 55.0,
+      "reason": "liquidity $10k; mcap $0.06M",
       "entryReady": false
      }
     ],
-    "scanned": 110
+    "scanned": 99
    }
   ],
   "strengthChart": [
@@ -2109,5 +2093,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797495103960
+ "asOfEpoch": 1797495630567
 }
