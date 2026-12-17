@@ -1,5 +1,5 @@
 {
- "asOf": "Wed Dec 16, 2026, 9:29 PM CT",
+ "asOf": "Wed Dec 16, 2026, 9:39 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 4,
@@ -40,18 +40,18 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$386.03",
+  "equity": "$386.80",
   "cash": "$200.40",
-  "positionsValue": "$185.64",
+  "positionsValue": "$186.41",
   "realized": "-$113.19",
   "stockRealized": "-$4.79",
   "cryptoRealized": "-$108.40",
-  "unrealized": "-$0.03",
-  "todayPnl": "-$20.94",
-  "todayPnlPct": "-5.14%",
+  "unrealized": "+$0.74",
+  "todayPnl": "-$20.17",
+  "todayPnlPct": "-4.95%",
   "todayTone": "warning",
-  "totalPnl": "-$113.97",
-  "totalPnlPct": "-22.79%",
+  "totalPnl": "-$113.20",
+  "totalPnlPct": "-22.64%",
   "totalTone": "warning",
   "dayStart": "$406.97",
   "openCount": 1,
@@ -66,15 +66,15 @@
    "asset": "crypto",
    "shares": "25.739888",
    "entry": "7.2132",
-   "last": "7.2120",
-   "unrealized": "-$0.03 (-0.02%)",
-   "unrealizedTone": "warning",
+   "last": "7.2420",
+   "unrealized": "+$0.74 (+0.40%)",
+   "unrealizedTone": "success",
    "stop": "7.1411",
    "target": "trailing",
    "timeIn": "21:21 CT",
-   "held": "8 min",
+   "held": "18 min",
    "setup": "PUMP",
-   "value": "$185.64"
+   "value": "$186.41"
   }
  ],
  "equityCurve": [
@@ -947,8 +947,12 @@
    "equity": 386.81
   },
   {
-   "label": "12-16 21:29",
-   "equity": 386.62
+   "label": "12-16 21:33",
+   "equity": 387.11
+  },
+  {
+   "label": "12-16 21:38",
+   "equity": 386.26
   }
  ],
  "startValue": 500.0,
@@ -1396,13 +1400,13 @@
  ],
  "tradeCount": 68,
  "scanners": {
-  "asOf": "12-16 21:21 CT",
-  "ageMin": 7.9,
+  "asOf": "12-16 21:33 CT",
+  "ageMin": 6.1,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
-  "cryptoAsOf": "12-16 21:21",
+  "cryptoAsOf": "12-16 21:33",
   "spyChg": "+1.30%",
-  "note": "Stock market closed: stock desks show the last session (12-16 14:59 CT). Crypto desks scan 24/7 (last 21:21 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-16 14:59 CT). Crypto desks scan 24/7 (last 21:33 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1778,41 +1782,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "+0.08%",
-    "etfChgNum": 0.08,
+    "etfChg": "+0.47%",
+    "etfChgNum": 0.47,
     "etfChgBasis": "24h",
-    "etfTone": "neutral",
-    "strength": 1.74,
-    "strengthLabel": "+1.74",
+    "etfTone": "success",
+    "strength": 1.91,
+    "strengthLabel": "+1.91",
     "rank": 3,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 21:21 CT",
+    "statusLabel": "scanning \u00b7 21:33 CT",
     "statusTone": "success",
-    "asOf": "12-16 21:21",
+    "asOf": "12-16 21:33",
     "topPick": "LINK",
-    "topPickChg": "+2.1%",
+    "topPickChg": "+2.3%",
     "topPickTone": "success",
-    "topPickScore": 6.24,
+    "topPickScore": 6.59,
     "top3": [
      {
       "symbol": "LINK",
-      "chg": "+2.1%",
-      "score": 6.24,
-      "reason": "1h +2.3%, 4h +4.0%, 24h +2.1%, vol 3.3x, above 24h VWAP/EMA20, 0.2% under 4h high",
+      "chg": "+2.3%",
+      "score": 6.59,
+      "reason": "1h +2.1%, 4h +4.2%, 24h +2.3%, vol 4.5x, above 24h VWAP/EMA20, 0.9% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "AVAX",
-      "chg": "+3.9%",
-      "score": 3.84,
-      "reason": "1h +0.3%, 4h +2.6%, 24h +3.9%, vol 0.9x, above 24h VWAP/EMA20, 0.4% under 4h high",
+      "chg": "+4.2%",
+      "score": 4.11,
+      "reason": "1h +0.6%, 4h +2.6%, 24h +4.2%, vol 1.0x, above 24h VWAP/EMA20, 0.3% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "BCH",
       "chg": "-0.3%",
-      "score": 3.4,
-      "reason": "1h +0.6%, 4h +2.9%, 24h -0.3%, vol 0.3x, above 24h VWAP/EMA20, 0.3% under 4h high",
+      "score": 3.42,
+      "reason": "1h +0.7%, 4h +2.8%, 24h -0.3%, vol 0.4x, above 24h VWAP/EMA20, 0.3% under 4h high",
       "entryReady": false
      }
     ],
@@ -1832,9 +1836,9 @@
     "strengthLabel": "+1.10",
     "rank": 5,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 21:21 CT",
+    "statusLabel": "scanning \u00b7 21:33 CT",
     "statusTone": "success",
-    "asOf": "12-16 21:21",
+    "asOf": "12-16 21:33",
     "topPick": "HYPE",
     "topPickChg": "+5.5%",
     "topPickTone": "success",
@@ -1878,37 +1882,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "100 trending, 6 safe, 0 signal",
+    "statusLabel": "101 trending, 5 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-16 21:29",
+    "asOf": "12-16 21:37",
     "topPick": "POICHONK",
-    "topPickChg": "+651.6%",
+    "topPickChg": "+1377.1%",
     "topPickTone": "success",
-    "topPickScore": 64.5,
+    "topPickScore": 67.8,
     "top3": [
      {
       "symbol": "POICHONK",
-      "chg": "+651.6%",
-      "score": 64.5,
-      "reason": "liquidity $11k; mcap $0.06M",
+      "chg": "+1377.1%",
+      "score": 67.8,
+      "reason": "liquidity $19k; mcap $0.12M",
       "entryReady": false
      },
      {
-      "symbol": "JIMMY",
-      "chg": "+47.2%",
-      "score": 60.2,
-      "reason": "liquidity $28k; mcap $0.16M",
+      "symbol": "GOON",
+      "chg": "+208.4%",
+      "score": 64.3,
+      "reason": "not graduated (bonding curve); liquidity $7k",
       "entryReady": false
      },
      {
-      "symbol": "Pablo",
-      "chg": "+127.6%",
-      "score": 56.8,
-      "reason": "liquidity $7k; mcap $0.06M",
+      "symbol": "AVENGERS",
+      "chg": "+36.1%",
+      "score": 53.8,
+      "reason": "liquidity $5k; mcap $0.03M",
       "entryReady": false
      }
     ],
-    "scanned": 100
+    "scanned": 101
    }
   ],
   "strengthChart": [
@@ -1922,7 +1926,7 @@
    },
    {
     "sector": "Crypto majors",
-    "strength": 1.74
+    "strength": 1.91
    },
    {
     "sector": "Small-cap",
@@ -2077,5 +2081,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797478187551
+ "asOfEpoch": 1797478756952
 }
