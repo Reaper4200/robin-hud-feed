@@ -1,5 +1,5 @@
 {
- "asOf": "Thu Dec 17, 2026, 3:22 AM CT",
+ "asOf": "Thu Dec 17, 2026, 3:28 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 5,
@@ -971,7 +971,7 @@
    "equity": 377.79
   },
   {
-   "label": "12-17 03:21",
+   "label": "12-17 03:26",
    "equity": 377.79
   }
  ],
@@ -1421,7 +1421,7 @@
  "tradeCount": 72,
  "scanners": {
   "asOf": "12-17 03:21 CT",
-  "ageMin": 0.7,
+  "ageMin": 7.3,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
   "cryptoAsOf": "12-17 03:21",
@@ -1902,23 +1902,23 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "96 trending, 4 safe, 0 signal",
+    "statusLabel": "90 trending, 4 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-17 03:20",
+    "asOf": "12-17 03:24",
     "topPick": "TWO",
-    "topPickChg": "-2.2%",
+    "topPickChg": "-1.1%",
     "topPickTone": "danger",
-    "topPickScore": 13.1,
+    "topPickScore": 23.7,
     "top3": [
      {
       "symbol": "TWO",
-      "chg": "-2.2%",
-      "score": 13.1,
+      "chg": "-1.1%",
+      "score": 23.7,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 96
+    "scanned": 90
    }
   ],
   "strengthChart": [
@@ -2087,5 +2087,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797499320483
+ "asOfEpoch": 1797499715483
 }
