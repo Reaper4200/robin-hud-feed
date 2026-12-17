@@ -1,5 +1,5 @@
 {
- "asOf": "Thu Dec 17, 2026, 4:33 AM CT",
+ "asOf": "Thu Dec 17, 2026, 4:38 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 5,
@@ -40,27 +40,43 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$374.36",
-  "cash": "$374.36",
-  "positionsValue": "$0.00",
+  "equity": "$372.95",
+  "cash": "$193.95",
+  "positionsValue": "$179.00",
   "realized": "-$125.64",
   "stockRealized": "-$4.80",
   "cryptoRealized": "-$120.84",
-  "unrealized": "+$0.00",
-  "todayPnl": "-$15.21",
-  "todayPnlPct": "-3.90%",
+  "unrealized": "-$0.69",
+  "todayPnl": "-$16.62",
+  "todayPnlPct": "-4.27%",
   "todayTone": "warning",
-  "totalPnl": "-$125.64",
-  "totalPnlPct": "-25.13%",
+  "totalPnl": "-$127.05",
+  "totalPnlPct": "-25.41%",
   "totalTone": "warning",
   "dayStart": "$389.57",
-  "openCount": 0,
+  "openCount": 1,
   "closedTrades": 39,
   "winRate": "36%",
   "peak": "$514.51",
-  "low": "$374.36"
+  "low": "$373.46"
  },
- "positions": [],
+ "positions": [
+  {
+   "ticker": "SUI-USD",
+   "asset": "crypto",
+   "shares": "319.305877",
+   "entry": "0.5628",
+   "last": "0.5606",
+   "unrealized": "-$0.69 (-0.38%)",
+   "unrealizedTone": "warning",
+   "stop": "0.5571",
+   "target": "trailing",
+   "timeIn": "04:36 CT",
+   "held": "1 min",
+   "setup": "PUMP",
+   "value": "$179.00"
+  }
+ ],
  "equityCurve": [
   {
    "label": "12-11 08:47",
@@ -977,10 +993,25 @@
   {
    "label": "12-17 04:32",
    "equity": 374.36
+  },
+  {
+   "label": "12-17 04:36",
+   "equity": 373.46
   }
  ],
  "startValue": 500.0,
  "trades": [
+  {
+   "time": "12-17 04:36 CT",
+   "ticker": "SUI-USD",
+   "side": "BUY",
+   "asset": "crypto",
+   "qty": "319.305877",
+   "price": "0.5628",
+   "pnl": "\u2014",
+   "pnlTone": "neutral",
+   "reason": "Pump breakout: 0.5622 > 4h high 0.5558 (+1.15%), 1h +1.7% / 4h +3.3% / 24h +6.9%, volume 3.6x and rising, above 24h VWAP 0.5281 & 5m EMA20 0.5534"
+  },
   {
    "time": "12-17 04:20 CT",
    "ticker": "DOT-USD",
@@ -1409,23 +1440,12 @@
    "pnl": "\u2014",
    "pnlTone": "neutral",
    "reason": "Pump breakout: 0.0404 > 4h high 0.0402 (+0.52%), 1h +3.9% / 4h +4.9% / 24h +7.2%, volume 4.5x and rising, above 24h VWAP 0.0394 & 5m EMA20 0.0393"
-  },
-  {
-   "time": "12-14 10:50 CT",
-   "ticker": "ACAD",
-   "side": "BUY",
-   "asset": "stock",
-   "qty": "11.8237",
-   "price": "18.73",
-   "pnl": "\u2014",
-   "pnlTone": "neutral",
-   "reason": "ORB: 18.72 > OR-high 18.33 (+2.16%), above VWAP 18.63 & 5m EMA9 18.70, RVOL 8.6x"
   }
  ],
- "tradeCount": 74,
+ "tradeCount": 75,
  "scanners": {
   "asOf": "12-17 04:32 CT",
-  "ageMin": 0.8,
+  "ageMin": 6.5,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
   "cryptoAsOf": "12-17 04:32",
@@ -1906,37 +1926,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "93 trending, 4 safe, 0 signal",
+    "statusLabel": "83 trending, 4 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-17 04:31",
-    "topPick": "ADM",
-    "topPickChg": "+93.8%",
+    "asOf": "12-17 04:37",
+    "topPick": "Achi",
+    "topPickChg": "+58.6%",
     "topPickTone": "success",
-    "topPickScore": 67.7,
+    "topPickScore": 50.6,
     "top3": [
      {
-      "symbol": "ADM",
-      "chg": "+93.8%",
-      "score": 67.7,
-      "reason": "liquidity $5k; mcap $0.03M",
+      "symbol": "Achi",
+      "chg": "+58.6%",
+      "score": 50.6,
+      "reason": "liquidity $43k; mcap $0.14M",
       "entryReady": false
      },
      {
       "symbol": "TRENCHES",
-      "chg": "+88.2%",
-      "score": 57.0,
+      "chg": "+90.9%",
+      "score": 46.4,
       "reason": "liquidity $8k; mcap $0.07M",
       "entryReady": false
      },
      {
-      "symbol": "Achi",
-      "chg": "+57.8%",
-      "score": 54.4,
-      "reason": "liquidity $42k; mcap $0.14M",
+      "symbol": "ADAM",
+      "chg": "+42.3%",
+      "score": 45.2,
+      "reason": "liquidity $11k; mcap $0.07M",
       "entryReady": false
      }
     ],
-    "scanned": 93
+    "scanned": 83
    }
   ],
   "strengthChart": [
@@ -2105,5 +2125,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797503580178
+ "asOfEpoch": 1797503919820
 }
