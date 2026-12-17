@@ -1,5 +1,5 @@
 {
- "asOf": "Thu Dec 17, 2026, 5:00 AM CT",
+ "asOf": "Thu Dec 17, 2026, 5:07 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 5,
@@ -40,25 +40,25 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$373.05",
+  "equity": "$373.81",
   "cash": "$193.95",
-  "positionsValue": "$179.10",
+  "positionsValue": "$179.87",
   "realized": "-$125.64",
   "stockRealized": "-$4.80",
   "cryptoRealized": "-$120.84",
-  "unrealized": "-$0.59",
-  "todayPnl": "-$16.52",
-  "todayPnlPct": "-4.24%",
+  "unrealized": "+$0.17",
+  "todayPnl": "-$15.76",
+  "todayPnlPct": "-4.04%",
   "todayTone": "warning",
-  "totalPnl": "-$126.95",
-  "totalPnlPct": "-25.39%",
+  "totalPnl": "-$126.19",
+  "totalPnlPct": "-25.24%",
   "totalTone": "warning",
   "dayStart": "$389.57",
   "openCount": 1,
   "closedTrades": 39,
   "winRate": "36%",
   "peak": "$514.51",
-  "low": "$372.63"
+  "low": "$373.33"
  },
  "positions": [
   {
@@ -66,15 +66,15 @@
    "asset": "crypto",
    "shares": "319.305877",
    "entry": "0.5628",
-   "last": "0.5609",
-   "unrealized": "-$0.59 (-0.33%)",
-   "unrealizedTone": "warning",
+   "last": "0.5633",
+   "unrealized": "+$0.17 (+0.10%)",
+   "unrealizedTone": "success",
    "stop": "0.5571",
    "target": "trailing",
    "timeIn": "04:36 CT",
-   "held": "23 min",
+   "held": "30 min",
    "setup": "PUMP",
-   "value": "$179.10"
+   "value": "$179.87"
   }
  ],
  "equityCurve": [
@@ -995,8 +995,8 @@
    "equity": 374.36
   },
   {
-   "label": "12-17 05:00",
-   "equity": 372.63
+   "label": "12-17 05:03",
+   "equity": 373.33
   }
  ],
  "startValue": 500.0,
@@ -1445,7 +1445,7 @@
  "tradeCount": 75,
  "scanners": {
   "asOf": "12-17 05:00 CT",
-  "ageMin": 0.2,
+  "ageMin": 6.6,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
   "cryptoAsOf": "12-17 05:00",
@@ -2125,5 +2125,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797505244277
+ "asOfEpoch": 1797505631938
 }
