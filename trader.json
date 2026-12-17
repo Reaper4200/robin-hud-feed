@@ -1,5 +1,5 @@
 {
- "asOf": "Thu Dec 17, 2026, 12:42 AM CT",
+ "asOf": "Thu Dec 17, 2026, 12:51 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 5,
@@ -40,18 +40,18 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$385.43",
+  "equity": "$387.64",
   "cash": "$235.91",
-  "positionsValue": "$149.52",
+  "positionsValue": "$151.73",
   "realized": "-$112.18",
   "stockRealized": "-$4.79",
   "cryptoRealized": "-$107.39",
-  "unrealized": "-$2.02",
-  "todayPnl": "-$4.14",
-  "todayPnlPct": "-1.06%",
+  "unrealized": "+$0.20",
+  "todayPnl": "-$1.93",
+  "todayPnlPct": "-0.50%",
   "todayTone": "warning",
-  "totalPnl": "-$114.57",
-  "totalPnlPct": "-22.91%",
+  "totalPnl": "-$112.36",
+  "totalPnlPct": "-22.47%",
   "totalTone": "warning",
   "dayStart": "$389.57",
   "openCount": 2,
@@ -66,30 +66,30 @@
    "asset": "crypto",
    "shares": "12.869944",
    "entry": "7.2132",
-   "last": "7.3610",
-   "unrealized": "+$1.90 (+2.05%)",
+   "last": "7.3710",
+   "unrealized": "+$2.03 (+2.19%)",
    "unrealizedTone": "success",
    "stop": "7.3159",
    "target": "trailing",
    "timeIn": "12-16 21:21 CT",
-   "held": "3h 21m",
+   "held": "3h 30m",
    "setup": "PUMP",
-   "value": "$94.74"
+   "value": "$94.86"
   },
   {
    "ticker": "PF:PINO",
    "asset": "crypto",
    "shares": "15083.63",
    "entry": "0.00387",
-   "last": "0.00363",
-   "unrealized": "-$3.92 (-6.21%)",
+   "last": "0.00377",
+   "unrealized": "-$1.84 (-2.64%)",
    "unrealizedTone": "warning",
    "stop": "0.00329",
    "target": "trailing",
    "timeIn": "00:29 CT",
-   "held": "12 min",
+   "held": "21 min",
    "setup": "PUMPFUN",
-   "value": "$54.78"
+   "value": "$56.86"
   }
  ],
  "equityCurve": [
@@ -982,8 +982,12 @@
    "equity": 389.57
   },
   {
-   "label": "12-17 00:41",
-   "equity": 386.49
+   "label": "12-17 00:45",
+   "equity": 383.53
+  },
+  {
+   "label": "12-17 00:49",
+   "equity": 387.9
   }
  ],
  "startValue": 500.0,
@@ -1431,13 +1435,13 @@
  ],
  "tradeCount": 70,
  "scanners": {
-  "asOf": "12-17 00:30 CT",
-  "ageMin": 11.7,
+  "asOf": "12-17 00:42 CT",
+  "ageMin": 8.8,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
-  "cryptoAsOf": "12-17 00:30",
+  "cryptoAsOf": "12-17 00:42",
   "spyChg": "+1.30%",
-  "note": "Stock market closed: stock desks show the last session (12-16 14:59 CT). Crypto desks scan 24/7 (last 00:30 CT).",
+  "note": "Stock market closed: stock desks show the last session (12-16 14:59 CT). Crypto desks scan 24/7 (last 00:42 CT).",
   "sectors": [
    {
     "key": "tech",
@@ -1813,41 +1817,41 @@
     "short": "Crypto majors",
     "asset": "crypto",
     "etf": "BTC",
-    "etfChg": "+1.37%",
-    "etfChgNum": 1.37,
+    "etfChg": "+1.83%",
+    "etfChgNum": 1.83,
     "etfChgBasis": "24h",
     "etfTone": "success",
-    "strength": 1.87,
-    "strengthLabel": "+1.87",
+    "strength": 1.79,
+    "strengthLabel": "+1.79",
     "rank": 4,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 00:30 CT",
+    "statusLabel": "scanning \u00b7 00:42 CT",
     "statusTone": "success",
-    "asOf": "12-17 00:30",
+    "asOf": "12-17 00:42",
     "topPick": "ADA",
-    "topPickChg": "+3.7%",
+    "topPickChg": "+3.6%",
     "topPickTone": "success",
-    "topPickScore": 4.72,
+    "topPickScore": 4.04,
     "top3": [
      {
       "symbol": "ADA",
-      "chg": "+3.7%",
-      "score": 4.72,
-      "reason": "1h +1.2%, 4h +3.1%, 24h +3.7%, vol 1.5x, above 24h VWAP/EMA20, 0.1% under 4h high",
+      "chg": "+3.6%",
+      "score": 4.04,
+      "reason": "1h +0.7%, 4h +2.5%, 24h +3.6%, vol 1.0x, above 24h VWAP/EMA20, 0.3% under 4h high",
       "entryReady": false
      },
      {
       "symbol": "LINK",
-      "chg": "+5.5%",
-      "score": 4.35,
-      "reason": "1h +0.2%, 4h +4.0%, 24h +5.5%, vol 1.1x, above 24h VWAP/EMA20, 0.6% under 4h high",
+      "chg": "+5.8%",
+      "score": 3.97,
+      "reason": "1h -0.1%, 4h +3.3%, 24h +5.8%, vol 0.8x, above 24h VWAP/EMA20, 0.5% under 4h high",
       "entryReady": false
      },
      {
-      "symbol": "AVAX",
-      "chg": "+4.9%",
-      "score": 3.88,
-      "reason": "1h +0.4%, 4h +1.2%, 24h +4.9%, vol 1.4x, above 24h VWAP/EMA20, 0.3% under 4h high",
+      "symbol": "XLM",
+      "chg": "+1.2%",
+      "score": 3.92,
+      "reason": "1h +0.5%, 4h +2.3%, 24h +1.2%, vol 1.3x, above 24h VWAP/EMA20, 0.1% under 4h high",
       "entryReady": false
      }
     ],
@@ -1867,9 +1871,9 @@
     "strengthLabel": "+1.92",
     "rank": 3,
     "status": "scanning",
-    "statusLabel": "scanning \u00b7 00:30 CT",
+    "statusLabel": "scanning \u00b7 00:42 CT",
     "statusTone": "success",
-    "asOf": "12-17 00:30",
+    "asOf": "12-17 00:42",
     "topPick": "AAVE",
     "topPickChg": "+5.3%",
     "topPickTone": "success",
@@ -1913,23 +1917,30 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "101 trending, 3 safe, 0 signal",
+    "statusLabel": "87 trending, 4 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-17 00:41",
+    "asOf": "12-17 00:49",
     "topPick": "PINO",
-    "topPickChg": "+2.7%",
-    "topPickTone": "success",
-    "topPickScore": 16.9,
+    "topPickChg": "-2.1%",
+    "topPickTone": "danger",
+    "topPickScore": 29.8,
     "top3": [
      {
       "symbol": "PINO",
-      "chg": "+2.7%",
-      "score": 16.9,
+      "chg": "-2.1%",
+      "score": 29.8,
+      "reason": "safe",
+      "entryReady": false
+     },
+     {
+      "symbol": "JOB",
+      "chg": "-13.1%",
+      "score": 6.5,
       "reason": "safe",
       "entryReady": false
      }
     ],
-    "scanned": 101
+    "scanned": 87
    }
   ],
   "strengthChart": [
@@ -1947,7 +1958,7 @@
    },
    {
     "sector": "Crypto majors",
-    "strength": 1.87
+    "strength": 1.79
    },
    {
     "sector": "Small-cap",
@@ -2098,5 +2109,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797489741096
+ "asOfEpoch": 1797490270257
 }
