@@ -1,5 +1,5 @@
 {
- "asOf": "Thu Dec 17, 2026, 3:59 AM CT",
+ "asOf": "Thu Dec 17, 2026, 4:21 AM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 5,
@@ -40,43 +40,27 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$375.70",
-  "cash": "$195.73",
-  "positionsValue": "$179.97",
-  "realized": "-$122.21",
+  "equity": "$374.36",
+  "cash": "$374.36",
+  "positionsValue": "$0.00",
+  "realized": "-$125.64",
   "stockRealized": "-$4.80",
-  "cryptoRealized": "-$117.41",
-  "unrealized": "-$1.37",
-  "todayPnl": "-$13.87",
-  "todayPnlPct": "-3.56%",
+  "cryptoRealized": "-$120.84",
+  "unrealized": "+$0.00",
+  "todayPnl": "-$15.21",
+  "todayPnlPct": "-3.90%",
   "todayTone": "warning",
-  "totalPnl": "-$124.30",
-  "totalPnlPct": "-24.86%",
+  "totalPnl": "-$125.64",
+  "totalPnlPct": "-25.13%",
   "totalTone": "warning",
   "dayStart": "$389.57",
-  "openCount": 1,
-  "closedTrades": 38,
-  "winRate": "37%",
+  "openCount": 0,
+  "closedTrades": 39,
+  "winRate": "36%",
   "peak": "$514.51",
-  "low": "$375.73"
+  "low": "$374.36"
  },
- "positions": [
-  {
-   "ticker": "DOT-USD",
-   "asset": "crypto",
-   "shares": "322.234775",
-   "entry": "0.5628",
-   "last": "0.5585",
-   "unrealized": "-$1.37 (-0.76%)",
-   "unrealizedTone": "warning",
-   "stop": "0.5571",
-   "target": "trailing",
-   "timeIn": "03:49 CT",
-   "held": "10 min",
-   "setup": "PUMP",
-   "value": "$179.97"
-  }
- ],
+ "positions": [],
  "equityCurve": [
   {
    "label": "12-11 08:47",
@@ -991,12 +975,23 @@
    "equity": 375.73
   },
   {
-   "label": "12-17 03:56",
-   "equity": 375.73
+   "label": "12-17 04:20",
+   "equity": 374.36
   }
  ],
  "startValue": 500.0,
  "trades": [
+  {
+   "time": "12-17 04:20 CT",
+   "ticker": "DOT-USD",
+   "side": "SELL",
+   "asset": "crypto",
+   "qty": "322.234775",
+   "price": "0.5566",
+   "pnl": "-$3.43",
+   "pnlTone": "warning",
+   "reason": "hard stop-out at 0.5571 (bar 12-17 04:13)"
+  },
   {
    "time": "12-17 03:49 CT",
    "ticker": "DOT-USD",
@@ -1425,23 +1420,12 @@
    "pnl": "\u2014",
    "pnlTone": "neutral",
    "reason": "ORB: 18.72 > OR-high 18.33 (+2.16%), above VWAP 18.63 & 5m EMA9 18.70, RVOL 8.6x"
-  },
-  {
-   "time": "12-14 10:48 CT",
-   "ticker": "KLAC",
-   "side": "SELL",
-   "asset": "stock",
-   "qty": "1.5480",
-   "price": "139.88",
-   "pnl": "-$3.41",
-   "pnlTone": "warning",
-   "reason": "stop-out at 139.95 (bar 10:48)"
   }
  ],
- "tradeCount": 73,
+ "tradeCount": 74,
  "scanners": {
   "asOf": "12-17 03:56 CT",
-  "ageMin": 2.9,
+  "ageMin": 24.8,
   "stocksLive": false,
   "stocksAsOf": "12-16 14:59",
   "cryptoAsOf": "12-17 03:56",
@@ -1829,9 +1813,9 @@
     "strength": 2.04,
     "strengthLabel": "+2.04",
     "rank": 4,
-    "status": "scanning",
-    "statusLabel": "scanning \u00b7 03:56 CT",
-    "statusTone": "success",
+    "status": "stale",
+    "statusLabel": "stale \u00b7 12-17 03:56 CT",
+    "statusTone": "warning",
     "asOf": "12-17 03:56",
     "topPick": "DOT",
     "topPickChg": "+3.1%",
@@ -1875,9 +1859,9 @@
     "strength": 2.26,
     "strengthLabel": "+2.26",
     "rank": 2,
-    "status": "scanning",
-    "statusLabel": "scanning \u00b7 03:56 CT",
-    "statusTone": "success",
+    "status": "stale",
+    "statusLabel": "stale \u00b7 12-17 03:56 CT",
+    "statusTone": "warning",
     "asOf": "12-17 03:56",
     "topPick": "VVV",
     "topPickChg": "+9.5%",
@@ -1922,37 +1906,37 @@
     "strengthLabel": "\u2014",
     "rank": "\u2014",
     "status": "scanning",
-    "statusLabel": "108 trending, 5 safe, 0 signal",
+    "statusLabel": "94 trending, 5 safe, 0 signal",
     "statusTone": "success",
-    "asOf": "12-17 03:55",
-    "topPick": "ORDOK",
-    "topPickChg": "+122.6%",
+    "asOf": "12-17 04:20",
+    "topPick": "Achi",
+    "topPickChg": "+35.2%",
     "topPickTone": "success",
-    "topPickScore": 64.0,
+    "topPickScore": 53.1,
     "top3": [
      {
-      "symbol": "ORDOK",
-      "chg": "+122.6%",
-      "score": 64.0,
-      "reason": "liquidity $9k; mcap $0.06M",
+      "symbol": "Achi",
+      "chg": "+35.2%",
+      "score": 53.1,
+      "reason": "liquidity $40k; mcap $0.12M",
       "entryReady": false
      },
      {
-      "symbol": "whale",
-      "chg": "+40.2%",
-      "score": 53.0,
-      "reason": "liquidity $12k; mcap $0.01M",
+      "symbol": "Pablo",
+      "chg": "+77.9%",
+      "score": 47.3,
+      "reason": "liquidity $7k; mcap $0.05M",
       "entryReady": false
      },
      {
-      "symbol": "RUNEX",
-      "chg": "+17.8%",
-      "score": 40.9,
-      "reason": "liquidity $7k; mcap $0.04M",
+      "symbol": "ADAM",
+      "chg": "+32.4%",
+      "score": 44.9,
+      "reason": "liquidity $11k; mcap $0.06M",
       "entryReady": false
      }
     ],
-    "scanned": 108
+    "scanned": 94
    }
   ],
   "strengthChart": [
@@ -2121,5 +2105,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797501578524
+ "asOfEpoch": 1797502889841
 }
