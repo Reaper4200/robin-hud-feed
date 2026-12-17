@@ -57,9 +57,9 @@ jobs:
                   "postedTo": posted_to,
                   "limit": "1000",
                   "offset": "0",
-                  "ncode": code,
+                  "ncode": code, "ptype": ["o", "k", "p", "r"],
               }
-              url = "https://api.sam.gov/opportunities/v2/search?" + urllib.parse.urlencode(params)
+              url = "https://api.sam.gov/opportunities/v2/search?" + urllib.parse.urlencode(params, doseq=True)
               request = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "Robin-GovContractFinder/1.0"})
               try:
                   with urllib.request.urlopen(request, timeout=40) as response:
@@ -71,7 +71,7 @@ jobs:
                   print(f"SAM.gov request failed for NAICS {code}: {type(exc).__name__}")
                   sys.exit(1)
               api_calls += 1
-              code_notices = payload.get("opportunitiesData") or []
+              code_notices = [n for n in (payload.get("opportunitiesData") or []) if str(n.get("type") or "").strip() not in ("Award Notice", "Justification")]; print(f"  {code} notice types: " + (", ".join(sorted({str(n.get('type') or '?') for n in code_notices})) or "none"))
               returned_by_naics[code] = len(code_notices)
               unique_by_naics[code] = set()
               for item in code_notices:
