@@ -1,5 +1,5 @@
 {
- "asOf": "Fri Dec 18, 2026, 4:12 PM CT",
+ "asOf": "Fri Dec 18, 2026, 5:38 PM CT",
  "priceSource": "live 1-minute prices (stocks and crypto)",
  "challenge": {
   "day": 6,
@@ -40,18 +40,18 @@
  },
  "account": {
   "start": "$500.00",
-  "equity": "$369.23",
+  "equity": "$368.48",
   "cash": "$135.49",
-  "positionsValue": "$233.74",
+  "positionsValue": "$232.98",
   "realized": "-$132.41",
   "stockRealized": "-$4.80",
   "cryptoRealized": "-$127.61",
-  "unrealized": "+$2.35",
-  "todayPnl": "-$130.77",
-  "todayPnlPct": "-26.15%",
+  "unrealized": "+$1.59",
+  "todayPnl": "-$131.52",
+  "todayPnlPct": "-26.30%",
   "todayTone": "warning",
-  "totalPnl": "-$130.77",
-  "totalPnlPct": "-26.15%",
+  "totalPnl": "-$131.52",
+  "totalPnlPct": "-26.30%",
   "totalTone": "warning",
   "dayStart": "$500.00",
   "openCount": 2,
@@ -66,15 +66,15 @@
    "asset": "crypto",
    "shares": "0.117463",
    "entry": "1496.22",
-   "last": "1526.76",
-   "unrealized": "+$3.59 (+2.04%)",
+   "last": "1517.79",
+   "unrealized": "+$2.53 (+1.44%)",
    "unrealizedTone": "success",
    "stop": "1481.28",
    "target": "trailing",
    "timeIn": "12-17 11:12 CT",
-   "held": "28h 59m",
+   "held": "30h 26m",
    "setup": "PUMP",
-   "value": "$179.34"
+   "value": "$178.28"
   },
   {
    "ticker": "PF:CLAUDIA",
@@ -82,14 +82,14 @@
    "shares": "4669.03",
    "entry": "0.0119",
    "last": "0.0117",
-   "unrealized": "-$1.24 (-1.73%)",
+   "unrealized": "-$0.94 (-1.20%)",
    "unrealizedTone": "warning",
    "stop": "0.0101",
    "target": "trailing",
    "timeIn": "12-17 09:19 CT",
-   "held": "30h 52m",
+   "held": "32h 18m",
    "setup": "PUMPFUN",
-   "value": "$54.40"
+   "value": "$54.70"
   }
  ],
  "equityCurve": [
@@ -1428,7 +1428,7 @@
  "tradeCount": 80,
  "scanners": {
   "asOf": "12-17 11:19 CT",
-  "ageMin": 1732.6,
+  "ageMin": 1819.1,
   "stocksLive": true,
   "stocksAsOf": "12-17 11:19",
   "cryptoAsOf": "12-17 11:19",
@@ -2094,5 +2094,5 @@
   ],
   "strengthHelp": "Strength = sector ETF vs SPY, median member vs SPY and breadth above VWAP (stocks); median 4h move, BTC 24h and breadth (crypto)."
  },
- "asOfEpoch": 1797631928696
+ "asOfEpoch": 1797637116652
 }
