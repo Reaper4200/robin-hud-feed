@@ -2,7 +2,7 @@
 
 ## Where the settings live
 - GitHub Actions secrets: `SAM_GOV_API_KEY`, `ROBIN_INGEST_SECRET`
-- GitHub Actions variable: `SAM_NAICS_CODES` = `561410,541910`
+- GitHub Actions variable: `SAM_NAICS_CODES` = `561410,541910,541930,561492`
 - Base44 secrets (Robin app, robin.base44.app): `SAM_GOV_API_KEY`, `ROBIN_INGEST_SECRET` (same value as in GitHub)
 - Robin screening policy: Base44 > Data > ContractingPolicy
 
