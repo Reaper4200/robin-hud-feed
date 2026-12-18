@@ -1,8 +1,18 @@
 {
-  "updated": "Sun Dec 13, 2026, 7:30 AM CT",
-  "updatedEpoch": 1797168156711,
+  "updated": "Fri Dec 18, 2026, 9:12 AM CT",
+  "updatedEpoch": 1797606720000,
   "note": "Businesses Robin and Webb are building for passive income from home. progress is 0-100, or null when unknown (shown as —).",
   "businesses": [
+    {
+      "id": "federal-contracting",
+      "name": "Federal Contracting",
+      "description": "Miller Business Services · NAICS 561410, 541910, 541930, 561492 (remote U.S. service bids)",
+      "status": "Building",
+      "progress": null,
+      "next": "SAM.gov All Awards registration & subcontractor quotes (12 U.S. vendors shortlisted)",
+      "owner": "Robin",
+      "url": "https://robin.base44.app"
+    },
     {
       "id": "ic-xc-nika",
       "name": "IC XC NIKA",
